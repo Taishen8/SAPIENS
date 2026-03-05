@@ -1,0 +1,41 @@
+pdf_processing:
+  # PDF parsing settings
+  extract_tables: true
+  extract_text: true
+  min_text_length: 50
+  table_confidence_threshold: 0.8
+  
+  # Text processing
+  language: 'english'
+  remove_stopwords: true
+  lemmatize: true
+  
+  # Structure extraction
+  target_sections:
+    - methods
+    - results
+    - discussion
+  keywords:
+    - peptide
+    - self-assembly
+    - aggregation
+    - nanostructure
+
+data_processing:
+  # Data splitting
+  train_ratio: 0.8
+  val_ratio: 0.1
+  test_ratio: 0.1
+  random_seed: 42
+  
+  # Feature processing
+  sequence_max_length: 30
+  normalize_features: true
+  encoding_method: 'one_hot'  # options: one_hot, embedding
+  
+  # Augmentation
+  use_augmentation: false
+  augmentation_methods:
+    - random_mutation
+    - sequence_reversal
+  augmentation_ratio: 0.2 

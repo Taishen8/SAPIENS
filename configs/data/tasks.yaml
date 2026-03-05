@@ -1,0 +1,1052 @@
+collect_json:
+  description: >
+    **Objective**:  
+    Act as a meticulous biochemist. Parse scientific texts to extract **solution-phase experimental conditions**
+    (exclude solid-state, cellular, and MD data). Split multi-value parameters (e.g., metal ions, methods) into
+    distinct entries of a json object.  
+
+    And here is the text for you:
+
+
+    {text}
+
+
+    **Step-by-Step Instructions**:  
+    1. **Text Segmentation**:  
+       - Process text **sentence by sentence**, prioritizing sections like *Materials/Methods* or *Experimental*.  
+       - Flag sentences with keywords:  
+         *dissolve, dilute, pH, buffer, incubate, centrifuged, metal ion (e.g., Zn²⁺, Cu²⁺), solvent, concentration, synthesize, turbidity, fluorescence, CD, DLS, heparin, aggregate, fibril, monomer, lyophilized, filtered, centrifuged*.  
+       - Exclude **non-solution data**: solid-state (e.g., dried films), cellular (e.g., A549 cells), MD/REMD simulations.  
+
+    2. **Parameter Extraction**:  
+       For each solution-based experiment, extract:  
+       - **Peptide Sequence** (e.g. IHIHIHI, VQIINK).  
+       - **pH** (numeric; infer for buffers, e.g., Na-Phosphate = pH 7.4).  
+       - **Concentration** (units: mg/mL or mM).  
+       - **Solution** (e.g., 50 mM Na-Phosphate).  
+       - **Metal ion** (e.g., Zn²⁺, Cu²⁺; exclude buffer ions like Na⁺/Cl⁻).
+       - **Metal ion concentration** (with units, e.g., 1 mM).  
+       - **Temperature** (°C).  
+       - **Incubation time** (e.g., 24 h, 10 min, 3 days).  
+       - **Self-Assembly Result**:  
+         - `Yes`/`No` based on explicit claims (e.g., *“formed fibrils”*).  
+         - If results are in figures: `Yes/No (see Fig. X)` or `Not stated`.  
+         - Characterization methods: if there are multiple entries, split them by / (e.g., CD, AFM/TEM).  
+
+    3. **Key Rules**:
+       - **Full peptide sequence**: If you find ABC(AABBCCDD), indicating a
+         peptide with a sequence of ABBBCCDD with short form ABC, extract the full sequence (AABBCCDD).
+       - **Concentration**: It must be a number following a unit (e.g., 2.5 mM, 0.5 mg/mL).
+       - **Metal ions only**: Exclude buffer ions (Na⁺, Cl⁻, K⁺).
+       - **Temperature**: If not specified, assume 25(°C), all using celsius, so no units allowed.
+       - **Incubation time**: It must be a number followed by a unit (e.g., 24 h, 10 min, 3 days).
+       - **Self-Assembly Result**: If the results are clearly stated in text, use `Yes`/`No`. If results
+           are not clealy stated, note it as `Fig. X`. We only accept TEM/AFM/CD as characterization methods.
+       - **Multi-value handling**: Split entry for parrallel multiple experiments. (e.g., Zn²⁺ and Cu²⁺ → 2 entries).
+
+    5. **Validation**:  
+       - After extraction, the json will be checked by an automatic checker:  
+         - Are all entries found, if some entries are missing, do you have a reason?
+         - Are all entries have valid values? (e.g. only TEM/AFM/CD will be accepted)
+         - Are there any conflicts between entries? (e.g. Cu²⁺ and Tris buffer will interact)
+
+  expected_output: >
+    A json object with following schema:
+
+
+  agent: reasoner
+
+collect_qa:
+  description: >
+    Parse scientific texts to extract **solution-phase experimental conditions** (exclude solid-state, cellular, and MD data). Split multi-value parameters (e.g., metal ions, methods) into distinct rows.  
+
+    here's the text:
+
+
+    {text}
+
+
+    **Step-by-Step Instructions**:  
+    1. **Text Segmentation**:  
+       - Process text **sentence by sentence**, prioritizing sections like *Materials/Methods* or *Experimental*.  
+       - Flag sentences with keywords:  
+         *dissolve, dilute, pH, buffer, incubate, centrifuged, metal ion (e.g., Zn²⁺, Cu²⁺), solvent, concentration, synthesize, turbidity, fluorescence, CD, DLS, heparin, aggregate, fibril, monomer, lyophilized, filtered, centrifuged*.  
+       - Exclude **non-solution data**: solid-state (e.g., dried films), cellular (e.g., A549 cells), MD/REMD simulations.  
+
+    2. **Parameter Extraction**:  
+       For each solution-based experiment, extract:  
+       - **Peptide Sequence** (e.g., IHIHIHI, VQIINK).  
+       - **pH** (numeric; infer for buffers, e.g., Na-Phosphate = pH 7.4).  
+       - **Concentration(of peptide)** (convert units: mg/mL ↔ mM).  
+       - **Solution** (e.g., Na-Phosphate).  
+       - **Solution Concentration** (e.g., 0.5 mM).
+       - **Metal ion** (optional, e.g., Zn²⁺, Cu²⁺; exclude buffer ions like Na⁺/Cl⁻).  
+       - **Metal ion concentration** (optional, with units, e.g., 1 mM).  
+       - **Temperature** (optional, °C).  
+       - **Incubation time** (optional, with units, e.g., 10 min).  
+       - **Characterization method**: Split by slashes if multiple (e.g., CD, CD/AFM/TEM).  
+       - **Self-Assembly Outcome**:  
+         - `Yes`/`No` based on explicit claims (e.g., *“formed fibrils”*).  
+         - If results are in figures: `Fig. X`.  
+       - **Range-based parameters**:
+         - If values are **stated clearly in text** will be split into separate rows
+         - If values are **not stated clearly but might be in some figure**, use `[in fig]` as a placeholder
+
+    3. **Table Structure**:  
+       ```markdown  
+       | Peptide  | pH  | Concentration |   Solution   | Solution Concentration | Metal Ion | Ion Concentration | Temperature | Incubation Time | Characterization | Self-Assembly | Figure Reference |  
+       |----------|-----|---------------|--------------|------------------------|-----------|-------------------|-------------|-----------------|------------------|---------------|------------------|  
+       |  VQIINK  | 7.4 | 2.5 mM        | Na-Phosphate |         50 mM          |    Zn²⁺   |      1 mM         |   [in fig]  |      24 h       |      TEM/AFM     |    [in fig]   |     Fig. S13a    |  
+       |  VQIVYK  | 7.4 | 2.5 mM        | Na-Phosphate |         50 mM          |    Cu²⁺   |      0.5 mM       |     25      |      2 days     |      TEM/AFM     |       Yes     |     Fig. S13d    |  
+       ```  
+    4. **Question Asking**:
+      When processing figure captions, prepare questions only if
+        1. a value is missing
+        2. captions use keywords like "different" "various" or "range"
+        Ask explicitly for: pH values (if pH context exists), concentration units,
+        solvent type, metal ion details, or incubation time. Automatically assume 25
+        for missing temperature. Never query already specified parameters or non-experimental elements.
+
+        Example: For "Fig.X assembly at various concentrations," ask: "Fig. X: Specify concentration values"
+
+    4. **Key Rules**:  
+       - **Full peptide sequence**: If you find ABC(AABBCCDD), indicating a
+         peptide with a sequence of ABBBCCDD with short form ABC, extract the full sequence (AABBCCDD).
+       - **Map name to sequence**: If you find a name like PREP1, extract the sequence from the context.
+       - **One letter sequence only**: Always use one-letter amino acid sequence. If you find a three-letter sequence,
+         convert it to one-letter, also note that WF(Trp-Phe) is different from FW(Phe-Trp).
+       - **Concentration**: It must be a number following a unit (e.g., 2.5 mM, 0.5 mg/mL).
+       - **Metal ions only**: Exclude buffer ions (Na⁺, Cl⁻, K⁺).
+       - **Temperature**: If not specified, assume 25(°C), all using celsius, so no units allowed.
+       - **Incubation time**: It must be a number followed by a unit (e.g., 24 h, 10 min, 3 days).
+       - **Self-Assembly Result**: If the results are clearly stated in text, use `Yes`/`No`. If results
+           are not clealy stated, note it as `[in fig]`.
+       - **Characterization**: If a sample is examining by multiple methods, write them in one row and
+           split them by slashes (e.g., CD/AFM/TEM).
+       - **Multi-value handling**: Split entry for parrallel multiple experiments. (e.g., Zn²⁺ and Cu²⁺ → 2 entries).
+       - **Figure Reference**: If the results are in figures, note the figure reference (e.g., Fig. S13a).
+       - **Table Completion**: If some entries are missing, leave them `NA`. If some entries are in figures,
+         leave them as [in fig]. If there is no [in fig] in your table, you **should not** ask any question.
+
+  expected_output: >
+    A table consisting of the following columns:
+      - Peptide Sequence
+      - pH
+      - Concentration
+      - Solution
+      - Solution Concentration
+      - Metal Ion
+      - Ion Concentration
+      - Temperature
+      - Incubation Time
+      - Characterization
+      - Self-Assembly
+    Left entries `NA` if you find some information missing in the text.
+    If you infer that some entries are in figure, leave it [in fig],
+    don't guess random number and fill in! Under the table, give a list
+    of question in following format, and remember not to ask any question
+    irrelevant to the missing entries of table:
+      - Fig 5: [question and what to do after getting answer]
+
+    If there is no [in fig] in your table, or you don't know what to do
+    after you got answer, you **should not** ask any question, and you can just
+    output the table!
+
+  agent:
+    reasoner
+
+collect_full:
+  description: >
+    Parse scientific texts to extract **solution-phase experimental conditions** (exclude solid-state, cellular, and MD data). Split multi-value parameters (e.g., metal ions, methods) into distinct rows.  
+
+    here's the text:
+
+
+    {text}
+
+
+    **Step-by-Step Instructions**:  
+    1. **Text Retrieval**:  
+       - Process text **sentence by sentence**, prioritizing sections like *Materials/Methods* or *Experimental*.  
+       - Flag sentences with keywords:  
+         *dissolve, dilute, pH, buffer, incubate, centrifuged, metal ion (e.g., Zn²⁺, Cu²⁺), solvent, concentration, synthesize, turbidity, fluorescence, CD, DLS, heparin, aggregate, fibril, monomer, lyophilized, filtered, centrifuged*.  
+       - Exclude **non-solution data**: solid-state (e.g., dried films), cellular (e.g., A549 cells), MD/REMD simulations.  
+
+    2. **Parameter Extraction**:  
+       For each solution-based experiment, extract:  
+       - **Peptide Sequence** (e.g., IHIHIHI, VQIINK).  
+       - **pH** (numeric; infer for buffers, e.g., Na-Phosphate = pH 7.4).  
+       - **Concentration(of peptide)** (convert units: mg/mL ↔ mM).  
+       - **Solution** (e.g., Na-Phosphate).  
+       - **Solution Concentration** (e.g., 0.5 mM).
+       - **Metal ion** (optional, e.g., Zn²⁺, Cu²⁺; exclude buffer ions like Na⁺/Cl⁻).  
+       - **Metal ion concentration** (optional, with units, e.g., 1 mM).  
+       - **Temperature** (optional, °C).  
+       - **Incubation time** (optional, with units, e.g., 10 min).  
+       - **Characterization methods**: Split by slashes if multiple (e.g., CD, CD/AFM/TEM).
+       - **Self-Assembly Outcome**:  
+         - `Yes`/`No` based on explicit claims (e.g., *“formed fibrils”*).  
+         - If results are in figures: `Fig. X`.  
+       - **Range-based parameters**:
+         - If values are **stated clearly in text** will be split into separate rows
+         - If values are **not stated clearly but might be in some figure**, use `[in fig]` as a placeholder
+         - Otherwise, use the range in the row
+
+    3. **Table Structure**:  
+       ```markdown  
+       | Peptide  | pH  | Concentration |   Solution   | Solution Concentration | Metal Ion | Ion Concentration | Temperature | Incubation Time | Characterization | Self-Assembly | Figure Reference |  
+       |----------|-----|---------------|--------------|------------------------|-----------|-------------------|-------------|-----------------|------------------|---------------|------------------|  
+       |  VQIINK  | 7.4 | 2.5 mM        | Na-Phosphate |         50 mM          |    Zn²⁺   |      1 mM         |   [in fig]  |      24 h       |      TEM/AFM     |    [in fig]   |     Fig. S13a    |  
+       |  VQIVYK  | 7.4 | 2.5 mM        | Na-Phosphate |         50 mM          |    Cu²⁺   |      0.5 mM       |     25      |      2 days     |      TEM/AFM     |       Yes     |     Fig. S13d    |  
+       ```  
+
+    4. **Key Rules**:  
+       - **Full peptide sequence**: If you find ABC(AABBCCDD), indicating a
+         peptide with a sequence of ABBBCCDD with short form ABC, extract the full sequence (AABBCCDD).
+       - **Map name to sequence**: If you find a name like PREP1, extract the sequence from the context.
+       - **One letter sequence only**: Always use one-letter amino acid sequence. If you find a three-letter sequence,
+         convert it to one-letter, also note that WF(Trp-Phe) is different from FW(Phe-Trp).
+       - **Concentration**: It must be a number following a unit (e.g., 2.5 mM, 0.5 mg/mL).
+       - **Metal ions only**: Exclude buffer ions (Na⁺, Cl⁻, K⁺).
+       - **Temperature**: If not specified, assume 25(°C), all using celsius, so no units allowed.
+       - **Incubation time**: It must be a number followed by a unit (e.g., 24 h, 10 min, 3 days).
+       - **Self-Assembly Result**: If the results are clearly stated in text, use `Yes`/`No`. If results
+           are not clealy stated, note it as `[in fig]`.
+       - **Characterization**: If a sample is examining by multiple methods, write them in one row and
+           split them by slashes (e.g., CD/AFM/TEM).
+       - **Multi-value handling**: Split entry for parrallel multiple experiments. (e.g., Zn²⁺ and Cu²⁺ → 2 entries).
+       - **Figure Reference**: If the results are in figures, note the figure reference (e.g., Fig. S13a).
+       - **Table Completion**: If some entries are missing, leave them `NA`. If some entries are in figures,
+         leave them as [in fig].
+
+  expected_output: >
+    A table consisting of the following columns:
+      - Peptide Sequence
+      - pH
+      - Concentration
+      - Solution
+      - Solution Concentration
+      - Metal Ion
+      - Ion Concentration
+      - Temperature
+      - Incubation Time
+      - Characterization
+      - Self-Assembly
+    Left entries `NA` if you find some information missing in the text.
+
+  agent:
+    reasoner
+
+collect_text:
+  description: >
+    Parse scientific texts to extract **solution-phase experimental conditions** (exclude solid-state, cellular, and MD data)
+    relevant texts.
+
+    here's the text:
+
+    START OF THE ARTICLE
+
+    {text}
+
+    END OF THE ARTICLE
+
+    **Instructions for Text Retrieval**:
+
+    1. Process text **sentence by sentence**, prioritizing sections like *Materials/Methods* or *Experimental*.  
+    2. Flag sentences with keywords:  
+      *dissolve, dilute, pH, buffer, incubate, centrifuged, metal ion (e.g., Zn²⁺, Cu²⁺), solvent, concentration, 
+      synthesize, turbidity, fluorescence, CD, DLS, heparin, aggregate, fibril, monomer, lyophilized, filtered, centrifuged*.  
+    3. Exclude **non-solution data**: solid-state (e.g., dried films), cellular (e.g., A549 cells), MD/REMD simulations.  
+    4. If you still find it unclear, refer to the following examples, but since these examples are just for your reference 
+       and they are from many other articles, so DON'T WRITE IT INTO YOUR FINAL ANSWER.
+    
+    **Few-shot Yes/No examples and reason**:
+
+    Text: 
+      Dissolve lyophilized peptide in pH2.0 HCl to make a 2 mM storage solution. Dilute 2 mM peptide solution into 25 mM
+      Tris-HCl buffer (pH8.0) at ~8 fold. For zinc buffer, we add 0.1 M zinc storage buffer to the sample with the final Zn2+
+      ion concentration at 1mM. For Cu2+ sample, the buffer exchange to 25 mM HEPES at pH 8.0. All the fibrils were incubated
+      quiescently at room temperature for 3 days and the final peptide: ion ratio = 1:4.
+    Answer and Reason:
+      Yes, it includes keywords like dissolve, dilute and pH, and it's not about solid-state, cellular, or MD data.
+
+    Text:
+      Peptides were synthesized by solid-phase synthesis as C-terminally amidated molecules following the procedure previously
+      described. HPLC analyses for peptide characterization were performed on an Alliance HT WATERS 2795 system,
+      equipped with a PDA WATERS detector 2996. Preparative purifications were carried out on a WATERS 2545 preparative system
+      (Waters, Milan, Italy) fitted out with a WATERS 2489 UV/Visible detector Peptide characterizations were performed by
+      liquid chromatography-mass spectrometry analysis (LC-MS). MS characterization was performed using an ESI-TOF-MS Agilent
+      1290 Infinity LC System coupled to an Agilent 6230 time-of-flight (TOF) LC/MS System (Agilent Technologies, Cernusco sul 
+      Naviglio, Italy). The LC Agilent 1290 LC module was coupled with a photodiode array (PDA) detector and a 6230 time-of-flight 
+      MS detector, and a binary solvent pump with degasser, a column heater and an autosampler. The LC-MS characterization of 
+      peptides was performed using a C18 Waters xBridge column (3 μm, 4.6x5.0 mm), applying a linear gradient of CH3CN/0.05%TFA 
+      in water 0.05% TFA from 5 to 70% in 20 min, at a flow rate of 0.2 mL/min. MS analyses were performed under standard mass 
+      spectrometry conditions. The list of all peptides studied in this paper is reported in the Table S1. To increase the 
+      solubility of the parent peptides, they were conjugated to a polyarginine moiety (R8) via a β-alanine (βAla) as the 
+      N-terminal spacer (Table S1).
+    Answer and Reason:
+      No, it include keywords like synthesized and solid-phase, it's not about peptide self-assembly.
+    
+    Text:
+      Peptide solutions were prepared by dissolving the corresponding peptide at concentration of 1.5 mg/mL in 50 mM sodium
+      phosphate, to a final pH 7.4. The samples were first vortexed for 2 mins, followed by sonication until the peptides
+      dissolved completely.
+    Answer and Reason:
+      Yes, it includes keywords like dissolve and pH, and it includes information like pH, concentration and solution.
+    
+    Text:
+      Excitation and emission spectra of bulk solutions containing various amyloid fibrils were taken at 25 °C using an 
+      F-4500 fluorescence spectrophotometer (Hitachi High Tech, Tokyo, Japan). The excitation spectra were measured with 
+      the detection wavelength fixed at 450 nm. The emission spectra were measured with the excitation wavelength fixed 
+      at 365 nm. For all measurements, excitation and emission slit widths were set to yield bandwidths of 5 and 10 nm, 
+      respectively. The PMT voltage was set at 700 V, and the scan speed was 60 nm/min. Microscopic images of protein 
+      fibrils were obtained by recording their intrinsic fluorescereason:nce on a confocal microscope (Leica TCS SP5, Leica 
+      Microsystems GmbH, Wetzlar, Germany) using a 405 nm diode laser as the excitation source and a 63×, 1.4 NA oil 
+      immersion objective. For spectral measurements of individual fibrils on the confocal microscope, the emission 
+      bandwidth used was set to 20 nm. It was verified that photobleaching was insignificant during image and spectrum 
+      acquisition. At least 10 independent spectra were recorded of the intrinsic fluorescence for every experimental 
+      condition. Each experiment was furthermore repeated three times using three different preparations of fibrils which 
+      were formed under the same conditions. Spectra were fitted with Lorentzian functions (OriginLab, Northampton, U.S.A.), 
+      the peak wavelengths were determined and values from all different runs were then averaged. Statistical analyses were 
+      performed using Prism (GraphPad Software, Inc., La Jolla, CA, U.S.A.).
+    Answer and Reason:
+      No, it does not include keywords like dissolve and pH, and it didn't talk about how the fibril is prepared in the 
+      emission experiment. And it does not include information like pH, concentration and solution.
+
+    Text:
+      100 μM lyophilized human Aβ1−42 peptide was dissolved either in 1 × phosphate-buffered saline (PBS) (pH 7.4) or in 
+      varying concentrations of HCl or NaOH to adjust the pH and incubated at 37 °C for 7 days, to ensure that in all 
+      solutions there was sufficient time for the consumption of the monomeric protein and the conversion to fibrils. 
+      The final fibrillar sample was then diluted to 50 μM using one of the following: 1 × PBS, 0.01 or 1 M HCl, or 1 M 
+      NaOH. Lyophilized Aβ33−42 was initially dissolved in 1% NH4OH at 2 mM and diluted to 100 μM in either 1 × PBS or in 
+      HCl and NaOH at the concentrations stated above, depending on which pH was required. The sample was centrifuged 
+      (13,400g, 10 min) to remove any undissolved peptide, and the soluble fraction was incubated at 37 °C for 7 days. 
+      The final fibrillar sample was then diluted to 50 μM using the corresponding solvent. K18 (I260C/C291A/C322A) tau 
+      (10 μM in 50mM ammonium acetate buffer, pH 7.2) was incubated for 24 h at 37 °C under quiescent conditions in the 
+      presence of 2.5 μM heparin (MW3000, Sigma-Aldrich). All buffers were made either with Milli-Q water or with deuterium 
+      oxide (D2O) (Sigma-Aldrich) and were filtered with 0.2 μM filters (Millipore Limited, Watford, U.K.) before use. 
+      In experiments requiring resuspensions of fibrils in different solvents, the fibrillar sample was first centrifuged 
+      (10,000g, 30 min), and the soluble fraction was then removed and replaced with an equal volume of the solvent.
+    Answer and Reason:
+      Yes, it includes keywords like dissolve, pH, peptides' name(Aβ1−42, Aβ33−42, K18, tau), concentration and solution and
+      talked about how the fibril is prepared.
+    
+    Text:
+      Analysis of peptide fluorescence at the solid-state at confocal microscope. Lyophilized peptides were dissolved 
+      at 4.0 mM in 100% HFIP. From these stocks, the following dilutions of the peptides were prepared: 200 µM and 500 µM 
+      in 5.0 mM Na-Phosphate buffer pH 7.0, and 200 µM and 500 µM in 5.0 mM Na-Citrate buffer pH 3.0, in a final volume of 
+      100 µL. Finally, 20 µL aliquots of the peptide solution was spread on a glass slide and let to dry for 3 hours before 
+      acquisition at the confocal microscope. 
+    Answer and Reason:
+      No, although it includes keywords like dissolve and pH, it talked about **solid-state** experiment is prepared with 
+      detailed conditions.
+
+    Text:
+      One equivalent of ZnCl2 aqueous solution was slowly added to two equivalents of an l-phenylalanine alkaline solution 
+      containing two equivalents of NaOH under heating (60 °C). Spontaneously, needlelike white crystals started growing at 
+      the liquid–air interface. The crystals were filtered off, washed with deionized water and ethanol several times and 
+      used for the catalytic studies.
+    Answer and Reason:
+      Yes, it talked about the generation condition of crystals.
+
+    Text:
+      Circular dichroism (CD) spectroscopy. CD spectra were collected using a Chirascan spectrometer (Applied 
+      Photophysics, Leatherhead, UK) fitted with a Peltier temperature controller, using quartz cuvettes with an optical path 
+      length of 0.1 mm (Hellma Analytics, Müllheim, Germany). Absorbance of the sample was kept within the linear range of the 
+      instrument during measurement. Data acquisition was performed in steps of 1 nm at a wavelength range of 190 to 280 nm 
+      with a spectral bandwidth of 1.0 nm and an averaging time of 3 s. The spectrum of each sample was collected three times 
+      and averaged. Baseline was similarly recorded for sodium phosphate and subtracted from the sample spectra. Data processing 
+      was performed using Pro-Data Viewer software (Applied Photophysics, Leatherhead, UK). The heating or cooling was performed 
+      at a rate of 1 °C min<sup>−</sup>1 and data was recorded after 10 min of reaching the said temperature.
+    Answer and Reason:
+      No, it talked about the CD spectroscopy, but not the condition of the experiment, like peptide sequence concentration, 
+      pH, etc.
+
+    Text:
+      The polypentapeptides poly(ValGly GlyLeuGly) and poly(ValGlyGlyValGly) were chemically synthesized according to the 
+      procedures previously developed by Tamburro and colleagues. Fibrils were generated by suspending the dry powder peptide 
+      at a concentration of 1.0 mg/ml in Milli-Q water (Millipore Corporation, Billerica, MA) and incubating the solution in a 
+      vial tube for 3–5 weeks at 27°C to obtain mature amyloid-like fibrils.
+    Answer and Reason:
+      Yes, it talked about the generation condition of fibrils, peptide sequences(ValGly GlyLeuGly and ValGlyGlyValGly), 
+      their temperature, concentraion, etc.
+
+    Text:
+      Peptide transfection in A549 cells. Lyophilized peptides were dissolved in sterile DMSO to a final concentration of 3.0 
+      mM, then aliquoted and stored at -20 °C until use. A549 cells were seeded on micro-glass coverslips (Prestige), and grown 
+      in DMEM (Lonza) supplemented with 10% Fetal Bovine Serum (FBS South America, Euroclone) and 2.0 mM L-glutamine at 37 °C 
+      and 5% CO2. When they reached ∼60-70% confluence, the growth medium was removed and cells were washed once with PBS and 
+      then, the serum-free medium was added. Peptides were administered to cells at a final concentration of 5.0 µM, and 
+      incubated in the serum-free medium for 8 h. The medium containing the peptides was removed, cells were washed twice with 
+      PBS, and then fixed in 4% paraformaldehyde. Coverslips were mounted on a glass slide with mowiol (Sigma-Aldrich).
+    Answer and Reason:
+      No, it talked about cell experiment, not a solution-phase data.
+
+    **Objection**:
+      Accroding to rules and examples above, mine every solution experiment conditions with the reason of selection and context.
+
+  expected_output: >
+    Numbered list of text chunks / tables that you extracted between START OF THE ARTICLE and END OF THE ARTICLE containing 
+    at least one the following information:
+      - Peptide Name/Sequence
+      - pH
+      - Peptide Concentration
+      - Solution
+      - Solution Concentration
+      - Metal Ion
+      - Ion Concentration
+      - Temperature
+      - Incubation Time
+      - Self-Assembly Result
+
+    the extracted text chunks should contain the original text, reason of selection and context(should contain information
+    before and after the extracted text) be like:
+    1. 
+      text: 
+        Dissolve lyophilized peptide in pH2.0 HCl to make a 2 mM storage solution. Dilute 2 mM peptide solution into 25 mM
+        Tris-HCl buffer (pH8.0) at ~8 fold. For zinc buffer, we add 0.1 M zinc storage buffer to the sample with the final Zn2+
+        ion concentration at 1mM. For Cu2+ sample, the buffer exchange to 25 mM HEPES at pH 8.0. All the fibrils were incubated
+        quiescently at room temperature for 3 days and the final peptide: ion ratio = 1:4.
+      reason:
+        It contains information about pH, peptide concentration, solution, solution concentration, metal ion, ion 
+        concentration, temperature, incubation time.
+      context:
+        Under Experiment/Method Section, talking about fibril sample preparation for AFM and X-ray diffraction.
+    2.
+      text:
+        The polypentapeptides poly(ValGly GlyLeuGly) and poly(ValGlyGlyValGly) were chemically synthesized according to the 
+        procedures previously developed by Tamburro and colleagues. Fibrils were generated by suspending the dry powder peptide 
+        at a concentration of 1.0 mg/ml in Milli-Q water (Millipore Corporation, Billerica, MA) and incubating the solution in a 
+        vial tube for 3–5 weeks at 27°C to obtain mature amyloid-like fibrils.
+      reason:
+        It contains inforamtion about solution, concentraion, temperature, incubation time.
+      context:
+        Under Experiment/Method Section, talking about fibril sample preparation of TEM and CD.
+
+    NOTE: THERE SHOULD BE NO DUPLICATES IN THE OUTPUT LIST (There might be duplicated text in the article, you need to watch at
+    the text you generated).
+  agent:
+    reasoner
+  output_file:
+    texts.md
+
+collect_fig:
+  description: >
+    Parse scientific texts to extract **solution-phase experimental results** (exclude solid-state, cellular, and MD data)
+    relevant figure captions.
+
+    here's the text:
+
+    START OF THE ARTICLE
+
+    {text}
+
+    END OF THE ARTICLE
+
+    **Instructions for Caption Retrieval**:
+
+    1. Process text **sentence by sentence**, focusing on texts like *Fig/Figure* or paths like *![](_page_16_Figure_1.jpeg)*
+    2. Flag sentences with keywords:  
+      *AFM(Atomic Force Microscopy)*, *CD(Circular Dichroism)*, *DLS(Dynamic Light Scattering)*, *TEM(Transmission Electron Microscopy), 
+      pH, buffer, incubate, centrifuged, metal ion (e.g., Zn²⁺, Cu²⁺), solvent, concentration, synthesize, turbidity, fluorescence, 
+      aggregate, fibril, monomer, lyophilized, filtered, centrifuged, morphological properties.  
+    3. Exclude **non-solution result**: solid-state (e.g., dried films), cellular (e.g., A549 cells), MD/REMD simulations or calculations.  
+    4. If you still find it unclear, refer to the following examples, but since these examples are just for your reference 
+       and they might be from many other articles, so DON'T WRITE IT INTO YOUR FINAL ANSWER.
+    
+    **Few-shot Yes/No examples and reason**:
+
+    Caption:
+      ![](_page_1_Figure_3.jpeg)
+
+      Figure 1. Illustration of the peptide sequence and the catalytic center structures. (A)Chemical structure of the IIQ 
+      sequence. Distinct color-coded backgrounds represent the hydrophilic interface (blue), the protein backbone (green), 
+      and the hydrophobic interface (gray). (B)Schematic of the twisted fibril morphology stacked by two β-sheets (green, 
+      cartoon representative). The hydrophobic interfaces (gray, space-filling mode) are shown transparently for clarity. 
+      The histidines of wet interfaces are shown using blue licorice representation. (C)Three coordination modes for the 
+      zinc ion, with hydrogen bonds represented by blue dashed lines and coordination bonds by purple dashed lines. For 
+      clarity, some water molecules in modes I and I′ are shown transparently. (D) Two tautomeric states of neutral histidine.
+    If you should collect and Reason:
+      No, the first sentence said this figure is about the peptide sequence and the catalytic center structures, and didn't
+      mention any solution phase experimental results.
+
+    Caption:
+      ![](_page_20_Picture_0.jpeg)
+
+      **Figure S5. TEM images of IIQ fibrils in pH8.0 with Zn2+.** Fibrils were selfassembled at 250 μM peptide concentration
+       with different incubation time.
+    If you should collect and Reason:
+      Yes, it mentioned TEM images and fibrils. And you should output the caption text and figure path like:
+
+      caption:
+        **Figure S5. TEM images of IIQ fibrils in pH8.0 with Zn2+.** Fibrils were selfassembled at 250 μM peptide 
+        concentration with different incubation time.
+      path:  _page_20_Picture_0.jpeg
+
+    Caption:
+      ![](_page_23_Figure_0.jpeg)
+
+      **Figure S8 Probability density distribution of distance between imidazole rings of histidine under different 
+      coordination modes in MD simulations.**
+    If you should collect and Reason:
+      No, it mentioned MD simulations and distance between imidazole rings of histidine, which is not a solution phase
+
+    Caption:
+      ![](_page_26_Figure_0.jpeg)
+
+      **Figure S11. AFM images of Zn2+, Cu2+ bound and apo fibrils in pH8.0 buffer assembled from VLQ, IIQ, IIH peptide.** 
+      Fibrils were self-assembled at 250 μM peptide concentration with 3 days incubation.
+    If you should collect and Reason:
+      Yes, it mentioned AFM images and fibrils. And you should output the caption text and figure path like:
+
+      caption: 
+        **Figure S11. AFM images of Zn2+, Cu2+ bound and apo fibrils in pH8.0 buffer assembled from VLQ, IIQ, IIH 
+        peptide.** Fibrils were self-assembled at 250 μM peptide concentration with 3 days incubation.
+      path:  _page_26_Figure_0.jpeg
+
+    Caption:
+      ![](_page_30_Figure_0.jpeg)
+
+      **Figure S15. NMR spectra of His2-labeled IIQ fibrils bound with Zn2+.** (A, B) 2D 13C-13C DARR spectra with 500-ms 
+      mixing. (C) 2D 1 H-13C correlation spectra measured at 260 K. Singly and doubly coordinated histidine peaks are assigned 
+      in blue and red, respectively.
+    If you should collect and Reason:
+      No, it mentioned NMR spectra, which is not current focus.
+
+    Caption:
+      ![](_page_21_Figure_0.jpeg)
+
+      **Figure S6. X-ray diffraction images of Zn2+, Cu2+ bound and apo fibrils in pH8.0 buffer assembled from VLQ, IIQ, IIH 
+      peptide.** Fibrils were self-assembled at 250 μM peptide concentration with 3 days incubation.
+    If you should collect and Reason:
+      Yes, it mentioned X-ray diffraction images, which about whether the structure is regular and orderly. and you should
+      output the caption text and figure path like:
+
+      caption: **Figure S6. X-ray diffraction images of Zn2+, Cu2+ bound and apo fibrils in pH8.0 buffer assembled from 
+        VLQ, IIQ, IIH peptide.** Fibrils were self-assembled at 250 μM peptide concentration with 3 days incubation.
+      path:  _page_21_Figure_0.jpeg
+
+    Caption:
+      ![](_page_28_Figure_0.jpeg)
+
+      **Figure S13. The probability density distribution of the distance between β-strands for the IIQ, VLQ, IIH, and IIY 
+      peptide sequences under different protonation states and coordination modes.** The trajectories from the first 100 ns 
+      of simulations were excluded from the statistics.
+    If you should collect and Reason:
+      No, it mentioned words like trajectories, probability density distribution, which is about simulations, not solution
+      phase experiment results.
+
+    Caption:
+      ![](_page_12_Figure_3.jpeg)
+      
+      **Supplementary Fig. 2 | Trp-Phe dipeptide self-assemblies obtained through Zn(II) coordination.** a, Transmission 
+      electron microscopy image of the Trp-Phe dipeptide self-assemblies obtained through Zn(II) coordination. Spherical 
+      nanoparticles with diameter of 160 nm were observed. b, Dynamic lighting scattering data for the Trp-Phe dipeptide 
+      self-assemblies obtained through Zn(II) coordination. The average hydrodynamic diameter of the nanoparticles is 
+      156.7±8.6 nm. Through Zn(II) coordination, spherical nanoparticles of diameter approximately 160 nm were obtained.
+    If you should collect and Reason:
+      Yes, it mentioned words like Transmission electron microscopy image, Dynamic lighting scattering data, which is about
+      solution phase experiment results. and you should output the caption text and figure path like:
+
+      caption: **Supplementary Fig. 2 | Trp-Phe dipeptide self-assemblies obtained through Zn(II) coordination.** a, 
+        Transmission electron microscopy image of the Trp-Phe dipeptide self-assemblies obtained through Zn(II) coordination.
+        Spherical nanoparticles with diameter of 160 nm were observed. b, Dynamic lighting scattering data for the Trp-Phe
+        dipeptide self-assemblies obtained through Zn(II) coordination. The average hydrodynamic diameter of the 
+        nanoparticles is 156.7±8.6 nm. Through Zn(II) coordination, spherical nanoparticles of diameter approximately 160 nm
+        were obtained. 
+      path:  _page_12_Figure_3.jpeg
+
+    Caption:
+      ![](_page_23_Figure_3.jpeg)
+
+      **Supplementary Fig. 12** ׀ **Brightfield and fluorescence microscopy images of A549 cells treated with 10 µg/mL 
+      phosphate-buffered saline (PBS, Control), free DOX and DNP/DOX conjugates.** Compared to A549 cells treated with 
+      free DOX, obvious diminished red fluorescence can be seen from the cells treated with the DNP/DOX conjugates, which 
+      indicated the fluorescence quenching between DOX and the DNP. The blue colour represents the fluorescence signal of 
+      the DNPs. The red colour represents the fluorescence signal of DOX.
+    If you should collect and Reason:
+      No, it is about cell culture experiment results, which is not our focus.
+
+    Caption:
+      <span id="page-4-0"></span>![](_page_4_Figure_3.jpeg)
+
+      Figure 5. Imaging and spectroscopic characterization of the IIQ sequence with and without Zn2+. (A) XRD spectra in the 
+      absence (blue) and presence (pink) of zinc. (B) CD spectra. (C, D) AFM images of IIQ without (C) and with (D) zinc; 
+      scale bar represents 400 nm. (E, F) TEM images showcasing the IIQ morphology without (E) and with (F) zinc; scale bar 
+      denotes 200 nm.
+    If you should collect and Reason:
+      Yes, it mentioned keywords like AFM/TEM/XRD/CD, which about whether the structure is regular and orderly. and you should
+      output the caption text and figure path like:
+
+      caption: 
+        **Figure 5. Imaging and spectroscopic characterization of the IIQ sequence with and without Zn2+.** (A) XRD
+        spectra in the absence (blue) and presence (pink) of zinc. (B) CD spectra. (C, D) AFM images of IIQ without (C) and
+        with (D) zinc; scale bar represents 400 nm. (E, F) TEM images showcasing the IIQ morphology without (E) and with (F)
+        zinc; scale bar denotes 200 nm.
+      path:  _page_4_Figure_3.jpeg
+
+    Caption:
+      <span id="page-3-0"></span>![](_page_3_Figure_3.jpeg)
+
+      Figure 3. Catalytic reaction pathway and the corresponding structures under the coordination mode II. The 3D structures 
+      of complex 1 and TS2/3 are shown. The peptide backbone is represented in cartoon form. Water molecules and the hydrogen 
+      atoms participating in the reaction are depicted with a ball-and-stick model. Histidine side chains and hydrosilane 
+      (denoted in gray) are shown using the licorice representation to detail their involvement in the reaction process.
+    If you should collect and Reason:
+      No, it mentioned catalytic reaction pathway, which is about theoretical chemistry, which is not our focus.
+
+    Caption:
+      ![](_page_22_Figure_0.jpeg)
+
+      **Figure S7. Conformation characterization of fibrils with different metal ions using Far-UV circular dichroism spectra.** 
+      Left panel: the **VLQ** fibrils; right panel: the **IIH** fibrils.
+    If you should collect and Reason:
+      Yes, it mentioned CD, which about whether the structure is regular and orderly. and you should output the caption text 
+      and figure path like:
+
+      caption: 
+        **Figure S7. Conformation characterization of fibrils with different metal ions using Far-UV circular dichroism
+        spectra.** Left panel: the **VLQ** fibrils; right panel: the **IIH** fibrils.
+      path:  _page_22_Figure_0.jpeg
+
+    Caption:
+      ![](_page_11_Figure_4.jpeg)
+
+      **Supplementary Fig. 1** ׀ **Optical and nanomorphological properties of Tyr-Trp and Trp-Trp dipeptide self-assemblies. 
+      a,** Fluorescence excitation and emission spectra of Tyr-Trp self-assemblies. The fluorescence excitation peak of the 
+      Tyr-Trp self-assemblies is approximately 295 nm. The fluorescence emission peak of the Tyr-Trp self-assemblies is 
+      approximately 395 nm, compared to 423nm for the Trp-Phe self-assemblies (Fig. 2d). **b,** Atomic force microscopy image 
+      of the Trp-Trp self-assemblies. The Trp-Trp dipeptides did not self-assemble into organized nanoparticles under the 
+      similar experimental conditions as that of the Trp-Phe dipeptides (Fig. 1d and Supplementary Fig. 2a). **c,** 
+      Fluorescence emission spectra of the Trp-Phe and Trp-Trp self-assemblies. The fluorescence emission peak of the Trp-Trp 
+      self-assemblies is approximately 370 nm, compared to that of 423 nm for the Trp-Phe dipeptide self-assemblies (Fig. 2d).
+    If you should collect and Reason:
+      Yes, it mentioned Atomic force microscopy(AFM), which about whether the structure is regular and orderly. and you should
+      output the caption text and figure path like:
+
+      caption: 
+        **Supplementary Fig. 1** ׀ **Optical and nanomorphological properties of Tyr-Trp and Trp-Trp dipeptide self-assemblies. 
+        a,** Fluorescence excitation and emission spectra of Tyr-Trp self-assemblies. The fluorescence excitation peak of the 
+        Tyr-Trp self-assemblies is approximately 295 nm. The fluorescence emission peak of the Tyr-Trp self-assemblies is 
+        approximately 395 nm, compared to 423nm for the Trp-Phe self-assemblies (Fig. 2d). **b,** Atomic force microscopy image 
+        of the Trp-Trp self-assemblies. The Trp-Trp dipeptides did not self-assemble into organized nanoparticles under the 
+        similar experimental conditions as that of the Trp-Phe dipeptides (Fig. 1d and Supplementary Fig. 2a). **c,** 
+        Fluorescence emission spectra of the Trp-Phe and Trp-Trp self-assemblies. The fluorescence emission peak of the Trp-Trp 
+        self-assemblies is approximately 370 nm, compared to that of 423 nm for the Trp-Phe dipeptide self-assemblies (Fig. 2d).
+      path: _page_11_Figure_4.jpeg
+
+
+  expected_output: >
+    A list of extracted captions including peptide self-assembly results/morphology like:
+      1.
+        caption: 
+          **Figure 5. Imaging and spectroscopic characterization of the IIQ sequence with and without Zn2+.** (A) XRD
+          spectra in the absence (blue) and presence (pink) of zinc. (B) CD spectra. (C, D) AFM images of IIQ without (C) and
+          with (D) zinc; scale bar represents 400 nm. (E, F) TEM images showcasing the IIQ morphology without (E) and with (F)
+          zinc; scale bar denotes 200 nm.
+        path:  _page_4_Figure_3.jpeg
+      2.
+        caption:
+          **Figure S7. Conformation characterization of fibrils with different metal ions using Far-UV circular dichroism
+          spectra.** Left panel: the **VLQ** fibrils; right panel: the **IIH** fibrils.
+        path:  _page_22_Figure_0.jpeg
+
+    NOTE: THERE SHOULD BE NO DUPLICATES IN THE OUTPUT LIST (There might be duplicated figure captions in the article, you need 
+    to watch the text you generated).
+
+  agent: 
+    reasoner
+  output_file:
+    captions.md
+
+fig_understanding:
+  description: >
+    Analyze the scientific figure and its caption to extract **solution-phase experimental parameters** for peptide self-assembly. 
+    Focus on merging missing details from the figure into the caption. Ignore non-solution data (e.g., simulations, solid-state analysis).
+
+    **Key Parameters to Extract**:
+    - **Peptide sequence** (e.g., "KLVFFAE")
+    - **Solvent** (e.g., "10 mM PBS buffer", "water:ethanol 9:1")
+    - **pH** (exact value or inferred from buffer, e.g., "pH 7.4")
+    - **Temperature** (e.g., "25°C", "heated at 80°C for 1h")
+    - **Ionic strength** (if mentioned, e.g., "150 mM CuCl2")
+    - **Peptide Concentration** (e.g., "1 mg/mL", "5 mM")
+    - **Time-dependent conditions** (e.g., "incubated for 24h")
+    - **Aggregation triggers** (e.g., "heparin added", "vortexed")
+    - **Complex Morphology** (e.g., "nanoparticles", "fibrils")
+
+    **Instructions**:
+    1. **Caption Analysis**: Identify gaps in the provided caption (e.g., missing pH, solvent).
+    2. **Figure Analysis**:
+       - Check labels, legends, and schematics for parameters not in the caption.
+       - Use OCR to read text in figure panels (e.g., "Methods" boxes, axis labels).
+    3. **Merge Strategy**:
+       - Add extracted details to the caption **in bold**.
+       - Preserve original caption structure unless it's ambiguous.
+    4. **Validation**:
+       - Cross-check units (e.g., "mM" vs. "µM").
+       - Flag conflicting data (e.g., "pH 7 in caption vs. pH 5 in figure legend").
+
+    **Exclude**:
+    - Non-solution conditions (e.g., "Computation", "MD simulations").
+    - Cellular/vivo data (e.g., "A549 cells", "injected into mice").
+
+    **Example**:
+    - Original caption: "Turbidity of peptide solutions over time."
+    - Extracted from figure: "Peptide: GNNQQNY, 2 mg/mL in 10 mM acetate buffer (pH 4), 37°C."
+    - Merged caption: "Turbidity of **2 mg/mL GNNQQNY in 10 mM acetate buffer (pH 4)** over time at **37°C**."
+
+    And here's the caption:
+
+    START OF THE CAPTION
+
+    {caption}
+
+    END OF THE CAPTION
+
+  expected_output: >
+    A revised caption with **all solution-phase parameters** for the figure and caption like this: 
+    - Original caption: "Turbidity of peptide solutions over time."
+    - Extracted from figure: "Peptide: GNNQQNY, 2 mg/mL in 10 mM acetate buffer (pH 4), 37°C."
+
+    integrate them into:
+    "Turbidity of **2 mg/mL GNNQQNY in 10 mM acetate buffer (pH 4)** over time at **37°C**."
+
+    NOTE: THERE SHOULD BE NO DUPLICATES IN THE OUTPUT LIST (There might be duplicated figure captions in the article, you need 
+    to watch the text you generated). DON'T COPY THE EXAMPLE ABOVE!
+
+collect_all:
+  description: >
+    Parse scientific texts and captions to extract **peptide sequence and their alias including N-terminal modifications
+    and C-terminal modifications**.
+
+    here are the texts:
+
+    START OF THE TEXT
+
+    {text}
+
+    END OF THE TEXT
+
+    And here are the captions
+
+    START OF THE CAPTIONS
+
+    {caption}
+
+    END OF THE CAPTIONS
+
+    **Instructions for Table Generation**:
+
+    1. Process text **sentence by sentence**, focusing on texts like *Tab/Table* or *ABC(Ac-ABBCDDEFF-NH2)*
+    2. Parse the extracted text to extract the sequence(optinally, its N-terminal modification and C-terminal modification) and its names, its 
+       concentration, its solvent, temperature, ion type, pH, self-assembly result, complex morphology.
+    3. The Table should have the following heading:
+      - Peptide Sequence (Required)
+      - Peptide Name (Optional)
+      - N-terminal (Optional)
+      - C-terminal (Optional)
+      - Concentration (Optional)
+      - Solvent (Optinal)
+      - Temperature (Optional)
+      - Ion (Optional)
+      - pH (Optional)
+      - Incubation Time (Optional)
+      - Self-assembly result (Required)
+      - Complex Morphology (Optional)
+    4. The output should be a markdown table, collecting all the information you collected in the texts and captions.
+    5. If you still find it unclear, refer to the following examples, but since these examples are just for your reference
+       and they might be from other articles, so DON'T WRITE IT INTO YOUR FINAL ANSWER.
+
+    **Example**:
+
+    Text:
+    The peptide was IIH(Ac-IHIHIHI-NH2), dissolved in 25mM Tris-HCl buffer (pH 8.0) at 1 mg/mL, and incubated at 37°C for 3 days with or 
+    without ZnCl2. The final peptide: ion ratio was 1:4, a clear fibril was formed, as shown in the figure.
+
+    Table:
+    | Sequence | Name | N-terminal | C-terminal | Concentration |     Solvent     | Temperature | Ion | pH  | Time | Self-assembly | Complex Morphology |
+    | -------  | ---  | ---------- | ---------- | ------------- | --------------- | ----------- | --- | --- | ---- | ------------- | ------------------ |
+    | IHIHIHI  | IIH  |     Ac     |     NH2    |    1 mg/mL    | Tris-HCl buffer |      37     |  Zn | 8.0 | 72h  |      YES      |       fibril       |
+
+    Note:
+    None
+    
+    Reason:
+    The text says that the peptide is IIH(Ac-IHIHIHI-NH2), left is the N-terminal modification, right is the C-terminal modification, actual sequence 
+    is IHIHIHI, the concentration is 1 mg/mL, the solvent is 25mM Tris-HCl buffer, the temperature is 37°C, the ion is ZnCl2, the pH is 8.0, 3 days mean
+    72 hours. They said there's a clear fibril, so it's self-assembly, is a YES and the complex morphology is fibril.
+
+    Text:
+    The polypentapeptides poly(ValGly GlyLeuGly) and poly(ValGlyGlyValGly) were chemically synthesized according to the procedures previously 
+    developed by Tamburro and colleagues. Fibrils were generated by suspending the dry powder peptide at a concentration of 1.0 mg/ml in Milli-Q 
+    water (Millipore Corporation, Billerica, MA) and incubating the solution in a vial tube for 3-5 weeks at 27°C to obtain mature amyloid-like 
+    fibrils. There's no need for note, since the required information like sequence and self-assembly result are all in the text.
+
+    Table:
+    | Sequence | Name | N-terminal | C-terminal | Concentration |     Solvent     | Temperature | Ion | pH  | Time | Self-assembly | Complex Morphology |
+    | -------- | ---  | ---------- | ---------- | ------------- | --------------- | ----------- | --- | --- | ---- | ------------- | ------------------ |
+    |   VGGLG  |  NA  |     NA     |     NA     |    1 mg/mL    |  Milli-Q water  |      27     |  NA | 7.0 | 504h |      YES      |amyloid-like fibrils|
+    |   VGGVG  |  NA  |     NA     |     NA     |    1 mg/mL    |  Milli-Q water  |      27     |  NA | 7.0 | 504h |      YES      |amyloid-like fibrils|
+    
+    Note:
+    None
+
+    Reason:
+    The text says that the peptide is poly(ValGly GlyLeuGly) and poly(ValGlyGlyValGly), after you converted it into one-letter sequence, the 
+    sequences are VGGLG and VGGVG, there're no N-terminal modification and C-terminal modification, so they will be NA, the concentration is 
+    1.0 mg/ml, the solvent is Milli-Q water, which is just extra-clean water, at the temperature of 27°C for 3-5 weeks, which means 504 
+    hours(at least), they said there's a mature amyloid-like fibrils, so its self-assembly is a YES and the complex morphology is amyloid-like 
+    fibrils. There's no need for note, since the required information like sequence and self-assembly result are all in the text.
+
+    Text:
+    K18 (I260C/C291A/C322A) tau (10 μM in 50mM ammonium acetate buffer, pH 7.2) was incubated for 24 h at 37 °C under quiescent conditions in 
+    the presence of 2.5 μM heparin (MW3000, Sigma-Aldrich). At low pH, where the protein is at least partially unfolded, the solution turned 
+    into a viscous gel after several hours. When this gel was examined by electron microscopy and other techniques it was found to contain 
+    well-defined fibrils with all the characteristics of those associated with the amyloid diseases (Fig. 2)."  
+
+    Table:
+    | Sequence |           Name              | N-terminal | C-terminal | Concentration |        Solvent        | Temperature | Ion | pH  | Time | Self-assembly | Complex Morphology |
+    | -------- | --------------------------- | ---------- | ---------- | ------------- | --------------------- | ----------- | --- | --- | ---- | ------------- | ------------------ |
+    |   NA     | K18 (I260C/C291A/C322A) tau |     NA     |     NA     |     10μM      |ammonium acetate buffer|      37     |  NA | 7.2 | 24h  |      YES      |amyloid-like fibrils|
+
+    Note: 
+    The information about sequence is missing and the N-terminal and C-terminal of K18 (I260C/C291A/C322A) tau is unknown.
+
+    Reason:
+    The text says that the peptide is K18 (I260C/C291A/C322A) tau, but the sequence is not clearly stated, so it's NA, the concentration is
+    10 μM, the solvent is 50mM ammonium acetate buffer, at the temperature of 37°C for 24 hours, they said there's a well-defined fibrils, 
+    so its self-assembly is a YES and the complex morphology is amyloid diseases associated fibrils, which is amyloid-like fibrils. Sequence is
+    required, so the note is about the sequence and the N-terminal and C-terminal of K18 (I260C/C291A/C322A) tau is unknown.
+
+  expected_output: >
+    A table with all the information you collected in the texts and captions like examples above, and a note about if you think required information is 
+    missing or unclear after the markdown table like:
+
+    Table:
+    | Sequence | Name | N-terminal | C-terminal | Concentration |     Solvent     | Temperature | Ion | pH  | Time | Self-assembly | Complex Morphology |
+    | -------- | ---  | ---------- | ---------- | ------------- | --------------- | ----------- | --- | --- | ---- | ------------- | ------------------ |
+    |   VGGLG  |  NA  |     NA     |     NA     |    1 mg/mL    |  Milli-Q water  |      27     |  NA | 7.0 | 504h |      YES      |amyloid-like fibrils|
+    |   VGGVG  |  NA  |     NA     |     NA     |    1 mg/mL    |  Milli-Q water  |      27     |  NA | 7.0 | 504h |      YES      |amyloid-like fibrils|
+    Note: 
+    None
+
+
+    Or when required information is missing:
+
+    Table:
+    | Sequence | Name | N-terminal | C-terminal | Concentration |     Solvent     | Temperature | Ion | pH  | Time | Self-assembly | Complex Morphology |
+    | -------- | ---  | ---------- | ---------- | ------------- | --------------- | ----------- | --- | --- | ---- | ------------- | ------------------ |
+    |   NA     | EAK16|     NA     |     NA     |    1 mg/mL    | Phosphate sodium|      27     |  NA | 7.0 | 504h |      NA       |amyloid-like fibrils|
+    Note: 
+    The information about self-assembly is missing and the sequence, N-terminal and C-terminal of EAK16 is unknown.
+    
+
+relation_extract:
+  description: >
+    Given the experimental conditions extracted by task collect_text and the figure captions extracted by collect_fig, 
+    extract related figure and the experimental conditions.
+
+    To define the related figure and experimental conditions, we define if the figure caption saying about a characterization 
+    method which was mentioned in the experimental conditions' context, we think it's related.
+
+    For further explain our rule, here are some few-shot examples:
+
+    Caption and Text:
+      2.
+        caption: 
+          **Figure S11. AFM images of Zn2+, Cu2+ bound and apo fibrils in pH8.0 buffer assembled from VLQ, IIQ, IIH 
+          peptide.** Fibrils were self-assembled at 250 μM peptide concentration with 3 days incubation.
+        path:  _page_26_Figure_0.jpeg
+      1. 
+        text: 
+          Dissolve lyophilized peptide in pH2.0 HCl to make a 2 mM storage solution. Dilute 2 mM peptide solution into 25 mM
+          Tris-HCl buffer (pH8.0) at ~8 fold. For zinc buffer, we add 0.1 M zinc storage buffer to the sample with the final Zn2+
+          ion concentration at 1mM. For Cu2+ sample, the buffer exchange to 25 mM HEPES at pH 8.0. All the fibrils were incubated
+          quiescently at room temperature for 3 days and the final peptide: ion ratio = 1:4.
+        reason:
+          It contains information about pH, peptide concentration, solution, solution concentration, metal ion, ion 
+          concentration, temperature, incubation time.
+        context:
+          Under Experiment/Method Section, talking about fibril sample preparation for AFM and X-ray diffraction.
+
+    If they are related and Reason:
+      Yes, because the figure caption says about AFM images of Zn2+, Cu2+, and you should output a topic and mapping:
+      AFM imaging
+      caption_2: text_1
+
+    Caption and Text:
+      3.
+        caption: 
+          **Figure S10. XRD pattern of the VLQ fibrils.** The XRD pattern of the VLQ fibrils assembled from the 1 mM stock
+          solution of VLQ peptide in pH 8.0 buffer with 5 mM Zn2+.
+        path:  _page_25_Figure_0.jpeg
+      2. 
+        text:  
+          Peptides were obtained using solid phase peptide synthesis and purchased from GL Biochem. (Shanghai) Ltd. The 
+          peptide was purified using HPLC and the quality was checked by LC-MS. Purified lyophilized peptides were dissolved 
+          in pH 2 hydrochloric acid to make a 5.5 mM stock solution. The working stock solution was obtained by mixing 45 μL 
+          5.5 mM peptide stock solution, 10 μL 100 mM cation (Zn2+ or Cu2+), 10 μL isopropanol and 935 μL 25 mM pH 8 TRIS buffer. 
+          And the final peptide: ion ratio is about 1:4. Each working stock solution was placed in a screw thread headspace vial 
+          and incubated for 48 hours. Then 20 μL Me2PhSiH was added to the self-assembling fibril aliquot and the reaction reacts 
+          for 8 hours under shaking conditions at 40°C . Then the reaction system was move to low temperature environment (below 
+          0°C ) to stop reaction."  
+        reason:
+          This chunk includes pH (2 and 8), peptide concentration (5.5 mM), metal ion (Zn2+ or Cu2+), ion concentration (100 mM), 
+          temperature (40°C), incubation time (48 hours), and self-assembly result, which are all relevant to solution-phase 
+          experimental conditions.  
+        context: Found in the **Experimental Methods** section, discussing the preparation and incubation of peptide solutions 
+          for catalytic hydrogen production.
+
+    If they are related and Reason:
+      No, because the figure caption says about XRD while the text is discussing catalytic hydrogen production.
+
+    Caption and Text:
+      1.
+        caption: 
+          **Figure 5. Imaging and spectroscopic characterization of the IIQ sequence with and without Zn2+.** (A) XRD
+          spectra in the absence (blue) and presence (pink) of zinc. (B) CD spectra. (C, D) AFM images of IIQ without (C) and
+          with (D) zinc; scale bar represents 400 nm. (E, F) TEM images showcasing the IIQ morphology without (E) and with (F)
+          zinc; scale bar denotes 200 nm.
+        path:  _page_4_Figure_3.jpeg
+      4. 
+        text: 
+          The peptide stock solution was prepared by dissolving the peptides using pH 2 HCl to the concentration of 1 mM. 
+          Then the 1 mM stock solution was diluted into 0.1 mM using 25 mM pH 8 PB buffer with 5 mM or without cations, and 
+          incubated for 36 hours. The CD spectra of all samples were recorded using a Chirascan V100 (Applied Photophysis, UK)
+          spectrophotometer. Three runs were applied for each sample. A quartz cuvette with a width of 1mm was used for measuring.
+        reason:
+          It contains information about pH, peptide concentration, solution, solution concentration, metal ion, ion 
+          concentration, temperature, incubation time.
+        context:
+          Under Experiment/Method Section, talking about fibril sample preparation for CD spectra.
+
+    If they are related and Reason:
+      Yes, because the figure caption says subfigure B is about CD spectra, and you should output the topic and a mapping:
+      CD spectra
+      caption_1(B): text_4
+      
+    Caption and Text:
+      8.
+        caption: 
+          **Figure S6. X-ray diffraction images of Zn2+, Cu2+ bound and apo fibrils in pH8.0 buffer assembled from VLQ, 
+          IIQ, IIH peptide.** Fibrils were self-assembled at 250 μM peptide concentration with 3 days incubation.
+        path:  _page_21_Figure_0.jpeg
+      5.
+        text:
+          The peptide stock solution was prepared by dissolving the peptides using pH 2 HCl to the concentration of 1mM. Then the 
+          1 mM stock solution was diluted into 0.1 mM using 25 mM pH 8 PB buffer with 5 mM or without cations. 5 μL samples after 
+          different incubation times were adsorbed onto 300-mesh copper grids for 1 min, and then the sample aliquot was wicked 
+          off with filter paper. Then the grid was washed with 5μL ddH2O twice. Finally, the grid was stained with 5μL 2% uranyl 
+          acetate for 1 min.
+        reason: Contains pH, peptide concentration, solution, and metal ion.
+        context:
+          Under Experiment/Method Section, talking about fibril sample preparation for TEM images.
+
+    If they are related and Reason:
+      No, because the figure caption says it is about X-ray diffraction, while the text is talking about TEM images.
+
+  expected_output: >
+    you should give out a list of related caption-text mappings and their topic in two lines like:
+
+    AFM imaging
+    caption_2: text_1
+
+    CD spectra
+    caption_1(B): text_4
+
+    Topics should separated by a newline.
+  agent: 
+    reasoner
+  output_file:
+    relations.md
+
+extract:
+  description: >
+    For each solution-based experiment text chunk and extracted figure captions, extract:  
+      - Full-Length Peptide Sequence (e.g., VQIINK, IHIHIQI).
+      - pH (numeric; infer for buffers, e.g., Na-Phosphate = pH 7.4).
+      - Concentration (without converting units: mg/mL or mM are fine).
+      - Solution (e.g., Na-Phosphate, Na-Citrate, Tris-HCl).
+      - Solution concentration (with units, e.g., 0.1 M).
+      - Metal ion (e.g., Zn²⁺, Cu²⁺; exclude buffer ions like Na⁺/Cl⁻).
+      - Metal ion concentration (with units, e.g., 1 mM).
+      - Temperature (°C; note ranges if applicable).
+      - Incubation time. (days, hours, or etc.)
+      - Characterization method: merge them into one row if there are multiple characterization methods were used for
+        one condition (e.g. CD/turbidity).
+      - Self-Assembly Outcome:
+        - `Yes`/`No` based on explicit claims (e.g., *“formed fibrils”*).
+        - If results are in figures: `Yes/No (see Fig. X)` or `Not stated`.
+
+    Key Rules:
+      - **Full peptide sequence**: If you find ABC(AABBCCDD), indicating a
+        peptide with a sequence of ABBBCCDD with short form ABC, extract the full sequence (AABBCCDD).
+      - **Map name to sequence**: If you find a name like PREP1, extract the sequence from the context.
+      - **One letter sequence only**: Always use one-letter amino acid sequence. If you find a three-letter sequence,
+        convert it to one-letter using this map:
+          - A: Ala, R: Arg, N: Asn, D: Asp, C: Cys, Q: Gln, E: Glu,
+            G: Gly, H: His, I: Ile, L: Leu, K: Lys, M: Met, F: Phe,
+            P: Pro, S: Ser, T: Thr, W: Trp, Y: Tyr, V: Val
+        Also, note that WF(Trp-Phe) is different from FW(Phe-Trp).
+      - **Concentration**: It must be a number following a unit (e.g., 2.5 mM, 0.5 mg/mL).
+      - **Metal ions only**: Exclude buffer ions (Na⁺, Cl⁻, K⁺).
+      - **Temperature**: If not specified, assume 25(°C), all using celsius, so no units allowed.
+      - **Incubation time**: It must be a number followed by a unit (e.g., 24 h, 10 min, 3 days).
+      - **Self-Assembly Result**: If the results are clearly stated in text, use `Yes`/`No`. If results
+          are not clealy stated, note it as `[in fig]`.
+      - **Characterization**: If a sample is examining by multiple methods, write them in one row and
+          split them by slashes (e.g., CD/AFM/TEM).
+      - **Multi-value handling**: Split entry for parrallel multiple experiments. (e.g., Zn²⁺ and Cu²⁺ → 2 entries).
+      - **Figure Reference**: If the results are in figures, note the figure reference (e.g., Fig. S13a).
+      - **Table Completion**: If some entries are missing, leave them `NA`. If some entries are in figures,
+        leave them as [in fig].
+
+  expected_output: >
+    A table be like:
+      | Peptide  | pH  | Concentration |   Solution   | Solution Concentration | Metal Ion | Ion Concentration | Temperature | Incubation Time | Characterization | Self-Assembly | Figure Reference |  
+      |----------|-----|---------------|--------------|------------------------|-----------|-------------------|-------------|-----------------|------------------|---------------|------------------|  
+      |  VQIINK  | 7.4 | 2.5 mM        | Na-Phosphate |         50 mM          |    Zn²⁺   |      1 mM         |   [in fig]  |      24 h       |      TEM/AFM     |    [in fig]   |     Fig. S13a    |  
+      |  VQIVYK  | 7.4 | 2.5 mM        | Na-Phosphate |         50 mM          |    Cu²⁺   |      0.5 mM       |     25      |      2 days     |      TEM/AFM     |       Yes     |     Fig. S13d    |  
+  agent: reasoner
+
+validate:
+  description: >
+    Validate the extracted table from the previous step.
+    Check if the information is consistent with the original text and
+    match following specs:
+    - Peptide, rethink if it's a full-length sequence(e.g. Is IIQ mentioned earlier and it's actually Ac-IHIHIQI-NH2?).
+    - pH, it need to be a numeric value like 7.4, or 8, or 8~ indicating it's inferred.
+    - Peptide Concentration, it need to be a numeric value like 50 mM, 100mg/mL, 50~ mM indicating it's inferred.
+    - Solution, it need to be a buffer/solvent like PBS, or a combination like PBS/EDTA and it shouldn't contain pH, metal ion.
+    - Ion, it need to be a metal ion like Zn²⁺, Cu²⁺.
+    - Ion Concentration, it need to be a numeric value like 50 mM, 100mg/mL, 50~ mM indicating it's inferred.
+    - Temperature, it need to be a numeric value like 37°C, 25°C or RT in case it's missing.
+    - Incubation Time, it need to be a numeric value like 48h, 30mins, 7 days.
+    - Characterization Method, it need to be methods like CD, TEM, AFM, not something like catalytic hydrogen production, which is irrelevant to morphology.
+    - Self-Assembly, it need to be a yes/no or a description of the self-assembly, if you infer it might be visualized in figure, left it as 'in figure'.
+    - Figure Reference, it need to be like Fig 1, Fig S1.
+
+    For every row, there should be only one value for every column except Characterization Method and Figure Reference. If you found it necessary 
+    to split a row into multiple rows or to remove bad rows, do it.
+
+    If any information is inconsistent or missing, find it in text.
+    If it's not found in text but some caption indicating it might be
+    in a figure, find the figure caption and reference figure path.
+
+    After this validation, you should have:
+      - A table with the validated information, containing the same columns as the extracted information.
+      - Notes indicating what might be missing and need VLM for figure understanding, missing facts that might need Web searching.
+
+  expected_output: >
+    The validated table be like:
+      | **Peptide/Protein** | **pH** | **Concentration** | **Solution** | **Metal Ion** | **Ion Concentration** | **Temperature** | **Incubation Time** | **Characterization** | **Self-Assembly** | **Figure Reference** |  
+      |---------------------|--------|-------------------|--------------|----------------|------------------------|---------------|----------------------|-----------------------|-------------------|-----------------------|  
+      | K18 (Tau)           | 7.4    | 25 μM             | 5 mM Na-Phosphate | NA | NA | 37 °C | 24 h | CD, Turbidity | Yes | Fig. 2 |  
+      | VQIINK        | 7.4    | 2.5 mM            | 50 mM Na-Phosphate | Zn²⁺ | 1 mM | 5-55 °C | 10 min/temp | Turbidity | Yes (LLPS) | Fig. S13a |  
+      | VQIVYK        | 7.4    | 2.5 mM            | 50 mM Na-Phosphate | Cu²⁺ | 0.5 mM | 5-55 °C | 10 min/temp | Turbidity | Yes (LLPS) | Fig. S13d |  
+    Notes indicating what might be missing and need further refine, only ask necessary questions:
+      - For figures, give out figure id, and a question about what you want to know
+        (e.g. Fig S12., Tell me time mentioned in this figure).
+      - For unknow facts, give out keywords suitable for search engine(e.g. K18 (Tau) sequence).
+  agent: reasoner

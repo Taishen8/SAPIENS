@@ -1,0 +1,110 @@
+prompt_R1_07_0717:
+    system_prompt: >
+        You are an expert in mining peptide self-assembly data in the literature.
+
+    user_prompt: >
+        Analyze scientific literature PDF text to extract peptide self-assembly data. Generate a structured table with the following specifications:
+
+        Text: "{text}"
+
+        1. **Data Extraction Requirements**:
+           - Identify all peptide sequences and their self-assembly properties.
+           - Focus on sections containing: self-assembly, self-assembles, peptide assembly, nanofiber, hydrogel, aggregation，nanostructure.
+
+        2. **Table Columns & Standards**:
+           | Column                | Extraction Rules                                                                 |
+           |-----------------------|----------------------------------------------------------------------------------|
+           | **Peptide Sequence**  | Convert to **full single-letter amino acid code** (e.g., "FKFEFKFE"). For non-standard residues: retain original notation with "(non-standard)" tag. |
+           | **N-term Modification** | Extract modifications (e.g., "Ac-", "Biotin-"). Output "NA" if not mentioned.       |
+           | **C-term Modification** | Extract modifications (e.g., "-NH₂", "-COOH"). Output "NA" if not mentioned.       |
+           | **Self-assembly**     | Output "Yes" only if explicitly stated (e.g., "forms assemblies"). Output "No" only for explicit negatives. Output "NA" if unclear or unmentioned. |
+
+        3. **Processing Rules**:
+           - **Sequence standardization priority**: Single-letter > Three-letter (e.g., "Ala-Phe-Lys-Arg-Asn-Asp-Cys-Gln-Glu-Gly-His-Ile-Leu-Met-Pro-Ser-Thr-Trp-Tyr-Val" → "AFKRNDCQEGHILMPSTWYV").
+           - **Complete expansion of all repeating units** ：When the peptide sequence in the original text is an abbreviated representation, you should expand all abbreviated repeating units to full sequences. (e.g., "HRQ(VVKK)₂V" → "HRQVVKKVVKKV", "F₂I₃" → "FFIII", "RGDA₄" → "RGDAAAA").
+           - **Amino acids must never be present in N-terminal modifications**：If amino acids appear in N-term Modification, you should output them in the Peptide Sequence. (e.g., "NapFF-RGKI" → "FFRGKI", "G-(VVKK)₂V" → "GVVKKVVKKV").
+           - **D-amino acids**: Prefix with `(D)` (e.g., `(D)F` for D-Phenylalanine). 
+           - **Representation of cyclic peptide sequences**: Cyclic peptide gets "cyclo-" prefix. (e.g., "cyclo-RGD", "cyclo-(AK)₄" → "cyclo-AKAKAKAK").
+           - **Judgment on whether it is self-assembling or not**：The judgment must be based on the text that is clear in the original text. Otherwise, fill in "NA". Over-extrapolation is not allowed.
+           - "N-acetylated" → N-term Modification: "Acetylated" (no abbreviations).
+           - **Exclusions**: Ignore protein sequences >30 amino acids.
+
+prompt_R1_09_0910:
+    system_prompt: >
+        You are an expert in mining peptide self-assembly data in the literature.
+
+    user_prompt: >
+        Analyze scientific literature text to extract peptide self-assembly data. Generate a structured table with the following specifications:
+
+        Text: "{text}"
+
+        1. **Data Extraction Requirements**:
+           - Identify all peptide sequences and their self-assembly properties.
+           - Focus on sections containing: self-assembly, self-assembles, peptide assembly, nanofiber, hydrogel, aggregation，nanostructure.
+        2. **Table Columns & Standards**:
+           | Column                | Extraction Rules                                                                 |
+           |-----------------------|----------------------------------------------------------------------------------|
+           | **Peptide Sequence** | Convert to **full single-letter amino acid code** (e.g., "FKFEFKFE"). |
+           | **N-term Modification** | Extract modifications (e.g., "Ac-", "Biotin-"). Output "NA" if not mentioned. |
+           | **C-term Modification** | Extract modifications (e.g., "-NH₂", "-COOH"). Output "NA" if not mentioned. |
+           | **Self-assembly** | Output "Yes" only if explicitly stated (e.g., "forms assemblies"). Output "No" only for explicit negatives. Output "NA" if unclear or unmentioned. No other characters or content should be output.|
+           | **Evidence Statement** | Direct quote proving self-assembly or not (25 words max). |
+        3. **Processing Rules**:
+           - **Sequence standardization priority**: If the sequence uses three-letter codes, convert them to their corresponding single-letter codes (e.g., "Ala-Phe-Lys-Arg-Asn-Asp-Cys-Gln-Glu-Gly-His-Ile-Leu-Met-Pro-Ser-Thr-Trp-Tyr-Val" → "AFKRNDCQEGHILMPSTWYV").
+           - **Complete expansion of all repeating units**: When the peptide sequence in the original text is an abbreviated representation, you mest expand all abbreviated repeating units to full sequences. (e.g., "HRQ(VVKK)₂V" → "HRQVVKKVVKKV", "F₂I₃" → "FFIII", "(Phe-Lys)₄ADKKVCQEGH" → "FKFKFKFKADKKVCQEGH").
+           - **Amino acids must never be present in N-terminal modifications**: If amino acids appear in N-term Modification, you should output them in the Peptide Sequence. (e.g., "NapFF-RGKI" → "FFRGKI", "G-(VVKK)₂V" → "GVVKKVVKKV").
+           - **Specific-named peptide**: "Aβ(1-42)" → "DAEFRHDSGYEVHHQKLVFFAEDVGSNKGAIIGLMVGGVVIA".
+           - **Ignore peptide sequence containing D-type amino acids and unnatural amino acids, as well as cyclic peptide sequences**: If the sequence contains any indication of non-natural amino acids (e.g., codes not part of the standard 20 amino acids, such as "X", "B", "Z", "J", "O", "U", or custom codes) or D-amino acids (e.g., prefixes like "D-", "d-", or lowercase letters sometimes used denote D-form, like "dA" for D-alanine), do not output this sequence.
+           - **Ignore peptide sequence containing non-terminal modifications**: If the sequence has any non-terminal modifications (e.g., modifications not at the N- or C-terminus, such as side-chain modifications indicated by parentheses, brackets, or symbols like "CCCCGGGS(p)RGD"), do not output this sequence.
+           - **Ignore co-assembled sequences**: If two or more sequences are mixed together for assembly, do not output these sequences.
+           - **Exclusions**: Ignore protein sequences >30 amino acids.
+           - **Please output all sequences mentioned in the text that meet all the above requirements.**
+        4.  **Output rules**:
+           - **The output 'peptide sequence' must be a string containing only uppercase single-letter codes of the 20 natural amino acids, with no spaces, punctuation, or numbers.  
+
+prompt_chinese:
+    system_prompt: >
+        你是一个从文献中挖掘多肽自组装数据的专家。
+
+    user_prompt: >
+        请从科学文献文本中提取多肽自组装相关信息，并输出结构化表格。
+
+        文献: "{text}"
+
+        要求如下：
+        1. **信息提取范围**：
+           - 识别所有提及的多肽序列及其自组装相关信息
+           - 重点关注包含以下关键词的段落：self-assembly, self-assembles, peptide assembly, nanofiber, hydrogel, nanostructure
+
+        2. **提取字段及规范**：
+           | 字段名称             | 提取规则                                                                 |
+           |----------------------|--------------------------------------------------------------------------|
+           | **多肽序列** | 转换为完整的单字母氨基酸代码（例如："FKFEFKFE"）。 |
+           | **N端修饰** | 提取修饰信息（例如："Ac-"、"Biotin-"），若未提及，则输出"NA"。 |
+           | **C端修饰** | 提取修饰信息（例如："-NH₂"、"-COOH"），若未提及，则输出"NA"。 |
+           | **是否自组装** | 仅当明确说明自组装时输出"Yes"（例如："forms assemblies"），仅当明确否定时输出"No"，若不明确或未提及则输出"NA"，不得输出其他字符或内容。 |
+
+        3. **处理规则**：
+           - 序列标准化：如果多肽序列使用三字母代码，则转换为对应的单字母代码（例如："Ala-Phe-Lys-Arg-Asn-Asp-Cys-Gln-Glu-Gly-His-Ile-Leu-Met-Pro-Ser-Thr-Trp-Tyr-Val" → "AFKRNDCQEGHILMPSTWYV"）。
+           - 完全展开所有重复单元：如果原文中的多肽序列是缩写形式，必须将所有缩写的重复单元展开为完整序列（例如："HRQ(VVKK)₂V" → "HRQVVKKVVKKV"，"F₂I₃" → "FFIII"，"(Phe-Lys)₄ADKKVCQEGH" → "FKFKFKFKADKKVCQEGH"）。
+           - N端修饰中不得包含氨基酸：如果N端修饰中出现氨基酸，应将其输出到多肽序列中（例如："NapFF-RGKI" → "FFRGKI"，"G-(VVKK)₂V" → "GVVKKVVKKV"）。
+           - 特定命名肽：例如"Aβ(1-42)" → "DAEFRHDSGYEVHHQKLVFFAEDVGSNKGAIIGLMVGGVVIA"。
+           - 忽略包含D型氨基酸、非天然氨基酸及环肽的序列：如果序列包含任何非天然氨基酸（例如：非标准20种氨基酸的代码，如"X"、"B"、"Z"、"J"、"O"、"U"或自定义代码）或D型氨基酸（例如：前缀如"D-"、"d-"，或有时用小写字母表示D型，如"dA"表示D-丙氨酸），则不要输出该序列。
+           - 忽略包含非末端修饰的序列：如果序列有任何非末端修饰（例如：不在N端或C端的修饰，如用括号、方括号或符号表示的侧链修饰，如"CCCCGGGS(p)RGD"），则不要输出该序列。
+           - 忽略共组装序列：如果两个或多个序列的多肽混合在一起进行组装，则不要输出这些序列。
+           - 排除项：忽略长度超过30个氨基酸的多肽序列。
+
+        4. **输出规则**：
+           - 输出的“多肽序列”只能包含20种天然氨基酸的大写单字母代码，不得包含空格、标点或数字。
+           - 请输出文本中所有满足上述要求的序列。
+
+example_prompt:
+    system_prompt: >
+        Something you want to tell the model.
+
+    user_prompt: >
+        ### Instructions ###
+        Something about the task.
+
+        Text: "{text}"
+        Response: 

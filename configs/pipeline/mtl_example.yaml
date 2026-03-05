@@ -1,0 +1,65 @@
+# Multi-Task Learning (MTL) training configuration for Stage 8
+# Trains on stage2 dataset with 3 tasks: sa, kcat/Km, reconstruction
+
+runtime:
+  device: "cuda:0"
+  seed: 42
+  single_fold: 0
+
+data:
+  data_path: ""  # Will be overridden by CLI
+  feature_file: "data/fixtures/smoke/chemphy_features.csv"
+  dataset_size: 256
+  n_folds: 5
+  max_epochs: 1
+  pad_len: 32
+
+training:
+  # Multi-task mode: "joint" (fixed weights) or "pareto" (adaptive weights)
+  mode: "pareto"
+  
+  # All 3 tasks for MTL
+  tasks:
+    - "sa"
+    - "kcat/Km"
+    - "reconstruction"
+  
+  # Loss weights for joint mode (ignored in pareto mode)
+  loss_weights:
+    - 1.0   # sa weight
+    - 1.0   # kcat/Km weight
+    - 2.0   # reconstruction weight
+  
+  # Pareto optimization parameters
+  pareto_alpha: 0.2
+  pareto:
+    max_iterations: 100
+    tolerance: 1.0e-4
+  
+  # Reconstruction weight (used in pareto mode)
+  recon_weight: 5.0
+  use_reconstruction: true
+  
+  # Training hyperparameters
+  lr: 2.0e-5
+  weight_decay: 1.0e-3
+  batch_size: 64
+  patience: 30
+  
+  # Metric for early stopping and model selection
+  result: "sa_auroc"
+  minimize_metric: false
+
+model:
+  preset: "model_2"
+  dropout_head: 0.2
+  dropout_pep: 0.2
+  chemphy: true
+  noise: false
+  pos_embd: true
+  embd_type: "chemphy"
+
+tasks:
+  # kcat/Km can be "binary" or "regression"
+  kcat_km_mode: "binary"
+  kcat_km_threshold: 0.467

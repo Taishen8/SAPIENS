@@ -1,0 +1,42 @@
+runtime:
+  device: "cuda:0"     # "cuda:0", "cuda:1", "cpu", or "auto"
+  seed: 42
+  single_fold: 0
+
+data:
+  data_path: "../data/processed/PU_stage2_1202.csv"
+  feature_file: "../data/processed/SP5_new.csv"
+  dataset_size: 50000
+  n_folds: 5
+  max_epochs: 300
+  pad_len: 32
+
+training:
+  mode: "pareto"       # "single_task" | "joint" | "pareto"
+  tasks: ["kcat/Km", "reconstruction"]  # Only train kcat/Km and reconstruction (no SA)
+  lr: 2.0e-5
+  weight_decay: 1.0e-3
+  batch_size: 256
+  patience: 150
+  result: "kcat/Km_ndcg"  # Focus on kcat metric for early stopping
+  minimize_metric: false
+  pareto_alpha: 0.2
+  pareto_max_iterations: 100
+  pareto_tolerance: 1e-4
+  loss_weights: [1.0, 1.0]  # [kcat_km_weight, recon_weight] - not used in pareto but kept for reference
+
+model:
+  preset: "model_2"    # "model_0" | "model_1" | "model_2"
+  dropout_head: 0.2
+  dropout_pep: 0.2
+  chemphy: true
+  noise: false
+  pos_embd: true
+  embd_type: "chemphy"
+
+tasks:
+  kcat_km_mode: "regression"     # "binary" or "regression"
+  kcat_km_threshold: 0.467
+  sa_class_weights: null
+  kcat_km_class_weights: null
+

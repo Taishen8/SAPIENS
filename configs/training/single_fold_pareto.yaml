@@ -1,0 +1,37 @@
+runtime:
+  device: "cuda:0"     # "cuda:0", "cuda:1", "cpu", or "auto"
+  seed: 42
+  single_fold: 0
+
+data:
+  data_path: "../data/processed/PU_stage2_1202.csv"
+  feature_file: "../data/processed/SP5_new.csv"
+  dataset_size: 50000
+  n_folds: 5
+  max_epochs: 300
+  pad_len: 32
+
+training:
+  mode: "pareto"       # "single_task" | "joint" | "pareto"
+  lr: 2.0e-5
+  weight_decay: 1.0e-3
+  batch_size: 256
+  patience: 150
+  result: "kcat/Km_ndcg"
+  minimize_metric: false
+  pareto_alpha: 0.2
+  loss_weights: [1.0, 1.0, 2.0]
+  use_reconstruction: true
+  recon_weight: 5.0
+
+model:
+  preset: "model_2"    # "model_0" | "model_1" | "model_2"
+  dropout_head: 0.2
+  dropout_pep: 0.2
+  chemphy: true
+  noise: false
+  pos_embd: true
+  embd_type: "chemphy"
+
+tasks:
+  kcat_km_mode: "regression"     # "binary" or "regression"

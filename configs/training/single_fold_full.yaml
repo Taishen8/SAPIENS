@@ -1,0 +1,123 @@
+## Full single-fold training config
+##
+## This file intentionally exposes every training/model/data/task knob that is currently
+## consumed by the codebase (TrainingConfig, ModelConfig, ModelFactory, DataManager).
+##
+## Notes:
+## - You can keep using `model.preset`, or override architecture fields explicitly.
+## - `training.pareto_alpha` and `training.recon_weight` are currently not used by the
+##   Pareto implementation / loss wiring (kept for backward-compatibility & future use).
+## - Pareto solver knobs ARE used: `training.pareto_max_iterations` / `training.pareto_tolerance`.
+
+runtime:
+  # Device to use: "cpu", "cuda:0", "cuda:1", or "auto" (auto picks cuda:0 if available)
+  device: "cuda:0"
+  # Seed used for reproducible fold splitting and dataset sampling
+  seed: 42
+  # Train only this fold index (0-based). Use null to train all folds.
+  single_fold: 0
+
+data:
+  # CSV path with at least `seq` and task columns (see dataset code)
+  data_path: "../data/processed/PU_stage2_1202.csv"
+
+  # If set (>0), datasets will sample/iterate to this many samples per epoch.
+  dataset_size: 50000
+
+  # Cross-validation folds
+  n_folds: 5
+
+  # Training epochs
+  max_epochs: 300
+
+  # Sequence length after adding special tokens; typical default is 30+2
+  pad_len: 32
+
+  # Currently not used by training loop, but exposed for completeness.
+  early_stopping_window: 3
+
+  # Feature file can be configured here (also supported under training/model)
+  feature_file: "../data/processed/SP113.csv"
+
+training:
+  # Training mode:
+  # - "single_task": train only `primary_task`
+  # - "joint": weighted sum of all task losses using `loss_weights`
+  # - "pareto": Frank-Wolfe Pareto MTL (weights adapt per batch)
+  mode: "pareto"
+
+  # Only used when mode == "single_task"
+  # Valid: "sa" | "kcat/Km" | "reconstruction"
+  primary_task: "sa"
+
+  # Optimizer
+  lr: 2.0e-5
+  weight_decay: 1.0e-3
+
+  # Data loader
+  batch_size: 256
+
+  # Early stopping
+  patience: 50
+  # Which metric key to monitor in multi-task modes (must match produced metric keys)
+  # Examples: "sa_auroc", "sa_aupr", "kcat/Km_auroc", ...
+  result: "sa_auroc"
+  # If true, lower is better. If false, higher is better.
+  minimize_metric: false
+
+  # Joint mode weights (one weight per enabled head, in head_config order)
+  # When reconstruction is enabled, the ordering is typically: [sa, kcat/Km, reconstruction]
+  loss_weights: [1.0, 1.0, 2.0]
+
+  # Reconstruction head toggle
+  use_reconstruction: true
+
+  # Legacy / currently-unused knobs (kept for completeness/backward compatibility)
+  pareto_alpha: 0.2
+  recon_weight: 5.0
+
+  # Pareto Frank-Wolfe solver knobs (USED)
+  pareto_max_iterations: 100
+  pareto_tolerance: 1.0e-4
+  # Alternative nested form (equivalent):
+  # pareto:
+  #   max_iterations: 100
+  #   tolerance: 1.0e-4
+
+model:
+  # EITHER set a preset OR specify explicit architecture fields below.
+  preset: "model_2"    # "model_0" | "model_1" | "model_2"
+
+  # Dropout
+  dropout_head: 0.2
+  dropout_pep: 0.2
+
+  # Input embedding controls
+  chemphy: true
+  noise: false
+  pos_embd: true
+  embd_type: "chemphy"
+
+  # Explicit architecture overrides (optional; will override preset values if set)
+  # hidden_dim_head: 512
+  # hidden_dim_pep: 32
+  # num_heads_pep: 16
+  # dim_feedforward: 512
+  # n_en: 2
+  # n_de: 2
+
+  # Feature file can also be configured here (or under data.feature_file)
+  # feature_file: "../data/processed/SP113.csv"
+
+tasks:
+  # kcat/Km head mode: "binary" or "regression"
+  kcat_km_mode: "binary"
+  # Used in binary mode (also stored in loss params)
+  kcat_km_threshold: 0.467
+
+  # Optional per-task class weights (binary tasks)
+  # Format: [neg_weight, pos_weight]
+  sa_class_weights: null
+  kcat_km_class_weights: null
+
+

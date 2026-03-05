@@ -1,0 +1,41 @@
+runtime:
+  device: "cuda:0"
+  seed: 42
+  single_fold: 0
+
+data:
+  data_path: "../data/processed/PU_stage2_1202.csv"
+  feature_file: "../data/processed/SP113.csv"
+  dataset_size: 50000
+  n_folds: 5
+  max_epochs: 300
+  pad_len: 32
+
+training:
+  mode: "single_task"
+  primary_task: "sa"
+  lr: 2.0e-5
+  weight_decay: 1.0e-3
+  batch_size: 256
+  patience: 150
+  result: "sa_aupr"
+  minimize_metric: false
+  use_reconstruction: false
+
+model:
+  backbone_type: "gru"
+  gru_variant: "bidirectional_attention"
+  hidden_dim_pep: 32
+  hidden_dim_head: 256
+  dropout_head: 0.2
+  dropout_pep: 0.2
+  gru_num_layers: 2
+  gru_attention_dim: 32
+  chemphy: true
+  noise: false
+  pos_embd: true
+  embd_type: "chemphy"
+
+tasks:
+  kcat_km_mode: "binary"
+  kcat_km_threshold: 0.467

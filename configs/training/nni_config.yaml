@@ -1,0 +1,59 @@
+authorName: default
+experimentName: peptide_self_assembly_optimization
+trialConcurrency: 2
+maxExecDuration: 48h
+maxTrialNum: 100
+trainingService:
+  platform: local
+  useActiveGpu: true
+
+searchSpace:
+  # Model architecture
+  model_type:
+    _type: choice
+    _value: ["transformer", "cnn", "rnn"]
+  
+  # Transformer parameters
+  num_layers:
+    _type: choice
+    _value: [4, 6, 8]
+  num_heads:
+    _type: choice
+    _value: [4, 8, 16]
+  d_model:
+    _type: choice
+    _value: [256, 512, 768]
+    
+  # Training parameters
+  batch_size:
+    _type: choice
+    _value: [16, 32, 64]
+  learning_rate:
+    _type: loguniform
+    _value: [0.0001, 0.01]
+  dropout:
+    _type: uniform
+    _value: [0.1, 0.5]
+    
+  # Loss function parameters
+  loss_type:
+    _type: choice
+    _value: ["bce", "focal", "contrastive"]
+  contrastive_weight:
+    _type: uniform
+    _value: [0.1, 0.9]
+
+tuner:
+  name: TPE
+  classArgs:
+    optimize_mode: maximize
+    metric_name: val_auroc
+
+trial:
+  command: python scripts/train.py
+  codeDir: .
+  gpuNum: 1
+
+useAnnotation: false
+multiPhase: false
+multiThread: false 

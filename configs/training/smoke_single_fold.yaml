@@ -1,0 +1,38 @@
+runtime:
+  device: "cpu"
+  seed: 42
+  single_fold: 0
+
+data:
+  data_path: ""  # Will be overridden by CLI
+  feature_file: "data/fixtures/smoke/chemphy_features.csv"
+  dataset_size: 256
+  n_folds: 5
+  max_epochs: 1
+  pad_len: 32
+
+training:
+  mode: "single_task"
+  primary_task: "sa"
+  lr: 2.0e-5
+  weight_decay: 1.0e-3
+  batch_size: 64
+  patience: 1
+  result: "sa_auroc"
+  minimize_metric: false
+  use_reconstruction: false
+
+model:
+  preset: "model_2"
+  dropout_head: 0.2
+  dropout_pep: 0.2
+  chemphy: false
+  noise: false
+  pos_embd: true
+  embd_type: "esm"
+
+tasks:
+  kcat_km_mode: "binary"
+  kcat_km_threshold: 0.467
+
+

@@ -1,0 +1,822 @@
+paper_name,peptide_sequence,self_assembly,len
+1986_PNAS_X-ray diffraction from intraneuronal paired helical filaments and extraneuronal amyloid fibers in Alzheimer disease indicates cross-beta conformation_lgh_MS,NA,YES,2
+1991_Angew.Chem_Switch-Peptide pH-induzierte übergange von der α-Helix-zur β-Faltblattstruktur in bisamphiphilen Oligopeptiden_lgh_MS,ELAALAAKLAAKLAA,YES,1
+1991_Angew.Chem_Switch-Peptide pH-induzierte übergange von der α-Helix-zur β-Faltblattstruktur in bisamphiphilen Oligopeptiden_lgh_MS,ELAAELAAELAAELAA,YES,1
+1991_Angew.Chem_Switch-Peptide pH-induzierte übergange von der α-Helix-zur β-Faltblattstruktur in bisamphiphilen Oligopeptiden_lgh_MS,EAALKAALELAAKLAA,YES,9
+1991_Angew.Chem_Switch-Peptide pH-induzierte übergange von der α-Helix-zur β-Faltblattstruktur in bisamphiphilen Oligopeptiden_lgh_MS,KLAAKLAAKLAAKLAA,YES,1
+1991_Angew.Chem_Switch-Peptide pH-induzierte übergange von der α-Helix-zur β-Faltblattstruktur in bisamphiphilen Oligopeptiden_lgh_MS,KAALEAALKLAAELAA,YES,9
+1991_Angew.Chem_Switch-Peptide pH-induzierte übergange von der α-Helix-zur β-Faltblattstruktur in bisamphiphilen Oligopeptiden_lgh_MS,KAALKAALKLAAKLAA,YES,9
+1991_Angew.Chem_Switch-Peptide pH-induzierte übergange von der α-Helix-zur β-Faltblattstruktur in bisamphiphilen Oligopeptiden_lgh_MS,EAALEAALELAAELAA,YES,9
+1991_Angew.Chem_Switch-Peptide pH-induzierte übergange von der α-Helix-zur β-Faltblattstruktur in bisamphiphilen Oligopeptiden_lgh_MS,KLAALAAELAAELAA,YES,1
+1993_Proc. Natl. Acad. Sci. U. S. A._Spontaneous assembly of a self-complementary oligopeptide to form a stable macroscopic membrane._gky_MS,AEDAEDKAKAEDAEDKAK,YES,1
+1993_Proc. Natl. Acad. Sci. U. S. A._Spontaneous assembly of a self-complementary oligopeptide to form a stable macroscopic membrane._gky_MS,AEAEAKAEAEAKAK,YES,1
+1993_Proc. Natl. Acad. Sci. U. S. A._Spontaneous assembly of a self-complementary oligopeptide to form a stable macroscopic membrane._gky_MS,AEDAEDKAK,NO,1
+1993_Proc. Natl. Acad. Sci. U. S. A._Spontaneous assembly of a self-complementary oligopeptide to form a stable macroscopic membrane._gky_MS,SNKGAIIGLM,NO,3
+1993_Proc. Natl. Acad. Sci. U. S. A._Spontaneous assembly of a self-complementary oligopeptide to form a stable macroscopic membrane._gky_MS,AEAEAKAK,NO,8
+1993_Proc. Natl. Acad. Sci. U. S. A._Spontaneous assembly of a self-complementary oligopeptide to form a stable macroscopic membrane._gky_MS,DAEFRHDSGYEVHHQKLVFFAEDVGSNK,NO,2
+1993_Proc. Natl. Acad. Sci. U. S. A._Spontaneous assembly of a self-complementary oligopeptide to form a stable macroscopic membrane._gky_MS,AEDKAEDKAEDKAK,YES,1
+1993_Proc. Natl. Acad. Sci. U. S. A._Spontaneous assembly of a self-complementary oligopeptide to form a stable macroscopic membrane._gky_MS,DRPKPQQDWLDL,NO,1
+1993_Proc. Natl. Acad. Sci. U. S. A._Spontaneous assembly of a self-complementary oligopeptide to form a stable macroscopic membrane._gky_MS,GSNKGAIIGLM,NO,3
+1993_Proc. Natl. Acad. Sci. U. S. A._Spontaneous assembly of a self-complementary oligopeptide to form a stable macroscopic membrane._gky_MS,RPKPQQFFGLM,NO,5
+1993_Proc. Natl. Acad. Sci. U. S. A._Spontaneous assembly of a self-complementary oligopeptide to form a stable macroscopic membrane._gky_MS,AEAKAEAEAKAK,YES,7
+1993_Proc. Natl. Acad. Sci. U. S. A._Spontaneous assembly of a self-complementary oligopeptide to form a stable macroscopic membrane._gky_MS,RPKPQQFGLM,NO,1
+1993_Proc. Natl. Acad. Sci. U. S. A._Spontaneous assembly of a self-complementary oligopeptide to form a stable macroscopic membrane._gky_MS,AEAKAEAEAKAK,NO,1
+1993_Proc. Natl. Acad. Sci. U. S. A._Spontaneous assembly of a self-complementary oligopeptide to form a stable macroscopic membrane._gky_MS,AEAEAKAKAEAEAKAK,YES,7
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHQKLVFFAEDVES,YES,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHQELVFFAEDVGS,YES,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VEHKLVFFAEDVGS,YES,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,KKVFFAED,NO,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHPQKLVFFAEDVGS,NO,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHQKLVFFAEEVGS,NO,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,KKLVPFAED,NO,7
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,KKLVPFFAED,NO,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHHQKLVFFAPDVGS,NO,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHHPKLVFFAEDVGS,NO,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHHQKLVFFAEDVGP,YES,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,KKLVFFAED,YES,10
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHHQKLVFFAEDVGS,NO,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHHQKLVFPAEDVGS,NO,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,KKLVFAED,YES,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,HQKLVFFAED,YES,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHHQELVFFAEDVGS,NO,2
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,KKLVFFPED,NO,5
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,KLVFFAED,YES,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHHQKLVFFAEPVGS,NO,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHHQKLVFFAEDVGS,YES,9
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHQKLVFFAEDEGS,YES,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHHQKLVFFPEDVGS,NO,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VEQKLVFFAEDVGS,YES,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHQKLVFFAEDVGS,YES,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,KKLVFEAED,NO,3
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,LVPFAED,NO,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,LVFFAED,YES,3
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,KKLVFFAED,NO,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,KKLAFFAED,YES,6
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHHQKLVFFADVGS,NO,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,LVFFAED,NO,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHHQKLVPFAEDVGS,NO,2
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,KLEVFFAED,YES,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHHQKLVFFAEDVGE,YES,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHHQPLVFFAEDVGS,NO,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VEHQKLVFFAEDVGS,YES,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,KKEVFFAED,NO,2
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,KKLEFFAED,NO,4
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,KKLVFPFAED,NO,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,KKLPFFAED,NO,4
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHHPQKLVFFAEDVGS,YES,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,KLVEFAED,YES,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHHQKLVFFAEEVGS,NO,2
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,VHQKLVFFPEDVGS,NO,1
+1995_Biochemistory_Prolines and Amyloidogenicity in Fragments of the Alzheimer’s Peptide β or α4_lgh_MS,KKLVEFAED,NO,3
+1995_Biomaterials_Self-complementary oligopeptide matrices support mammalian cell attachment_hkk_MS,AEAEAKAKAEAEAKAK,YES,5
+1995_Biomaterials_Self-complementary oligopeptide matrices support mammalian cell attachment_hkk_MS,RADARADARADARADA,YES,9
+1995_Biomaterials_Self-complementary oligopeptide matrices support mammalian cell attachment_hkk_MS,AEAEAKAEAEAEAKAK,YES,1
+1995_Biomaterials_Self-complementary oligopeptide matrices support mammalian cell attachment_hkk_MS,AEAKAEAKAEAKAEAK,YES,3
+1996_ J. Biol. Chem._Arrest of -Amyloid Fibril Formation by a Pentapeptide Ligand _hkk_MS,KLVFFAAC,NO,1
+1996_ J. Biol. Chem._Arrest of -Amyloid Fibril Formation by a Pentapeptide Ligand _hkk_MS,KLVFFAA,NO,1
+1996_ J. Biol. Chem._Arrest of -Amyloid Fibril Formation by a Pentapeptide Ligand _hkk_MS,KLVFF,YES,2
+1996_ J. Biol. Chem._Arrest of -Amyloid Fibril Formation by a Pentapeptide Ligand _hkk_MS,HQKLVFF,YES,1
+1996_ J. Biol. Chem._Arrest of -Amyloid Fibril Formation by a Pentapeptide Ligand _hkk_MS,KLVFFAAC,YES,1
+1996_ J. Biol. Chem._Arrest of -Amyloid Fibril Formation by a Pentapeptide Ligand _hkk_MS,HHQKLVFF,YES,1
+1996_ J. Biol. Chem._Arrest of -Amyloid Fibril Formation by a Pentapeptide Ligand _hkk_MS,QKLVFF,NO,2
+1996_ J. Biol. Chem._Arrest of -Amyloid Fibril Formation by a Pentapeptide Ligand _hkk_MS,KLVFF,NO,3
+1996_ J. Biol. Chem._Arrest of -Amyloid Fibril Formation by a Pentapeptide Ligand _hkk_MS,QKLVFF,YES,1
+1996_ J. Biol. Chem._Arrest of -Amyloid Fibril Formation by a Pentapeptide Ligand _hkk_MS,VHHQKLVFF,YES,1
+1996_ J. Biol. Chem._Arrest of -Amyloid Fibril Formation by a Pentapeptide Ligand _hkk_MS,DAEFRHDSGYEVHHQKLVFFAFAVGSNKGA,NO,1
+1996_ J. Biol. Chem._Arrest of -Amyloid Fibril Formation by a Pentapeptide Ligand _hkk_MS,AAVFA,NO,2
+1996_ J. Biol. Chem._Arrest of -Amyloid Fibril Formation by a Pentapeptide Ligand _hkk_MS,EVHHQKLVFF,YES,1
+1997_Chem.Biol_Observation of metastable Aβ amyloid protofibrils by atomic force microscopy_lgh_MS,DAEFRHDSGYEVHHQKLVFFAEDVGSNKGA,YES,1
+1997_Chem.Biol_Observation of metastable Aβ amyloid protofibrils by atomic force microscopy_lgh_MS,DAEFRHDSGYEVHHQKLVFFAEDVGSNK,YES,1
+1997_J. Mater. Chem_Engineering of peptide β-sheet nanotapes_lgh_MS,QQRFQWFQEQEQ,YES,2
+1997_J. Mater. Chem_Engineering of peptide β-sheet nanotapes_lgh_MS,QQRFQWQFPEQQ,YES,1
+1997_J. Mater. Chem_Engineering of peptide β-sheet nanotapes_lgh_MS,KLEALYVLGFFGFFTLGIMLSYIR,YES,8
+1997_J. Mater. Chem_Engineering of peptide β-sheet nanotapes_lgh_MS,QQRQFQWQFQEQQ,YES,1
+1997_J. Mater. Chem_Engineering of peptide β-sheet nanotapes_lgh_MS,KLEALYVLGFFGFFTGLIMLSYIR,YES,2
+1997_J. Mater. Chem_Engineering of peptide β-sheet nanotapes_lgh_MS,QQRFQWQFQEQQ,YES,3
+1997_J. Mater. Chem_Engineering of peptide β-sheet nanotapes_lgh_MS,QQRFQWQFQEQ,YES,2
+1997_J. Mater. Chem_Engineering of peptide β-sheet nanotapes_lgh_MS,QQRFQWQFEEQQ,YES,1
+1997_JBC_Controlling Amyloid β-Peptide Fibril Formation with Protease-stable Ligands_lgh_MS,KKLVFFA,YES,1
+1997_JBC_Controlling Amyloid β-Peptide Fibril Formation with Protease-stable Ligands_lgh_MS,KLVFF,YES,5
+1997_JBC_Controlling Amyloid β-Peptide Fibril Formation with Protease-stable Ligands_lgh_MS,KKLVFFA,NO,1
+1997_JBC_Controlling Amyloid β-Peptide Fibril Formation with Protease-stable Ligands_lgh_MS,QKLVFF,NO,1
+1997_JBC_Controlling Amyloid β-Peptide Fibril Formation with Protease-stable Ligands_lgh_MS,QKLVFF,YES,2
+1997_JBC_Controlling Amyloid β-Peptide Fibril Formation with Protease-stable Ligands_lgh_MS,KLVFF,NO,3
+1997_nature_Responsive gels formed by the spontaneous self-assembly of peptides into polymeric β-sheet tapes_gky_MS,QQRFQWFQEQQ,YES,1
+1997_nature_Responsive gels formed by the spontaneous self-assembly of peptides into polymeric β-sheet tapes_gky_MS,KLEALYVLGFFGFFTGLGIMLSYIR,YES,1
+1997_nature_Responsive gels formed by the spontaneous self-assembly of peptides into polymeric β-sheet tapes_gky_MS,LKELAYVLGFFGFFTLGIMLSYIR,YES,1
+1997_nature_Responsive gels formed by the spontaneous self-assembly of peptides into polymeric β-sheet tapes_gky_MS,QQRFQWQFEQQ,YES,1
+1997_nature_Responsive gels formed by the spontaneous self-assembly of peptides into polymeric β-sheet tapes_gky_MS,KLEALYVLGFFGFFTLGIMLSYI,YES,2
+1997_nature_Responsive gels formed by the spontaneous self-assembly of peptides into polymeric β-sheet tapes_gky_MS,QQQQQQQQQQQ,YES,3
+1997_nature_Responsive gels formed by the spontaneous self-assembly of peptides into polymeric β-sheet tapes_gky_MS,QQRFQWQFQEQ,YES,2
+1997_nature_Responsive gels formed by the spontaneous self-assembly of peptides into polymeric β-sheet tapes_gky_MS,KLEALYVLGFFGFFTLGIMLSYIR,YES,5
+1997_nature_Responsive gels formed by the spontaneous self-assembly of peptides into polymeric β-sheet tapes_gky_MS,QQRFQWQFQEQQ,YES,4
+1997_nature_Responsive gels formed by the spontaneous self-assembly of peptides into polymeric β-sheet tapes_gky_MS,QATNRANTDGYSTDYGIQINSR,YES,1
+1997_nature_Responsive gels formed by the spontaneous self-assembly of peptides into polymeric β-sheet tapes_gky_MS,QTNRNDTDGYTLQINSR,YES,1
+1997_nature_Responsive gels formed by the spontaneous self-assembly of peptides into polymeric β-sheet tapes_gky_MS,QATNRNTDGSTDYGILQINSR,YES,6
+1997_nature_Responsive gels formed by the spontaneous self-assembly of peptides into polymeric β-sheet tapes_gky_MS,QQRFQWQFEGQ,YES,1
+1998_Biochemistory_Conformation and Ion-Channeling Activity of a 27-Residue Peptide Modeled on the Single-Transmembrane Segment of the IsK (minK) Protein_lgh_MS,KLEALYILMVLGFFGFFTLGIMLSYIR,YES,9
+1998_Nat.Med_β-sheet breaker peptides inhibit fibrillogenesis in a rat brain model of amyloidosis Implications for Alzheimer's therapy_lgh_MS,LVFFAED,NO,1
+1998_Nat.Med_β-sheet breaker peptides inhibit fibrillogenesis in a rat brain model of amyloidosis Implications for Alzheimer's therapy_lgh_MS,LPFFD,NO,7
+1998_Nat.Med_β-sheet breaker peptides inhibit fibrillogenesis in a rat brain model of amyloidosis Implications for Alzheimer's therapy_lgh_MS,ISEVKMDAEF,NO,1
+1998_Nat.Med_β-sheet breaker peptides inhibit fibrillogenesis in a rat brain model of amyloidosis Implications for Alzheimer's therapy_lgh_MS,LVFF,YES,1
+1998_Nat.Med_β-sheet breaker peptides inhibit fibrillogenesis in a rat brain model of amyloidosis Implications for Alzheimer's therapy_lgh_MS,AAAAA,YES,1
+1998_Nat.Med_β-sheet breaker peptides inhibit fibrillogenesis in a rat brain model of amyloidosis Implications for Alzheimer's therapy_lgh_MS,GYLT,NO,1
+1998_Nat.Med_β-sheet breaker peptides inhibit fibrillogenesis in a rat brain model of amyloidosis Implications for Alzheimer's therapy_lgh_MS,VHVSEEGTEPA,NO,1
+1998_Nat.Med_β-sheet breaker peptides inhibit fibrillogenesis in a rat brain model of amyloidosis Implications for Alzheimer's therapy_lgh_MS,LVFFA,NO,1
+1998_Nat.Med_β-sheet breaker peptides inhibit fibrillogenesis in a rat brain model of amyloidosis Implications for Alzheimer's therapy_lgh_MS,DAEFRHDSGYEVHHQK,NO,1
+1998_Nat.Med_β-sheet breaker peptides inhibit fibrillogenesis in a rat brain model of amyloidosis Implications for Alzheimer's therapy_lgh_MS,FFIII,YES,1
+1998_Science_Helical Superstructures from Charged Poly(styrene)-Poly(isocyanodipeptide) Block Copolymers_lgh_MS,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,YES,1
+1998_Science_Helical Superstructures from Charged Poly(styrene)-Poly(isocyanodipeptide) Block Copolymers_lgh_MS,AHAHAHAHAHAHAHAHAHAHAHAHAHAH,YES,1
+1998_Science_Helical Superstructures from Charged Poly(styrene)-Poly(isocyanodipeptide) Block Copolymers_lgh_MS,AA,YES,5
+1998_Science_Helical Superstructures from Charged Poly(styrene)-Poly(isocyanodipeptide) Block Copolymers_lgh_MS,AAAAAAAAAAAAAAAAAAAA,YES,1
+1998_Science_Helical Superstructures from Charged Poly(styrene)-Poly(isocyanodipeptide) Block Copolymers_lgh_MS,AAAAAAAAAA,YES,1
+1998_Science_Helical Superstructures from Charged Poly(styrene)-Poly(isocyanodipeptide) Block Copolymers_lgh_MS,AH,YES,5
+1999_Bioorganic & medicinal chemistry_Induction of protein-like molecular architecture by self-assembly processes_jlj_MS,GVKGDKGNPGWPGAPGPHPGPHPGPHP,NO,1
+1999_Bioorganic & medicinal chemistry_Induction of protein-like molecular architecture by self-assembly processes_jlj_MS,GPHPGPHPGPHPGVKGDKGNPGWPGAP,NO,1
+1999_Bioorganic & medicinal chemistry_Induction of protein-like molecular architecture by self-assembly processes_jlj_MS,GVKGDKGNPGWPGAP,NO,5
+1999_Bioorganic & medicinal chemistry_Induction of protein-like molecular architecture by self-assembly processes_jlj_MS,GVKGDKGNPGWPGAP,YES,2
+1999_Bioorganic & medicinal chemistry_Induction of protein-like molecular architecture by self-assembly processes_jlj_MS,GVKGDKGNPWGAP,NO,1
+1999_Bioorganic & medicinal chemistry_Induction of protein-like molecular architecture by self-assembly processes_jlj_MS,GVKGDKGNPGWPGAPGPHPGPHPGPHP,YES,1
+1999_Bioorganic & medicinal chemistry_Induction of protein-like molecular architecture by self-assembly processes_jlj_MS,GPHPGPHPGPHPGPHPGPHPGPHP,YES,1
+1999_Bioorganic & medicinal chemistry_Induction of protein-like molecular architecture by self-assembly processes_jlj_MS,GPHPGPHPGPHPGVKGDKGNPGWPGAP,YES,1
+1999_Bioorganic & medicinal chemistry_Induction of protein-like molecular architecture by self-assembly processes_jlj_MS,GPRPGPRPGPRPGVKGDAKGNPAGWPGAP,YES,1
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,KLVFFAEDVG,NO,1
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,VHHQKLVFFA,NO,1
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,AQKLVFFAED,NO,6
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,EVHHQKLVFF,NO,1
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,HKLVFFAED,NO,6
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,KLVFF,NO,2
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,HHQKLVFFAE,YES,1
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,VFFAED,NO,1
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,HQKLVFFAE,NO,2
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,VVIAE,NO,1
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,LVFFA,NO,2
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,LVFFAED,NO,1
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,HKLVFFAD,NO,6
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,AQKLVFFAEA,YES,6
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,HQKLVFFAD,NO,7
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,HHQKLVFFAED,YES,9
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,HKLVFFAE,NO,1
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,HQKLVFFAEA,NO,6
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,HKLVFFAED,YES,1
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,DEKLVFFAQH,NO,6
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,DQKLVFFAEH,NO,5
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,AQKLVFFAEA,NO,1
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,HQKLVFFAED,YES,8
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,KLVFFAED,NO,9
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,HHQKLVFFAE,NO,5
+1999_JBC_A Molecular Model of Alzheimer Amyloid β-Peptide Fibril Formation_lgh_MS,QKLVFFAED,NO,9
+1999_PNAS_Designing conditions for in vitro formation of amyloid protofilaments and fibrils_lgh_MS,AKAKAKAK,NO,1
+1999_PNAS_Designing conditions for in vitro formation of amyloid protofilaments and fibrils_lgh_MS,AFKRNDCQEGHILMPSTWYV,NO,1
+2000_Biomac_Self-assembly of a beta-sheet protein governed by relief of electrostatic repulsion relative to van der Waals attraction _wzq_MS,FKFEFKFEFKFE,YES,9
+2000_FEBS.Letters_Amyloids protect the silkmoth oocyte and embryo_wzq_MS,"",YES,1
+2000_J. Mol. Biol. _Identification of a penta- and hexapeptide of islet amyloid polypeptide (IAPP) with amyloidogenic and cytotoxic properties_hkk_MS,FGAIL,YES,10
+2000_J. Mol. Biol. _Identification of a penta- and hexapeptide of islet amyloid polypeptide (IAPP) with amyloidogenic and cytotoxic properties_hkk_MS,GAIL,NO,10
+2000_J. Mol. Biol. _Identification of a penta- and hexapeptide of islet amyloid polypeptide (IAPP) with amyloidogenic and cytotoxic properties_hkk_MS,NFGAIL,YES,10
+2000_J. Mol. Biol. _Identification of a penta- and hexapeptide of islet amyloid polypeptide (IAPP) with amyloidogenic and cytotoxic properties_hkk_MS,SNNFGAIL,YES,9
+2000_J. Mol. Biol. _Identification of a penta- and hexapeptide of islet amyloid polypeptide (IAPP) with amyloidogenic and cytotoxic properties_hkk_MS,SNNFGAILSS,YES,9
+2000_J. Mol. Biol. _Identification of a penta- and hexapeptide of islet amyloid polypeptide (IAPP) with amyloidogenic and cytotoxic properties_hkk_MS,LIAGFN,NO,9
+2000_J. Mol. Biol. _Identification of a penta- and hexapeptide of islet amyloid polypeptide (IAPP) with amyloidogenic and cytotoxic properties_hkk_MS,NLGPVL,NO,7
+2000_J. Mol. Biol. _Identification of a penta- and hexapeptide of islet amyloid polypeptide (IAPP) with amyloidogenic and cytotoxic properties_hkk_MS,SNNLGPVLPP,NO,5
+2001_J.A.C.S_Self-assembly and gelation of oxidized glutathione in organic solvents_wzq_MS,ECG,NO,5
+2001_J.A.C.S_Self-assembly and gelation of oxidized glutathione in organic solvents_wzq_MS,ECG,YES,3
+2001_J.A.C.S_Self-assembly and gelation of oxidized glutathione in organic solvents_wzq_MS,ECGECG,YES,2
+2001_J.A.C.S_Self-assembly and gelation of oxidized glutathione in organic solvents_wzq_MS,DCG,NO,3
+2001_Science_Self-Assembly and Mineralization of Peptide-Amphiphile Nanofibers_gky_MS,CCCCGGGSSRGD,YES,1
+2001_Science_Self-Assembly and Mineralization of Peptide-Amphiphile Nanofibers_gky_MS,CCCCRGD,YES,1
+2001_Science_Self-Assembly and Mineralization of Peptide-Amphiphile Nanofibers_gky_MS,CCCCGGGSRGD,YES,5
+2002_Bioconj.Chem_Efficient calf thymus DNA condensation upon binding with novel bile acid polyamine amides_wzq_MS,KAKAK,YES,1
+2002_Bioconj.Chem_Efficient calf thymus DNA condensation upon binding with novel bile acid polyamine amides_wzq_MS,KAK,YES,1
+2002_Science_Role of Escherichia coli Curli Operons in Directing Amyloid Fiber Formation_hkk_MS,HRQVVKKVVKKV,YES,1
+2002_Science_Role of Escherichia coli Curli Operons in Directing Amyloid Fiber Formation_hkk_MS,GSDQYNTQTYVTQTVKS,YES,1
+2002_Science_Self-assembly of highly phosphorylated silaffins and their function in biosilica morphogenesis_wzq_MS,SSKKSGSYSGS,NO,2
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,KQNTAVELVH,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,LWSWTFSCSVLLEGKIDYW,YES,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,LWSWTFSCS,YES,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,SNFLNCYVSGF,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,QDWLNTF,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,RKRFDLEYFFDH,YES,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,VSRHPAENGSNTAGWC,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,WTFVYW,YES,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,DAEFRHDSGYEVHHQ,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,SFSYLIS,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,VKWESNFLNCY,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,NFLNCYWARFEK,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,ILLAELEYL,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,DTSHKEVAAHRK,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,VCKNVKGKEFINK,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,KSHTQSVI,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,NVTAVA,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,DLMCYASPHFGK,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,WTFVYWSFQEDLKN,YES,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,YSEVRFL,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,VQHVTKVEVE,YES,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,LCKPVELDVT,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,AITFNALMCY,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,LYVEFERMY,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,VYVEYESRHT,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,LKLMQIMTDMGE,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,NIYCRNLNGQNKS,YES,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,VLYC,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,DWSFYLLYY,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,YSFEAFDKE,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,SHTFDVSV,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,IVKSREEM,YES,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,LKLPDPGSGLRYQGRLGEFFG,YES,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,TPEYVEY,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,TNLVK,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,IEGIDMDWSF,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,NYAIIGLDKKKVE,YES,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,NIYCRNLNGQNKSVVLLP,YES,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,DKERLQFRFDSDSVRDGEWQL,YES,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,IKRTKGKGNIFK,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,NYAIIGLDKKKVEVTLDT,YES,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,WNPGSGLRY,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,RPKIKPCLLVTAA,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,IYLYYMI,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,YVVELDYNHYLATH,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,RKYWIQASEDVPSQ,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,ATYERMCN,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,AFKRNDCQEGHIL,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,QWEKVMD,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,LKLPDPGSGLRY,YES,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,FPTKAVENYVK,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,RPKVVLPSD,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,KVVNPTDQVEV,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,IKVVRTQPK,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,VTKGQFSV,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,DWSFYLLYYTEF,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,IVGRHVA,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,DKERLQFRFDSD,YES,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,QRWAQYR,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,VSFLNVYER,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,GIPDNYTFSHVDQA,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,IVKSREEMTPEYVEY,YES,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,VQHVTKVEVEPDRKVN,YES,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,PDRKVN,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,IWSRDRFK,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,EKETRFQIK,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,HFPKIQIATY,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,VSRFDSDGNPR,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,VSRHPAENGK,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,KVELETHI,NO,1
+2003_J. Mol. Biol._Amyloid-forming Peptides from β2-Microglobulin—Insights into the Mechanism of Fibril Formation in Vitro_hkk_MS,ITYPSSDNYC,NO,1
+2003_PNAS_Self-assembly of synthetic peptides control conformation and optical properties of a zwitterionic polythiophene derivative_hkk_MS,ADKATKEVY,NO,1
+2003_PNAS_Self-assembly of synthetic peptides control conformation and optical properties of a zwitterionic polythiophene derivative_hkk_MS,VDELEKEIEEKLEEVE,YES,1
+2003_PNAS_Self-assembly of synthetic peptides control conformation and optical properties of a zwitterionic polythiophene derivative_hkk_MS,AEAEAKAKAEAEAKAK,NO,1
+2003_PNAS_Self-assembly of synthetic peptides control conformation and optical properties of a zwitterionic polythiophene derivative_hkk_MS,VDKLKEKIEKLKEKVK,NO,1
+2003_PNAS_Self-assembly of synthetic peptides control conformation and optical properties of a zwitterionic polythiophene derivative_hkk_MS,AEAAKA,NO,1
+2003_PNAS_Self-assembly of synthetic peptides control conformation and optical properties of a zwitterionic polythiophene derivative_hkk_MS,KIAALKE,NO,1
+2003_PNAS_Self-assembly of synthetic peptides control conformation and optical properties of a zwitterionic polythiophene derivative_hkk_MS,GEWTYDDATKTFTVTE,NO,2
+2003_PNAS_Self-assembly of synthetic peptides control conformation and optical properties of a zwitterionic polythiophene derivative_hkk_MS,GKWTYDDATKTFTVTK,NO,1
+2003_PNAS_Self-assembly of synthetic peptides control conformation and optical properties of a zwitterionic polythiophene derivative_hkk_MS,GLEQLIQKQLEQIEQLEQKIAGGER,NO,1
+2003_PNAS_Self-assembly of synthetic peptides control conformation and optical properties of a zwitterionic polythiophene derivative_hkk_MS,VGDEATKQKY,NO,1
+2003_PNAS_Self-assembly of synthetic peptides control conformation and optical properties of a zwitterionic polythiophene derivative_hkk_MS,GKWKYKGKGKDSNGK,NO,1
+2003_PNAS_Self-assembly of synthetic peptides control conformation and optical properties of a zwitterionic polythiophene derivative_hkk_MS,EIAALEK,NO,1
+2003_PNAS_Self-assembly of synthetic peptides control conformation and optical properties of a zwitterionic polythiophene derivative_hkk_MS,GLKQLIEKQLKQIEKLKQKIAGGKR,NO,1
+2003_PNAS_Self-assembly of synthetic peptides control conformation and optical properties of a zwitterionic polythiophene derivative_hkk_MS,VGEVVGEVKV,NO,1
+2003_PNAS_Self-assembly of synthetic peptides control conformation and optical properties of a zwitterionic polythiophene derivative_hkk_MS,VGKVVGKVKV,NO,1
+"2004_Chem.A.Euro.J_Alpha,alpha-disubstituted glycines bearing a large hydrocarbon ring peptide self-assembly through hydrophobic recognition _wzq_MS",EAEKAQALQEAQKLEA,NO,1
+"2004_Chem.A.Euro.J_Alpha,alpha-disubstituted glycines bearing a large hydrocarbon ring peptide self-assembly through hydrophobic recognition _wzq_MS",AEKAAAKAAKALAKA,YES,1
+2004_Macro.Bioscience_Peptide Protein Hybrid Materials  Enhanced Control of Structure and_wzq_MS,EAKLAEIEAKLAEIEAKLAEIY,YES,1
+2004_Macro.Bioscience_Peptide Protein Hybrid Materials  Enhanced Control of Structure and_wzq_MS,GEAKLAEIEAKLAEIEAKLAEIY,YES,4
+2004_Macro.Bioscience_Peptide Protein Hybrid Materials  Enhanced Control of Structure and_wzq_MS,PLGAY,YES,1
+2004_Macro.Bioscience_Peptide Protein Hybrid Materials  Enhanced Control of Structure and_wzq_MS,AAAAA,YES,3
+2004_Macro.Bioscience_Peptide Protein Hybrid Materials  Enhanced Control of Structure and_wzq_MS,KKKKKKKKKKKKKKKKKK,YES,1
+2004_Macro.Bioscience_Peptide Protein Hybrid Materials  Enhanced Control of Structure and_wzq_MS,AAAA,YES,1
+2004_Macro.Bioscience_Peptide Protein Hybrid Materials  Enhanced Control of Structure and_wzq_MS,KKKKKKKKKKKKKKKKKKK,YES,1
+2004_Macro.Bioscience_Peptide Protein Hybrid Materials  Enhanced Control of Structure and_wzq_MS,GAGAGAGA,YES,1
+2004_Macro.Bioscience_Peptide Protein Hybrid Materials  Enhanced Control of Structure and_wzq_MS,PLGA,YES,1
+2004_Macro.Bioscience_Peptide Protein Hybrid Materials  Enhanced Control of Structure and_wzq_MS,GAGA,YES,5
+2004_Macro.Bioscience_Peptide Protein Hybrid Materials  Enhanced Control of Structure and_wzq_MS,AFKRNDCQEGHILMPSTWYV,NO,1
+2004_Macro.Bioscience_Peptide Protein Hybrid Materials  Enhanced Control of Structure and_wzq_MS,VSSLESK,YES,1
+2004_Macro.Bioscience_Peptide Protein Hybrid Materials  Enhanced Control of Structure and_wzq_MS,VPGVG,YES,4
+2004_Macro.Bioscience_Peptide Protein Hybrid Materials  Enhanced Control of Structure and_wzq_MS,RGD,YES,1
+2004_Science_Selective Differentiation of Neural Progenitor Cells by High-Epitope Density Nanofibers_hkk_MS,EQSEAAAAGGG,YES,3
+2004_Science_Selective Differentiation of Neural Progenitor Cells by High-Epitope Density Nanofibers_hkk_MS,IKVAVAAAAGGG,YES,2
+2004_Science_Selective Differentiation of Neural Progenitor Cells by High-Epitope Density Nanofibers_hkk_MS,EQSAAAAGGG,YES,2
+2004_Science_Selective Differentiation of Neural Progenitor Cells by High-Epitope Density Nanofibers_hkk_MS,EQS,YES,2
+2004_Science_Selective Differentiation of Neural Progenitor Cells by High-Epitope Density Nanofibers_hkk_MS,IKVAVEAAAAGGG,YES,6
+2004_Science_Selective Differentiation of Neural Progenitor Cells by High-Epitope Density Nanofibers_hkk_MS,IKVAV,NO,2
+2004_Science_Selective Differentiation of Neural Progenitor Cells by High-Epitope Density Nanofibers_hkk_MS,IKVAV,YES,1
+2005_Biomatcrials_Dynamic heterodimer-functionalized surfaces for endothelial cell adhesion _wzq_MS,RGDSVEALEKNYHLENEVARLK,YES,1
+2005_Biomatcrials_Dynamic heterodimer-functionalized surfaces for endothelial cell adhesion _wzq_MS,CEVEALEKNYHLENEVARLK,YES,1
+2005_Biomatcrials_Dynamic heterodimer-functionalized surfaces for endothelial cell adhesion _wzq_MS,CYHKIEWEKAYRKIEWEIAYRKIEWEIAYG,YES,1
+2005_Biomatcrials_Dynamic heterodimer-functionalized surfaces for endothelial cell adhesion _wzq_MS,CKALETWETWETFEWTWLCK,YES,1
+2005_Biomatcrials_Dynamic heterodimer-functionalized surfaces for endothelial cell adhesion _wzq_MS,RGESVEALEKNYHLENEVARLK,YES,1
+2005_Biomatcrials_Dynamic heterodimer-functionalized surfaces for endothelial cell adhesion _wzq_MS,RVKALETWKKLWNAFKSRGES,YES,1
+2005_Biomatcrials_Dynamic heterodimer-functionalized surfaces for endothelial cell adhesion _wzq_MS,RVKALETWKKLWNAFKSRGDS,YES,1
+2005_Chem.Commun_Enforcing solution phase nanoscopic aggregation in a palindromic tripeptide_lgh_MS,GPG,NO,9
+2005_Chem.Commun_Enforcing solution phase nanoscopic aggregation in a palindromic tripeptide_lgh_MS,GPG,YES,2
+2005_Nano.Lett_Hierarchical self-assembly of a coiled-coil peptide into fractal structure _wzq_MS,NA,YES,2
+2005_Nano.Lett_Hierarchical self-assembly of a coiled-coil peptide into fractal structure _wzq_MS,MKQLEDKIEELLSKIYHIENEIARIKKLIG,YES,1
+2005_Nano.Lett_Hierarchical self-assembly of a coiled-coil peptide into fractal structure _wzq_MS,"",YES,1
+2006_Biophys. J_Stability and Structure of Oligomers of the Alzheimer Peptide Aβ16–22 From the Dimer to the 32-Mer_hkk_MS,KLVFFAE,NO,1
+2006_Biophys. J_Stability and Structure of Oligomers of the Alzheimer Peptide Aβ16–22 From the Dimer to the 32-Mer_hkk_MS,KLVFFAE,YES,10
+2006_ChemBioChem_Click Peptides  Chemical Biology‐Oriented Synthesis of Alzheimer s Disease‐Related Amyloid_wzq_MS,GVVIA,NO,1
+2006_ChemBioChem_Click Peptides  Chemical Biology‐Oriented Synthesis of Alzheimer s Disease‐Related Amyloid_wzq_MS,VVSVV,YES,3
+2006_ChemBioChem_Click Peptides  Chemical Biology‐Oriented Synthesis of Alzheimer s Disease‐Related Amyloid_wzq_MS,VVSVV,NO,1
+2006_ChemBioChem_Click Peptides  Chemical Biology‐Oriented Synthesis of Alzheimer s Disease‐Related Amyloid_wzq_MS,VVSV,NO,1
+2006_ChemBioChem_Click Peptides  Chemical Biology‐Oriented Synthesis of Alzheimer s Disease‐Related Amyloid_wzq_MS,VVTVV,YES,1
+2006_ChemBioChem_Click Peptides  Chemical Biology‐Oriented Synthesis of Alzheimer s Disease‐Related Amyloid_wzq_MS,VVTVV,NO,1
+2006_Macromolecules_Fibril Formation by Triblock Copolymers of Silklike β-Sheet Polypeptides and Poly(ethylene glycol)_lgh_MS,AEAEAKAK,YES,1
+2006_Macromolecules_Fibril Formation by Triblock Copolymers of Silklike β-Sheet Polypeptides and Poly(ethylene glycol)_lgh_MS,AGAGAGEG,YES,1
+2007-Langmuir-Self-assembly of surfactant-like_zhy_MS,VVVVVDVD,YES,7
+2007-Langmuir-Self-assembly of surfactant-like_zhy_MS,VVVVVVDVD,YES,2
+2007-Langmuir-Self-assembly of surfactant-like_zhy_MS,VVVVDDVV,YES,7
+2007-Langmuir-Self-assembly of surfactant-like_zhy_MS,VVVVVVDD,YES,9
+2007-Langmuir-Self-assembly of surfactant-like_zhy_MS,VVVVDVVD,YES,1
+2007-Langmuir-Self-assembly of surfactant-like_zhy_MS,VVVVDVDV,YES,1
+2007_Biomacromolecules_Self-Assembly of Recombinant Amphiphilic Oligopeptides intoVesicles_hkk_MS,AAVLLLWEE,YES,1
+2007_Biomacromolecules_Self-Assembly of Recombinant Amphiphilic Oligopeptides intoVesicles_hkk_MS,AAVVLLLWEE,YES,9
+2007_Biomacromolecules_Self-Assembly of Recombinant Amphiphilic Oligopeptides intoVesicles_hkk_MS,AAVVLLLWEEEEE,YES,3
+2007_Biomacromolecules_Self-Assembly of Recombinant Amphiphilic Oligopeptides intoVesicles_hkk_MS,AAVVLLLWEEEEEEE,YES,8
+2007_Biomacromolecules_Self-Assembly of Recombinant Amphiphilic Oligopeptides intoVesicles_hkk_MS,AAVLLLWEEEEE,YES,1
+2007_Biomacromolecules_Self-Assembly of Recombinant Amphiphilic Oligopeptides intoVesicles_hkk_MS,AAVLLLWEEEEEEE,YES,1
+2007_PNAS_Engineering metal ion coordination to regulate amyloid fibril assembly and toxicity_hkk_MS,HHAALVFFA,YES,1
+2007_PNAS_Engineering metal ion coordination to regulate amyloid fibril assembly and toxicity_hkk_MS,CHAQKLVFFA,YES,2
+2007_PNAS_Engineering metal ion coordination to regulate amyloid fibril assembly and toxicity_hkk_MS,HAQKLVFFA,YES,8
+2007_PNAS_Engineering metal ion coordination to regulate amyloid fibril assembly and toxicity_hkk_MS,HAQALVFFA,YES,1
+2007_PNAS_Engineering metal ion coordination to regulate amyloid fibril assembly and toxicity_hkk_MS,HHALVFFA,YES,1
+2007_PNAS_Engineering metal ion coordination to regulate amyloid fibril assembly and toxicity_hkk_MS,HQALVFFA,YES,2
+2007_PNAS_Engineering metal ion coordination to regulate amyloid fibril assembly and toxicity_hkk_MS,HHQALVFFA,YES,5
+2007_PNAS_Engineering metal ion coordination to regulate amyloid fibril assembly and toxicity_hkk_MS,HHQKLVFFA,YES,3
+2007_PNAS_Engineering metal ion coordination to regulate amyloid fibril assembly and toxicity_hkk_MS,HHQALVFFA,NO,2
+2007_PNAS_Engineering metal ion coordination to regulate amyloid fibril assembly and toxicity_hkk_MS,HQALVFFA,NO,1
+2008-Chem Commun-Self-assembly of a peptide rod-coil a polyproline rod and a cell-penetrating peptide Tat coil-gky-MS,PPPPPPPPPPRKKRRQRRR,YES,10
+2008-Chem Commun-Self-assembly of a peptide rod-coil a polyproline rod and a cell-penetrating peptide Tat coil-gky-MS,RRR,NO,1
+2008-Chem Commun-Self-assembly of a peptide rod-coil a polyproline rod and a cell-penetrating peptide Tat coil-gky-MS,PPPPPPPPPPRRR,YES,10
+2008-Chem Commun-Self-assembly of a peptide rod-coil a polyproline rod and a cell-penetrating peptide Tat coil-gky-MS,RKKRRQRRR,NO,1
+2008-European Journa-Biomimetic self-assembly of tetrapeptides into fibrillar networks and organogels-gky-MS,GAGA,YES,9
+2008-European Journa-Biomimetic self-assembly of tetrapeptides into fibrillar networks and organogels-gky-MS,GAGA,NO,2
+2008-PLoS One-Self-assembling peptide nanofibe_zhy_MS,RADARADARADARADA,YES,10
+2009-Biochem Soc Tra-Inhibitors of protein agg_zhy_MS,FGAIL,YES,7
+2009-Biochem Soc Tra-Inhibitors of protein agg_zhy_MS,VEALYL,YES,6
+2009-Biochem Soc Tra-Inhibitors of protein agg_zhy_MS,GSNKGAIIGLM,YES,1
+2009-Biochem Soc Tra-Inhibitors of protein agg_zhy_MS,VTGVTAVAQKTV,YES,4
+2009-Biochem Soc Tra-Inhibitors of protein agg_zhy_MS,VTGVTA,NO,2
+2009-Biochem Soc Tra-Inhibitors of protein agg_zhy_MS,VQV,YES,1
+2009-Biochem Soc Tra-Inhibitors of protein agg_zhy_MS,KLVFFAE,YES,8
+2009-Biochem Soc Tra-Inhibitors of protein agg_zhy_MS,VYK,YES,6
+2009-Biochem Soc Tra-Inhibitors of protein agg_zhy_MS,DFNKF,YES,6
+2009-Biochem Soc Tra-Inhibitors of protein agg_zhy_MS,VAQKTV,YES,9
+2009-Biochem Soc Tra-Inhibitors of protein agg_zhy_MS,LYQLEN,YES,6
+2009-Biochem Soc Tra-Inhibitors of protein agg_zhy_MS,KLVFF,YES,3
+2009-Biochem Soc Tra-Inhibitors of protein agg_zhy_MS,NFGAIL,YES,8
+2009-Biochem Soc Tra-Inhibitors of protein agg_zhy_MS,NFGSVQ,YES,6
+2009-Biochem Soc Tra-Inhibitors of protein agg_zhy_MS,NFLGAIL,NO,1
+2009_ACS Appl. Mater. Interfaces_Nanostructured peptide fibrils formed at the organic-aqueous interface and their use as templates to prepare inorganic nanostructures_lgh_MS,FF,YES,10
+"2009_Biophys.J_Self-assembly of phenylalanine oligopeptides, insights from experiments and simulations_lgh_MS",FF,YES,9
+"2009_Biophys.J_Self-assembly of phenylalanine oligopeptides, insights from experiments and simulations_lgh_MS",FFF,YES,9
+2010-Biophys J-Assembly pathway of a designed_zhy_MS,"",YES,1
+2010_Chem.Commun_A pi-conjugated hydrogel based on an Fmoc-dipeptide naphthalene diimide semiconductor_lgh_MS,KK,YES,2
+2010_Chem.Commun_Energy transfer in self-assembled dipeptide hydrogels_lgh_MS,FF,YES,10
+2010_Chem.Commun_Energy transfer in self-assembled dipeptide hydrogels_lgh_MS,AA,NO,6
+2010_Chem.Commun_Energy transfer in self-assembled dipeptide hydrogels_lgh_MS,AA,YES,3
+2011-Acta Biomater-Electrospun scaffolds of se_zhy_MS,RGDAAKAEAEAAEKAKAEK,NO,9
+2011-Acta Biomater-Electrospun scaffolds of se_zhy_MS,AEAEAKAKAEAEAKAK,YES,9
+2011-Acta Biomater-Electrospun scaffolds of se_zhy_MS,ADADAKAKADADAKAK,YES,1
+2011-Acta Biomater-Electrospun scaffolds of se_zhy_MS,YEYEYKYKYEYEYKYK,YES,9
+2011-Acta Biomater-Electrospun scaffolds of se_zhy_MS,RGDAEAEAKAKAEAEAKAK,YES,9
+2011-Acta Biomater-Electrospun scaffolds of se_zhy_MS,ADADAKAKADADAKAK,NO,4
+2011-Biomacromolecul-Formation of framework na_zhy_MS,AYHKKCGRYSYCWIPYDIERRYDNGDKKC,YES,3
+2011-Biomacromolecul-Formation of framework na_zhy_MS,AYHKKCGRYSYCWIPYDIERDRYDNGDKKC,YES,6
+2011-Biomacromolecul-Formation of framework na_zhy_MS,AYHKKCGRYSYCWIPYDIERRDYDNGDKKC,YES,1
+2011_Biophys. J._Systematic Examination of Polymorphism in Amyloid Fibrils by Molecular-Dynamics Simulation_hkk_MS,NNQQNY,YES,7
+2011_Biophys. J._Systematic Examination of Polymorphism in Amyloid Fibrils by Molecular-Dynamics Simulation_hkk_MS,GNNQQNY,YES,7
+2011_Biophys. J._Systematic Examination of Polymorphism in Amyloid Fibrils by Molecular-Dynamics Simulation_hkk_MS,VEALYL,YES,7
+2011_Biophys. J._Systematic Examination of Polymorphism in Amyloid Fibrils by Molecular-Dynamics Simulation_hkk_MS,SSTSAA,YES,7
+2011_Biophys. J._Systematic Examination of Polymorphism in Amyloid Fibrils by Molecular-Dynamics Simulation_hkk_MS,GGVVIA,YES,7
+2012-RSC Adv-One-pot crystalline ZnO nanorod 2_zhy_MS,PAGLQVGFAVEVGGGSC,YES,8
+2012-RSC Adv-One-pot crystalline ZnO nanorod 2_zhy_MS,PAGLQVGFVEGGGSC,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,RADA,YES,2
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,QLQLQLEG,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,QLQLQLQL,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,QQL,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,FADIKVAV,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,QQRFQWQFEQQ,YES,9
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,FKFEFKFE,YES,4
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,KLVFFC,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,QRFQWQFQQQ,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,RATEARATEA,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,QQRQFEFEQ,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,RATEARATEARATEARATEA,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,AEAEAEAEAKAKAKAK,YES,5
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,FFEIKKFFEIKKFFEIKK,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,QLQLQLQLQLQL,YES,4
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,KKKKKKKK,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,FKFEFKFEFKFE,YES,3
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,AEAEAKAK,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,VKVKVKVKVDPPTKVKVKVKV,YES,10
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,KKKKQLQLQLQLQLKK,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,F,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,QQKFAEFEQQ,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,AEAEAEAEKAKAKAK,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,IIEENNDD,YES,10
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,FF,YES,6
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,FKFEFKFEFKFEFKFE,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,QQKFQFQFEQQ,YES,7
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,KLVFFAE,YES,9
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,KKQLQLQLQLQLKK,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,KLVFF,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,YYKLVFFC,YES,6
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,KKVKVKVK,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,VVKKVVKK,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,LVFFAE,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,AFKRNDCQEGHILMPSTWYV,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,FKFEKFEFKFEKFEFKFE,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,RADARADARADARADA,YES,7
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,AEAEAKAKAEAEAKAK,YES,7
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,RATARAEAARATARAEA,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,RATARAERATARAE,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,KLKQLQLQLQKLK,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,FLFF,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,EAEK,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,VKVKVKVKVDPPTEVKVKVKV,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,QQRFEWEFEQQ,YES,9
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,FKFE,YES,4
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,RATARAEA,YES,5
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,FFF,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,QQRQQQQQEQQ,YES,8
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,KKKIIIIKKK,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,QQRQQQQQEQ,YES,1
+2012-Top Curr Chem-Peptide synthesis and self-_zhy_MS,RATERATERATERATE,YES,1
+2012_Biomaterials_Controlled release of dexamethasone from peptide nanofiber gels to modulate inflammatory response_jlj_MS,EEAEEK,YES,1
+2012_Biomaterials_Controlled release of dexamethasone from peptide nanofiber gels to modulate inflammatory response_jlj_MS,EEAAA,YES,1
+2012_Biomaterials_Controlled release of dexamethasone from peptide nanofiber gels to modulate inflammatory response_jlj_MS,VVAEE,YES,1
+2012_Biomaterials_Controlled release of dexamethasone from peptide nanofiber gels to modulate inflammatory response_jlj_MS,EVVAAEE,YES,4
+2012_Biomaterials_Controlled release of dexamethasone from peptide nanofiber gels to modulate inflammatory response_jlj_MS,VVAAEE,YES,3
+2012_Biomaterials_Controlled release of dexamethasone from peptide nanofiber gels to modulate inflammatory response_jlj_MS,VVAAEEK,YES,4
+2012_Biomaterials_Controlled release of dexamethasone from peptide nanofiber gels to modulate inflammatory response_jlj_MS,EEAEE,YES,1
+2012_Biomaterials_Controlled release of dexamethasone from peptide nanofiber gels to modulate inflammatory response_jlj_MS,EVVAAEEK,YES,4
+2012_Biomaterials_Controlled release of dexamethasone from peptide nanofiber gels to modulate inflammatory response_jlj_MS,EEAAAK,YES,1
+2013-PLoS One-Oligomerization of Peptides LVEA_zhy_MS,LVEALYL,YES,10
+2013-PLoS One-Oligomerization of Peptides LVEA_zhy_MS,RGFFYT,YES,10
+2013_Langmuir_Solvent-induced handedness inversion of dipeptide sodium salts derived from alanine_lgh_MS,AA,YES,10
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",LAA,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",AG,NO,4
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",VRGDV,YES,4
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",LF,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",LD,YES,5
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",GD,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",GRGDSG,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",GRD,YES,4
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",LGY,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",GK,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",RGKI,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",VLK,YES,2
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",LFF,NO,3
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",VLV,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",KLVFF,YES,8
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",FKFE,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",IF,YES,8
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",FAA,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",FL,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",KLV,YES,2
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",GF,NO,3
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",FF,YES,8
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",RGDF,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",GRGDG,YES,4
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",F,YES,6
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",GRAD,NO,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",LDD,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",GAIL,YES,8
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",Y,YES,6
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",LFV,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",LG,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",AA,YES,3
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",VRL,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",W,YES,3
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",KKRGDK,YES,4
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",FA,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",FG,YES,5
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",AV,YES,3
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",FVL,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",GFFY,YES,2
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",GA,YES,7
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",VFF,YES,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",F,NO,1
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",GFIL,YES,8
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",LLL,YES,8
+"2014_Acta Biomater._Self-assembly of short peptides to form hydrogels Design of building blocks, physical properties and technological applications._xjx_MS",RGD,YES,7
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,GGGAAAAA,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,ESLSLELSLELSLEGRGDS,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VVKKVVKK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,GGGGGGDD,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,LLLLK,YES,2
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VKVKVKVPPTKVEVKVKV,YES,2
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,KQLQQLQQLQQLQK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,LIVAD,YES,8
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VVVVKK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,KIIIIK,YES,3
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAAAAA,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,GAAAAAA,YES,2
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,LLLLKK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AKK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,FKFEFKFE,YES,2
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,RGDAAAA,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IIIIK,YES,3
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VVVVVVDD,YES,2
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAAAAAAA,YES,3
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IILIIK,NO,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AKAKAKAK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VKVKVKVPPTVKVKVKV,YES,2
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,LLL,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,QQFQFQFEQQ,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IIK,YES,3
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VEVE,YES,4
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VVVAAAEEE,YES,5
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IIIKK,YES,2
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,GGGGGGAA,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,RADA,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,TLHVSSY,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,EESLSLSLSLSLSLEEGRGDS,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAAAAR,YES,4
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IIIIIIKK,YES,2
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VKVKVKVKVPPTKVKVKVKV,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IKK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,RGDAAAAAA,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IVD,YES,9
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VKVKVKVKVPPKKVEVKVKV,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,QRFQWQFEQQ,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,LLLLLK,YES,3
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAAAR,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AEAEAEAEAEAEAKAK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IKKI,NO,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAAAAAR,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAAAAD,YES,4
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IKKII,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,LQLQLQ,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAAAA,YES,4
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VVVVVV,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,CCCGGGSRGD,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IKI,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAAAAAAAD,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAVVLLLWEE,YES,10
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,LLLK,YES,3
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,GAAAAA,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,LLLL,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,RADARADARADARADA,YES,4
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAAAAKD,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IIII,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,III,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,GGGGGG,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,RADARADARADA,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VVVVVVD,YES,5
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,KIIIK,YES,2
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,GAVILRR,YES,10
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,LLLLLLKK,YES,2
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,KKK,YES,4
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IKD,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,ESLSLSLSLSLGRGDS,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IIIK,YES,8
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,KIAALKQKIASLKQEIDALEYENDALEQ,YES,4
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAGGGVIKVAV,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,KLDLKLDLKLDL,YES,4
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VVVKKKK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAAAAAAK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,KAAAAK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAAAAAD,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,KQLKQLKQLKQLKQL,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,LLLLLLK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,GGAAAAAK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IIIII,YES,2
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VKVKVKVPPTKVKVKVKVKVK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,KIAALKAKIAALKAEIAALEAENAALEA,YES,5
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,GGGGAAAA,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,GGAAAA,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VKVKVKVKVPPKKVKVKVKV,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,GGGGGGD,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,KKQLQLQLQLQLKK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IIKKII,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,GGGGGGKK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IIIIKK,YES,2
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAAAAK,YES,6
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,QQRFQWQFEQQ,YES,4
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAAAAKK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VVVDD,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AEAEAEAQ,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,KQRWLWLW,YES,2
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VVVVVVKK,YES,4
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,LIVAGD,YES,10
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,GGAAAAAA,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,KLVFFAE,YES,8
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,FF,YES,5
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IIIIIK,YES,4
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,ESLSLSLSLSLSLGRGDS,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VVVVVVK,YES,4
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IIKKII,NO,2
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,WLWLWLQL,YES,2
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,KLDL,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VKVKVKVKVPPTKVEVKVKV,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,ESLSLSLSLSLSEGRGDS,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,KQLQLQLQLQLK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAAAAAAAK,YES,5
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,VKVKVKVPPTVKVKVK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AEAEAKAK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AEAQAEAQ,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAKK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,GVVVVVV,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,QQKFQFQFEQQ,YES,4
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,KQLQLQLQLQLQK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AEAEAKAKAEAEAKAK,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,LLLLL,YES,1
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,IIIIIKK,YES,4
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,AAAGGGEIKVAV,YES,3
+2014_Science China Chemistry_Self-assembly of surfactant-like peptides and their applications_jlj_MS,GGGGGGK,YES,3
+2015_RSC Adv_Aligning 3D nanofibrous networks from self-assembled phenylalanine nanofibers_lgh_MS,F,YES,9
+2015_RSC Adv_Aligning 3D nanofibrous networks from self-assembled phenylalanine nanofibers_lgh_MS,FF,YES,10
+2016 - Current Opinion in Structural Biology - Computational design of protein self-assembly-gky-MS,RGDAAAA,YES,1
+2016 - Current Opinion in Structural Biology - Computational design of protein self-assembly-gky-MS,AKAKAKAK,YES,1
+2016 - Current Opinion in Structural Biology - Computational design of protein self-assembly-gky-MS,FFIII,YES,1
+2016 - Current Opinion in Structural Biology - Computational design of protein self-assembly-gky-MS,HRQVVKKVVKKV,YES,1
+2016 - Current Opinion in Structural Biology - Computational design of protein self-assembly-gky-MS,VVKKVVKK,YES,1
+2016_Phys.Chem.Chem.Phys._Dipeptide concave nanospheres based on interfacially controlled self-assembly from crescent to solid_hkk_MS,FF,YES,8
+2016_Phys.Chem.Chem.Phys._Dipeptide concave nanospheres based on interfacially controlled self-assembly from crescent to solid_hkk_MS,FF,NO,1
+2017_ Adv. Mater. Interfaces_ Tunable Aggregation-Induced Emission of Tetraphenylethylene via Short Peptide-Directed Self-Assembly_hkk_MS,K,YES,7
+2017_ Adv. Mater. Interfaces_ Tunable Aggregation-Induced Emission of Tetraphenylethylene via Short Peptide-Directed Self-Assembly_hkk_MS,FF,NO,2
+2017_ Adv. Mater. Interfaces_ Tunable Aggregation-Induced Emission of Tetraphenylethylene via Short Peptide-Directed Self-Assembly_hkk_MS,FF,YES,8
+2017_ Adv. Mater. Interfaces_ Tunable Aggregation-Induced Emission of Tetraphenylethylene via Short Peptide-Directed Self-Assembly_hkk_MS,F,YES,1
+2017_ Adv. Mater. Interfaces_ Tunable Aggregation-Induced Emission of Tetraphenylethylene via Short Peptide-Directed Self-Assembly_hkk_MS,K,NO,4
+2017_Biomacromolecules_Self-Assembled Injectable Peptide Hydrogels Capable of Triggering Antitumor Immune Response_lgh_MS,FF,YES,10
+2018 - International Journal of Biological Macromolecules - New paradigm in ankyrin repeats Beyond protein-protein interaction module-gky-MS,TPLH,YES,1
+2018_ACS nano_Structural polymorphism in a self-assembled tri-aromatic peptide system_jlj_MS,FFF,YES,7
+2018_ACS nano_Structural polymorphism in a self-assembled tri-aromatic peptide system_jlj_MS,FF,YES,10
+2018_Cancer.Nanotechnol_Cisplatin-loaded hollow gold nanoparticles for laser-triggered release_lgh_MS,EEC,NO,1
+2019_Chem.Eur.J_ Fluorescence and Morphology of Self-Assembled Nucleobases and Their Diphenylalanine Hybrid Aggregates_zhy_MS,FF,YES,8
+2019_J.Chem.Theory.Comput_Top-down Multiscale Approach To Simulate Peptide Self-Assemblyfrom Monomers_wzq_MS,KLVFFAE,YES,4
+2019_J.Chem.Theory.Comput_Top-down Multiscale Approach To Simulate Peptide Self-Assemblyfrom Monomers_wzq_MS,DATNEGALEGILQEMAESQM,YES,1
+2019_J.Chem.Theory.Comput_Top-down Multiscale Approach To Simulate Peptide Self-Assemblyfrom Monomers_wzq_MS,VKKDQVGNYVGFAGVDDED,YES,1
+2019_J.Chem.Theory.Comput_Top-down Multiscale Approach To Simulate Peptide Self-Assemblyfrom Monomers_wzq_MS,KTKEGVLYVGSKTKEGVVHGVATVAEKT,YES,1
+2019_J.Chem.Theory.Comput_Top-down Multiscale Approach To Simulate Peptide Self-Assemblyfrom Monomers_wzq_MS,GNNQQNY,YES,10
+2019_J.Chem.Theory.Comput_Top-down Multiscale Approach To Simulate Peptide Self-Assemblyfrom Monomers_wzq_MS,GIGAVLKVLTTGLPALISWIKRKRQQ,YES,3
+2019_J.Chem.Theory.Comput_Top-down Multiscale Approach To Simulate Peptide Self-Assemblyfrom Monomers_wzq_MS,GIKKVLTTGLPALISWIKRKRQQ,YES,1
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIKAKASLKLL,NO,5
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIKLKASAKLL,NO,6
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIKLKASAKLL,YES,1
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIKLKASLKLL,YES,10
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIALKASLKLL,YES,5
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKAIIKLKASLKLL,YES,1
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKAIKLKASLKLL,NO,5
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIKLKASLKAL,NO,4
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIKLKAAAKLL,NO,1
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIKASLKLL,NO,1
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIKLKAAALKLL,NO,2
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKAIIKLKASLKLL,NO,1
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIKAKASLKLL,YES,4
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,AKKIIKLKASLKLL,NO,1
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIKLKASIKLL,YES,2
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIICLKASLKLL,NO,1
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIKLKASLKLL,NO,1
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIICKLKASLKLL,NO,1
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GLIIKLKASLKLL,NO,1
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIKLKASIKLL,NO,1
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIKLAASLKLL,YES,5
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIAKLKASLKLL,YES,1
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIKLKASLAKL,NO,1
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIKLKASKLL,YES,1
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GAIIKLKASLKLL,NO,1
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIKLKASLKLA,NO,6
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIALKASLKLL,NO,2
+2019_Nano.Adv_Modulation of supramolecular self-assembly of an antimicrobial designer peptide by single amino acid substitution Implications on peptide activity_wzq_MS,GKIIKLKASLALL,YES,5
+2019_Org. Biomol. Chem._Supramolecular self-assembly of fluorescent peptide amphiphiles for accurate and reversible pH measurement_hkk_MS,VVAADD,YES,8
+2019_Org. Biomol. Chem._Supramolecular self-assembly of fluorescent peptide amphiphiles for accurate and reversible pH measurement_hkk_MS,VVDD,YES,1
+2020 - Wiley Interdisciplinary Reviews-Nanomedicine and Nanobiotechnology - Mixed-charge bionanointerfaces Opposite charges work in harmony to meet the challenges in biomedical applications-gky-MS,HRQVVKKVVKKV,YES,2
+2020 - Wiley Interdisciplinary Reviews-Nanomedicine and Nanobiotechnology - Mixed-charge bionanointerfaces Opposite charges work in harmony to meet the challenges in biomedical applications-gky-MS,GVVKKVVKKV,YES,1
+2020 - Wiley Interdisciplinary Reviews-Nanomedicine and Nanobiotechnology - Mixed-charge bionanointerfaces Opposite charges work in harmony to meet the challenges in biomedical applications-gky-MS,DKAK,YES,1
+2020 - Wiley Interdisciplinary Reviews-Nanomedicine and Nanobiotechnology - Mixed-charge bionanointerfaces Opposite charges work in harmony to meet the challenges in biomedical applications-gky-MS,EKEK,YES,3
+2020 - Wiley Interdisciplinary Reviews-Nanomedicine and Nanobiotechnology - Mixed-charge bionanointerfaces Opposite charges work in harmony to meet the challenges in biomedical applications-gky-MS,EK,YES,1
+2020 - Wiley Interdisciplinary Reviews-Nanomedicine and Nanobiotechnology - Mixed-charge bionanointerfaces Opposite charges work in harmony to meet the challenges in biomedical applications-gky-MS,ER,YES,1
+2020 - Wiley Interdisciplinary Reviews-Nanomedicine and Nanobiotechnology - Mixed-charge bionanointerfaces Opposite charges work in harmony to meet the challenges in biomedical applications-gky-MS,EKAK,YES,1
+2020 - Wiley Interdisciplinary Reviews-Nanomedicine and Nanobiotechnology - Mixed-charge bionanointerfaces Opposite charges work in harmony to meet the challenges in biomedical applications-gky-MS,FKFEFKFE,YES,1
+2020 - Wiley Interdisciplinary Reviews-Nanomedicine and Nanobiotechnology - Mixed-charge bionanointerfaces Opposite charges work in harmony to meet the challenges in biomedical applications-gky-MS,ERERERER,YES,1
+2020_Amino acids_Impact of non-proteinogenic amino acids in the discovery and development of peptide therapeutics_jlj_MS,LLEDPVGTVA,YES,1
+2020_Amino acids_Impact of non-proteinogenic amino acids in the discovery and development of peptide therapeutics_jlj_MS,YIK,YES,1
+2020_Amino acids_Impact of non-proteinogenic amino acids in the discovery and development of peptide therapeutics_jlj_MS,ARLPRTMVHPKPAQP,YES,6
+2020_Amino acids_Impact of non-proteinogenic amino acids in the discovery and development of peptide therapeutics_jlj_MS,IWIAQELRRIGDEFNAYYARR,YES,1
+2020_IJBM_Reduction of a disulfide-constrained oligo-glutamate peptide triggers self-assembly of β 2 -type amyloid fibrils with the chiroptical properties determined by supramolecular chirality_zfx_MS,ECEEEEECE,YES,3
+2020_IJBM_Reduction of a disulfide-constrained oligo-glutamate peptide triggers self-assembly of β 2 -type amyloid fibrils with the chiroptical properties determined by supramolecular chirality_zfx_MS,ECEEEEECCE,YES,1
+2020_IJBM_Reduction of a disulfide-constrained oligo-glutamate peptide triggers self-assembly of β 2 -type amyloid fibrils with the chiroptical properties determined by supramolecular chirality_zfx_MS,ECEEEEEC,YES,1
+2020_IJBM_Reduction of a disulfide-constrained oligo-glutamate peptide triggers self-assembly of β 2 -type amyloid fibrils with the chiroptical properties determined by supramolecular chirality_zfx_MS,ECEEECE,NO,1
+2020_IJBM_Reduction of a disulfide-constrained oligo-glutamate peptide triggers self-assembly of β 2 -type amyloid fibrils with the chiroptical properties determined by supramolecular chirality_zfx_MS,ECEEECE,YES,1
+2020_IJBM_Reduction of a disulfide-constrained oligo-glutamate peptide triggers self-assembly of β 2 -type amyloid fibrils with the chiroptical properties determined by supramolecular chirality_zfx_MS,ECEEEEECCE,NO,1
+2020_IJBM_Reduction of a disulfide-constrained oligo-glutamate peptide triggers self-assembly of β 2 -type amyloid fibrils with the chiroptical properties determined by supramolecular chirality_zfx_MS,ECEEEEGE,NO,1
+2020_IJBM_Reduction of a disulfide-constrained oligo-glutamate peptide triggers self-assembly of β 2 -type amyloid fibrils with the chiroptical properties determined by supramolecular chirality_zfx_MS,ECEEEEEEC,YES,1
+2020_IJBM_Reduction of a disulfide-constrained oligo-glutamate peptide triggers self-assembly of β 2 -type amyloid fibrils with the chiroptical properties determined by supramolecular chirality_zfx_MS,ECEEEEGE,YES,1
+2021_Biosensors and Bioelectronics_Multi-stage responsive peptide nanosensor Anchoring EMT and mitochondria with enhanced fluorescence and boosting tumor apoptosis_zfx_MS,QFQTDKDDRIYHPASEC,YES,1
+2021_Biosensors and Bioelectronics_Multi-stage responsive peptide nanosensor Anchoring EMT and mitochondria with enhanced fluorescence and boosting tumor apoptosis_zfx_MS,QYFQTDKDDRIYHPASEC,YES,8
+2021_Polymers_Deciphering the role of π-interactions in polyelectrolyte complexes using rationally designed peptides_jlj_MS,KL,YES,1
+2021_Polymers_Deciphering the role of π-interactions in polyelectrolyte complexes using rationally designed peptides_jlj_MS,EEFE,YES,1
+2021_Polymers_Deciphering the role of π-interactions in polyelectrolyte complexes using rationally designed peptides_jlj_MS,KA,YES,1
+2021_Polymers_Deciphering the role of π-interactions in polyelectrolyte complexes using rationally designed peptides_jlj_MS,KKFK,YES,1
+2021_Polymers_Deciphering the role of π-interactions in polyelectrolyte complexes using rationally designed peptides_jlj_MS,KG,YES,1
+2021_Polymers_Deciphering the role of π-interactions in polyelectrolyte complexes using rationally designed peptides_jlj_MS,EF,YES,1
+2021_Polymers_Deciphering the role of π-interactions in polyelectrolyte complexes using rationally designed peptides_jlj_MS,KF,YES,1
+2022_Advanced Materials_A polyvalent peptide CD40 nanoagonist for targeted modulation of dendritic cells and amplified cancer immunotherapy_jlj_MS,AYSEFPGNLKPC,NO,1
+2022_Advanced Materials_A polyvalent peptide CD40 nanoagonist for targeted modulation of dendritic cells and amplified cancer immunotherapy_jlj_MS,KLVFFAEC,YES,1
+2022_Advanced Materials_A polyvalent peptide CD40 nanoagonist for targeted modulation of dendritic cells and amplified cancer immunotherapy_jlj_MS,ATSYEFPGNLKPC,NO,1
+2022_Advanced Materials_A polyvalent peptide CD40 nanoagonist for targeted modulation of dendritic cells and amplified cancer immunotherapy_jlj_MS,ATYSEFPGNLKPC,YES,2
+2022_Advanced Materials_A polyvalent peptide CD40 nanoagonist for targeted modulation of dendritic cells and amplified cancer immunotherapy_jlj_MS,ATYSEFPGNLKPC,NO,6
+2022_Advanced Materials_A polyvalent peptide CD40 nanoagonist for targeted modulation of dendritic cells and amplified cancer immunotherapy_jlj_MS,KLVFFAEC,NO,1
+2022_Advanced Materials_A polyvalent peptide CD40 nanoagonist for targeted modulation of dendritic cells and amplified cancer immunotherapy_jlj_MS,KLVFFAE,YES,2
+2022_Advanced Materials_A polyvalent peptide CD40 nanoagonist for targeted modulation of dendritic cells and amplified cancer immunotherapy_jlj_MS,APIAQKDELEKLVFFAEC,NO,4
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,SSSSAVLQSGFFPC,NO,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,SGFFPG,NO,3
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DDDTSAVLQSGVVPC,NO,2
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DDDTSAVLQSGYYPC,NO,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,SGWWPC,YES,3
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,FF,YES,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DDDTSAVLQSGFFPFFPC,NO,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,PASPASTSAVLQSGFFPC,NO,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DDDTSAVLQSGFPFFPC,YES,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DDDTSAVLQSGVVPC,YES,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,SGGFPC,NO,4
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DDDTSAVLQSGYYPC,YES,4
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,SGFFPG,YES,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,PASPASSAVLQSGFFPC,YES,2
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DDDTSAVLQSGGPC,NO,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DTSAVLQSGFFPFFPC,YES,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DDDTSAVLQSGSGFFPC,NO,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,FFPC,YES,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DDDTSAVLQSGFFPG,NO,3
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,SGFFYPC,NO,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DDDTSAVLQSGWWPC,YES,4
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DDDTSAVLQSGFPC,NO,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DDDTSAVLQSGGFPC,NO,2
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,SGVFPC,NO,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,PFF,YES,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,SGVVPC,NO,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,SGYYPC,YES,4
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,SGYYPFFPC,YES,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,SSSTSAVLQSGFFPC,YES,2
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,KLVFF,YES,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DDDTSAVLQSGPFFPC,NO,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DTSAVLQSGFFPC,YES,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DDDTSAVLQSGFFPC,NO,3
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,SGFFPFFPC,YES,8
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,SGGFPC,YES,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DTSAVLQSGFFFFPC,YES,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,SSSTSAVLQSGFFPC,NO,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,SGFFPC,YES,8
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DDDTSAVLQSGWWPC,NO,1
+2022_Angew.Chem.Int.Ed_Peptide Amphiphile Mediated Co‐assembly for Nanoplasmonic Sensing_zpx_MS,DDDTSAVLQSGFFPC,YES,4
+2022_The Journal of Physical Chemistry Letters_Multiscale Exploration of Concentration-Dependent Amyloid-β (16-21) Amyloid Nucleation_jlj_MS,KLVFFA,YES,10
+2023_ACS Nano_Bubble-Mediated Large-Scale Hierarchical Assembly of Ultrathin Pt Nanowire Network Monolayer at Gas or Liquid Interfaces_lgh_MS,TLHVSSY,YES,10
+2023_Biomacromolecules_Semiconductive and Biocompatible Nanofibrils from the Self-Assembly of Amyloid π-Conjugated Peptides_lgh_MS,AHKKGSGSSNNFGAILSS,YES,1
+2023_Biomacromolecules_Semiconductive and Biocompatible Nanofibrils from the Self-Assembly of Amyloid π-Conjugated Peptides_lgh_MS,KKGSGSSSNNFGAILSS,YES,1
+2023_Biomacromolecules_Semiconductive and Biocompatible Nanofibrils from the Self-Assembly of Amyloid π-Conjugated Peptides_lgh_MS,SSNNFGAILSS,YES,3
+2023_Biomacromolecules_Semiconductive and Biocompatible Nanofibrils from the Self-Assembly of Amyloid π-Conjugated Peptides_lgh_MS,KKGSGSSNNFGAILSS,YES,3
+2023_Biomacromolecules_Semiconductive and Biocompatible Nanofibrils from the Self-Assembly of Amyloid π-Conjugated Peptides_lgh_MS,SNNFGAILSS,YES,1
+2023_ChemPlusChem_Self-Assembly of Chiro-Optical Materials from Nonchiral Oligothiophene-Porphyrin Derivatives and Random Coil Synthetic Peptides_lgh_MS,KIAALKEKIAALKEKIAALKE,YES,8
+2023_ChemPlusChem_Self-Assembly of Chiro-Optical Materials from Nonchiral Oligothiophene-Porphyrin Derivatives and Random Coil Synthetic Peptides_lgh_MS,KIAALKEKIAALKEKIAALKE,NO,1
+"2024_J.Pept.Sci_Comparison of the self-assembly and cytocompatibility of conjugates of Fmoc (9-fluorenylmethoxycarbonyl) with hydrophobic, aromatic, or charged amino acids_lgh_MS",R,YES,10
+"2024_J.Pept.Sci_Comparison of the self-assembly and cytocompatibility of conjugates of Fmoc (9-fluorenylmethoxycarbonyl) with hydrophobic, aromatic, or charged amino acids_lgh_MS",F,YES,10
+"2024_J.Pept.Sci_Comparison of the self-assembly and cytocompatibility of conjugates of Fmoc (9-fluorenylmethoxycarbonyl) with hydrophobic, aromatic, or charged amino acids_lgh_MS",A,YES,10
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,MSSGGG,YES,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,FVQGYG,YES,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,FGGPRD,NO,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,QKLVFF,YES,7
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,GRGGMG,YES,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,GRGGSG,YES,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,GYRGRG,YES,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,DRGGFG,YES,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,MASNDY,NO,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,GGGGGG,NO,2
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,QNTGYG,YES,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,ECNQCK,NO,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,ATQSYG,YES,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,GSGGYG,YES,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,RRGGRG,YES,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,GRGGRG,YES,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,GGRGGG,NO,2
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,STGGYG,YES,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,SYSGYS,YES,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,RGGGRG,YES,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,DTSGYG,YES,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,GYGGGG,NO,2
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,SSYSSY,NO,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,GGQQQS,NO,3
+2024_Langmuir_Multiscale Computational Framework for the Liquid–Liquid Phase Separation of Intrinsically Disordered Proteins_jlj_MS,DQSGGG,YES,3
+2025_Adv. Mater._A Sprayable Hydrogel Based on Biomimetic Polypeptide-Modified Lipid Nanoparticles for Treating Non-Compressible Hemorrhaging_hkk_MS,GGQQLK,NO,1
+2025_Adv. Mater._A Sprayable Hydrogel Based on Biomimetic Polypeptide-Modified Lipid Nanoparticles for Treating Non-Compressible Hemorrhaging_hkk_MS,GGQQLK,YES,2
+2025_ChemSystemsChem_Structural Screening of Short Peptide Amphiphiles with Autocatalytic Self‐Replication_jlj_MS,FE,NO,7
+2025_ChemSystemsChem_Structural Screening of Short Peptide Amphiphiles with Autocatalytic Self‐Replication_jlj_MS,FF,YES,2
+2025_ChemSystemsChem_Structural Screening of Short Peptide Amphiphiles with Autocatalytic Self‐Replication_jlj_MS,FEEFEE,YES,1
+2025_ChemSystemsChem_Structural Screening of Short Peptide Amphiphiles with Autocatalytic Self‐Replication_jlj_MS,F,NO,1
+2025_ChemSystemsChem_Structural Screening of Short Peptide Amphiphiles with Autocatalytic Self‐Replication_jlj_MS,FFEE,YES,6
+2025_ChemSystemsChem_Structural Screening of Short Peptide Amphiphiles with Autocatalytic Self‐Replication_jlj_MS,FFE,YES,6
+2025_ChemSystemsChem_Structural Screening of Short Peptide Amphiphiles with Autocatalytic Self‐Replication_jlj_MS,FEE,YES,1
+2025_ChemSystemsChem_Structural Screening of Short Peptide Amphiphiles with Autocatalytic Self‐Replication_jlj_MS,FFEE,NO,4
+2025_ChemSystemsChem_Structural Screening of Short Peptide Amphiphiles with Autocatalytic Self‐Replication_jlj_MS,FFE,NO,4
+2025_ChemSystemsChem_Structural Screening of Short Peptide Amphiphiles with Autocatalytic Self‐Replication_jlj_MS,FEFKFKK,YES,1
+2025_ChemSystemsChem_Structural Screening of Short Peptide Amphiphiles with Autocatalytic Self‐Replication_jlj_MS,FFFEE,NO,4
+2025_ChemSystemsChem_Structural Screening of Short Peptide Amphiphiles with Autocatalytic Self‐Replication_jlj_MS,FKFEFKFE,YES,1
+2025_ChemSystemsChem_Structural Screening of Short Peptide Amphiphiles with Autocatalytic Self‐Replication_jlj_MS,FFEEE,YES,1
+2025_ChemSystemsChem_Structural Screening of Short Peptide Amphiphiles with Autocatalytic Self‐Replication_jlj_MS,FFKFKK,YES,1
+2025_ChemSystemsChem_Structural Screening of Short Peptide Amphiphiles with Autocatalytic Self‐Replication_jlj_MS,FFFKKK,YES,1
+2025_ChemSystemsChem_Structural Screening of Short Peptide Amphiphiles with Autocatalytic Self‐Replication_jlj_MS,FKFEFKF,YES,1
+2025_ChemSystemsChem_Structural Screening of Short Peptide Amphiphiles with Autocatalytic Self‐Replication_jlj_MS,FFFEE,YES,5
+2025_Nano Today_Polymer-templated living bacteria for biocatalysis and biomedicine_jlj_MS,IIIIIIK,YES,1
+2025_Nano Today_Polymer-templated living bacteria for biocatalysis and biomedicine_jlj_MS,DFFDFDFD,NO,1
+2025_Nano Today_Polymer-templated living bacteria for biocatalysis and biomedicine_jlj_MS,IIIIIIIKIIIIIIKIIIIIIKIIIIIIK,YES,1
