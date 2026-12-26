@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-15, ubuntu-latest]
+        os: [macos-15-intel, ubuntu-latest]
         python-version: ["3.11"]
 
     steps:
@@ -30,12 +30,16 @@ jobs:
       - name: Upgrade pip
         run: python -m pip install --upgrade pip
 
-      - name: Install SAPIENS (CPU wheel on Linux, standard PyPI wheel on macOS)
+      - name: Install SAPIENS (CPU wheel on Linux, torch 2.2.2 + numpy<2 on Intel macOS)
         run: |
           if [ "${{ runner.os }}" = "Linux" ]; then
             python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+            python -m pip install -e ".[dev]"
+          elif [ "${{ runner.os }}" = "macOS" ] && [ "${{ runner.arch }}" = "X64" ]; then
+            python -m pip install "torch==2.2.2" "numpy<2" -e ".[dev]"
+          else
+            python -m pip install -e ".[dev]"
           fi
-          python -m pip install -e ".[dev]"
 
       - name: Run unit tests
         run: pytest -v
