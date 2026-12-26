@@ -1,0 +1,527 @@
+{
+  "schema_version": "llm-final-selection-agent-output-v1",
+  "condition": "closed",
+  "pass": 2,
+  "replicate": 3,
+  "seed": 2026072703,
+  "input_sha256": "fa1c6090694096e44340a0ec97b84a1c6583c0ecbf2cb0add60a19e69c091d8c",
+  "journal_path": "closed_03.md",
+  "selection": [
+    {
+      "candidate_id": "U_6581825872007644",
+      "sequence": "NHVHVII",
+      "rationale": "NHVHVII is the single F5-to-V perturbation of NHVHFII, the strongest consolidated reference at 1.136 times IIQ, while retaining the NHVH prefix and terminal II pair.",
+      "expected_advantage": "The conservative hydrophobic substitution could preserve the productive assembly context while relieving aromatic overpacking at position 5.",
+      "main_risk": "Phenylalanine at position 5 may be essential, and the tested NHVHF series shows strong sensitivity to small tail changes.",
+      "internal_reference_ids": [
+        "R_100a3c71bea965a3",
+        "R_114acd6043c9a4a4",
+        "R_33cc7c924b58c57b"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Primary exploitation of the strongest internal-reference neighborhood",
+      "closest_alternative_candidate_id": "U_70c1ea97fcb76147",
+      "preference_reason": "NHVHVII changes only one residue from NHVHFII; NHVHIVI changes both positions 5 and 6 relative to that reference.",
+      "rank": 1
+    },
+    {
+      "candidate_id": "U_de9eddddb1e6bac2",
+      "sequence": "FHFHFQF",
+      "rationale": "FHFHFQF changes only L6 to Q in the 0.791-times-IIQ FHFHFLF reference and also imports the Q6 polarity seen in the active NHVHFQI reference.",
+      "expected_advantage": "A single polar substitution may improve solvent access or assembly balance without removing the aromatic FHFHF face.",
+      "main_risk": "Replacing the reference leucine could disrupt a hydrophobic packing contact, and the dense phenylalanine content may still overassemble.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_114acd6043c9a4a4",
+        "R_67298455d99c37e0"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Single-step high-reference variant with cross-family Q6 support",
+      "closest_alternative_candidate_id": "U_fbaecc6b2bf5e528",
+      "preference_reason": "Glutamine has direct support in the stronger NHVHFQI neighborhood, whereas threonine offers a smaller polar side chain without that close positive analogy.",
+      "rank": 2
+    },
+    {
+      "candidate_id": "U_35d6c11c63f5856e",
+      "sequence": "FHFHFLY",
+      "rationale": "FHFHFLY is a one-residue terminal F7-to-Y variant of the active FHFHFLF reference and retains its complete FHFHFL core.",
+      "expected_advantage": "Terminal tyrosine preserves aromatic surface while adding one hydroxyl that could moderate solubility or substrate orientation.",
+      "main_risk": "The terminal hydroxyl may alter fibril packing, and the favorable YSY context in VHVHYSY may not transfer to an isolated Y7.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_537b6686dc6cb3fe"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Conservative terminal-aromatic exploration around FHFHFLF",
+      "closest_alternative_candidate_id": "U_34ce12383e2f5845",
+      "preference_reason": "The selected sequence preserves the reference N-terminal phenylalanine and tests tyrosine at the exposed terminus; YHFHFLF perturbs the N-terminal packing position instead.",
+      "rank": 3
+    },
+    {
+      "candidate_id": "U_75a315a00805fc48",
+      "sequence": "IHVHLII",
+      "rationale": "IHVHLII preserves the HVH core and II terminus of NHVHFII while replacing N1 with I and F5 with L; it also lies near active IHFHLKI and IHVHIWI.",
+      "expected_advantage": "The LII tail combines strong aliphatic beta-sheet propensity with less aromatic crowding than the top NHVHFII reference.",
+      "main_risk": "Removing both N1 polarity and F5 aromaticity may erase the feature responsible for the strongest observed response.",
+      "internal_reference_ids": [
+        "R_100a3c71bea965a3",
+        "R_f58a2ad93e2cc301",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Aliphatic recombination across three detected reference neighborhoods",
+      "closest_alternative_candidate_id": "U_7580a05906b8ba90",
+      "preference_reason": "Leucine at position 5 better matches the side-chain volume represented by active FHAHLVV and IHFHLKI; the valine alternative is retained later as a separate branch.",
+      "rank": 4
+    },
+    {
+      "candidate_id": "U_8de74da770f83d98",
+      "sequence": "FHFHFQI",
+      "rationale": "FHFHFQI joins the FHFHF aromatic core adjacent to FHFHFLF with the QI tail present in the active NHVHFQI reference.",
+      "expected_advantage": "This cross-motif design could combine aromatic assembly drive with the polar-hydrophobic tail associated with one of the two strongest reference sequences.",
+      "main_risk": "It makes two coupled tail changes from FHFHFLF, so the QI combination could be incompatible with that scaffold despite working in NHVHFQI.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_114acd6043c9a4a4",
+        "R_67298455d99c37e0"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "High-upside recombination of two approximately 0.79-times-IIQ motifs",
+      "closest_alternative_candidate_id": "U_de9eddddb1e6bac2",
+      "preference_reason": "FHFHFQF is the safer one-step variant and is ranked earlier; FHFHFQI remains valuable because the complete QI tail is a distinct, directly observed motif.",
+      "rank": 5
+    },
+    {
+      "candidate_id": "U_a5d0a4dd8513cfea",
+      "sequence": "IHVHIII",
+      "rationale": "IHVHIII changes only W6 to I from active IHVHIWI and is two substitutions from NHVHFII, preserving the shared IHVH framework and an all-isoleucine tail.",
+      "expected_advantage": "Isoleucine at position 6 matches the top reference tail and may support a regular, strongly beta-branched hydrophobic interface.",
+      "main_risk": "The low-complexity III tail may overassemble or bury zinc sites and substrate-accessible surfaces.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_100a3c71bea965a3",
+        "R_2ef9bfcf8767fe36"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Direct IHVHIWI tail substitution with top-reference residue transfer",
+      "closest_alternative_candidate_id": "U_27a4bb306b7c4f35",
+      "preference_reason": "Isoleucine keeps the position-6 residue found in NHVHFII and is a smaller perturbation in tail composition than introducing leucine.",
+      "rank": 6
+    },
+    {
+      "candidate_id": "U_8214cba954d7f198",
+      "sequence": "FHIHFLF",
+      "rationale": "FHIHFLF changes only the third-position phenylalanine of FHFHFLF to isoleucine while preserving both histidines and the complete HFLF tail.",
+      "expected_advantage": "Reducing one aromatic side chain could preserve the reference topology while avoiding excessively tight phenylalanine packing.",
+      "main_risk": "Position 3 may nucleate the aromatic assembly face, so replacing it could reduce assembly or productive site density.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_100a3c71bea965a3"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Single-site aromatic-to-aliphatic scan of the FHFHFLF scaffold",
+      "closest_alternative_candidate_id": "U_cab0dcdfbe05ae25",
+      "preference_reason": "Isoleucine retains a bulky hydrophobic side chain at position 3; alanine provides a stronger packing perturbation and is therefore ranked slightly later.",
+      "rank": 7
+    },
+    {
+      "candidate_id": "U_dbc31b5c5c908aee",
+      "sequence": "FHVHFQF",
+      "rationale": "FHVHFQF preserves the HVHFQ core of active NHVHFQI and replaces only its two terminal residues with phenylalanine; it also relates to detected FHVHFFI.",
+      "expected_advantage": "Aromatic end caps around the NHVHFQ core could strengthen assembly while retaining the Q6 polarity associated with the active reference.",
+      "main_risk": "Two terminal phenylalanines may cause insoluble or inaccessible assemblies, and terminal substitutions can change fibril register.",
+      "internal_reference_ids": [
+        "R_114acd6043c9a4a4",
+        "R_f9d31d30c8fa9fa2",
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Terminal-aromatic recombination around the NHVHFQ core",
+      "closest_alternative_candidate_id": "U_de9eddddb1e6bac2",
+      "preference_reason": "The alternative is already the safer Q6 exploitation pick; FHVHFQF earns this marginal slot because V3 preserves the NHVHFQ core and tests a different assembly face.",
+      "rank": 8
+    },
+    {
+      "candidate_id": "U_cab0dcdfbe05ae25",
+      "sequence": "FHAHFLF",
+      "rationale": "FHAHFLF is the single F3-to-A variant of FHFHFLF and shares the FHAH prefix of the independently active FHAHLVV reference.",
+      "expected_advantage": "The alanine bridge between two positive motif families could reduce aromatic crowding while retaining an F-L-F tail.",
+      "main_risk": "Alanine may create a packing void, and the candidate does not retain the LVV tail that accompanied activity in FHAHLVV.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_8725b2e1c5020271",
+        "R_f9d31d30c8fa9fa2"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Cross-family bridge between FHFHFLF and FHAHLVV",
+      "closest_alternative_candidate_id": "U_2c9e51cd0746bddd",
+      "preference_reason": "Leucine at position 6 exactly preserves the stronger FHFHFLF tail, whereas the valine alternative adds a second change from that reference.",
+      "rank": 9
+    },
+    {
+      "candidate_id": "U_f9f442f0f6902f74",
+      "sequence": "FHFHYLF",
+      "rationale": "FHFHYLF is a one-residue F5-to-Y change from FHFHFLF, retaining the reference leucine at position 6 and terminal phenylalanine.",
+      "expected_advantage": "Tyrosine keeps aromatic packing at position 5 while adding a hydrogen-bond donor that may tune assembly hydration.",
+      "main_risk": "A buried tyrosine hydroxyl could destabilize packing, and the successful Y residues in VHVHYSY occur in a different tail context.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_537b6686dc6cb3fe"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Conservative aromatic chemistry scan at FHFHFLF position 5",
+      "closest_alternative_candidate_id": "U_b81af8875e4ad32c",
+      "preference_reason": "FHFHYLF changes only position 5 and preserves the reference LF tail; FHFHYSF also changes position 6 and has weaker direct continuity.",
+      "rank": 10
+    },
+    {
+      "candidate_id": "U_4208f1c17138e70c",
+      "sequence": "IHVHIQI",
+      "rationale": "IHVHIQI changes W6 to Q in active IHVHIWI and places the QI tail from active NHVHFQI onto an IHVH scaffold.",
+      "expected_advantage": "The QI tail may improve hydration and site accessibility while preserving the well-supported IHVH prefix.",
+      "main_risk": "Removing tryptophan may weaken an important aromatic contact, and QI support comes from a scaffold with N1 and F5.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_114acd6043c9a4a4",
+        "R_2ef9bfcf8767fe36"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Polar-tail recombination within the IHVH neighborhood",
+      "closest_alternative_candidate_id": "U_ecd2ff12dbf8aa67",
+      "preference_reason": "IHVHIQI retains the exact IHVH prefix of IHVHIWI; the V-terminal-prefix alternative is kept lower to add N-terminal diversity.",
+      "rank": 11
+    },
+    {
+      "candidate_id": "U_519af24adfafad35",
+      "sequence": "FHFHYSY",
+      "rationale": "FHFHYSY combines the FHFH prefix of FHFHFLF with the complete YSY tail of the active VHVHYSY reference.",
+      "expected_advantage": "It directly recombines two of the stronger aromatic reference motifs and preserves serine as a possible hydration point between tyrosines.",
+      "main_risk": "Four aromatic residues plus two tyrosines may drive off-pathway aggregation, and the YSY tail may depend on valines at positions 1 and 3.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_537b6686dc6cb3fe",
+        "R_aa82529134eadd57"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "YSY-tail recombination across two positive motif families",
+      "closest_alternative_candidate_id": "U_b81af8875e4ad32c",
+      "preference_reason": "The terminal tyrosine preserves the entire observed YSY tail; the phenylalanine-ending alternative breaks that direct motif match.",
+      "rank": 12
+    },
+    {
+      "candidate_id": "U_2a27b0ca8549ad84",
+      "sequence": "IHIHIQV",
+      "rationale": "IHIHIQV differs from the assay-defined IIQ sequence IHIHIQI only at the amidated C-terminal residue, replacing isoleucine with valine.",
+      "expected_advantage": "This close benchmark analog should provide a robust local comparison and may modestly alter terminal packing without changing the Q6 environment.",
+      "main_risk": "A benchmark-neighbor is more likely to remain near baseline than reach the high-upside target, and C-terminal packing may be sequence-critical.",
+      "internal_reference_ids": [
+        "R_1757a4a80ea05640",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Near-benchmark anchor and conservative terminal perturbation",
+      "closest_alternative_candidate_id": "U_e5087b93bcfd2a89",
+      "preference_reason": "IHIHIQV retains the benchmark glutamine at position 6; IHIHIVI replaces that polar residue and changes the terminal packing combination.",
+      "rank": 13
+    },
+    {
+      "candidate_id": "U_7580a05906b8ba90",
+      "sequence": "IHVHVII",
+      "rationale": "IHVHVII differs from NHVHFII at N1 and F5 but retains its HVH core and VII tail; it also remains close to active IHVHIWI.",
+      "expected_advantage": "The IHVH scaffold with a VII tail offers a second conservative route around the top reference after the N-terminal asparagine variant is included.",
+      "main_risk": "The combined loss of N1 polarity and F5 aromaticity may reduce productive assembly, and it partly overlaps earlier IHVH picks.",
+      "internal_reference_ids": [
+        "R_100a3c71bea965a3",
+        "R_cfaf593ca72100fb",
+        "R_fa26d2d1a75a9ba3"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "N-terminal contrast to the rank-1 top-reference variant",
+      "closest_alternative_candidate_id": "U_6581825872007644",
+      "preference_reason": "NHVHVII is ranked earlier because it is one mutation from the top reference; IHVHVII remains preferred here for the orthogonal N1 hydrophobic contrast.",
+      "rank": 14
+    },
+    {
+      "candidate_id": "U_55f25f7211bb08e3",
+      "sequence": "FHFHLLF",
+      "rationale": "FHFHLLF is the single F5-to-L change from FHFHFLF and also approaches the leucine-rich tails of FHAHLVV and IHFHLKI.",
+      "expected_advantage": "Replacing one phenylalanine with leucine may retain hydrophobic packing while reducing aromatic overassembly and increasing motif compatibility.",
+      "main_risk": "The F5 aromatic ring could be required for the active FHFHFLF architecture, and the L-rich tail may still bury catalytic sites.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_8725b2e1c5020271",
+        "R_f58a2ad93e2cc301"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Leucine-tail bridge among three active neighborhoods",
+      "closest_alternative_candidate_id": "U_2b24259e9ec77b11",
+      "preference_reason": "The selected sequence preserves F3 from FHFHFLF; FHAHLLF additionally replaces F3 and is more redundant after FHAHFLF is included.",
+      "rank": 15
+    },
+    {
+      "candidate_id": "U_d71a24bbed1231df",
+      "sequence": "VHAHLVV",
+      "rationale": "VHAHLVV changes only N-terminal F1 to V in the active FHAHLVV reference while retaining its complete HAHLVV core.",
+      "expected_advantage": "The conservative hydrophobic N-terminal substitution may reduce aromatic dependence without disturbing the reference tail or histidine spacing.",
+      "main_risk": "N-terminal phenylalanine may nucleate the observed assembly, so valine could lower assembly propensity or alter fibril orientation.",
+      "internal_reference_ids": [
+        "R_8725b2e1c5020271",
+        "R_479b20ef751843fb",
+        "R_fcf185e33a7fff16"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "One-step exploitation of the FHAHLVV neighborhood",
+      "closest_alternative_candidate_id": "U_53c1efc55a1982c4",
+      "preference_reason": "Valine preserves a hydrophobic N-terminal side chain; glycine introduces much greater flexibility and is less conservative.",
+      "rank": 16
+    },
+    {
+      "candidate_id": "U_e440c3bea5797c65",
+      "sequence": "FHFHFIF",
+      "rationale": "FHFHFIF changes only L6 to I in FHFHFLF, retaining four phenylalanines and both histidines while importing the I6 residue of NHVHFII.",
+      "expected_advantage": "Beta-branched isoleucine may strengthen an ordered hydrophobic interface without the polarity change introduced by the Q6 variants.",
+      "main_risk": "The highly aromatic scaffold may overaggregate, and beta branching at position 6 may be sterically incompatible with the FHFHF core.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_100a3c71bea965a3",
+        "R_67298455d99c37e0"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Conservative hydrophobic scan at FHFHFLF position 6",
+      "closest_alternative_candidate_id": "U_7e685c624205cb9e",
+      "preference_reason": "Isoleucine matches the position-6 residue of the strongest NHVHFII reference; valine is smaller but adds less cross-family support.",
+      "rank": 17
+    },
+    {
+      "candidate_id": "U_27a4bb306b7c4f35",
+      "sequence": "IHVHILI",
+      "rationale": "IHVHILI is the W6-to-L variant of active IHVHIWI and keeps its complete IHVHI prefix and terminal isoleucine.",
+      "expected_advantage": "Leucine preserves substantial hydrophobic volume while reducing the extreme aromatic bulk of tryptophan, potentially improving site accessibility.",
+      "main_risk": "Tryptophan may be a specific packing or substrate-partitioning feature, and leucine could weaken that interaction.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_f58a2ad93e2cc301",
+        "R_3bd055cf1f08a0ea"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Second IHVHIWI tail substitution after the isoleucine branch",
+      "closest_alternative_candidate_id": "U_1687591496e1b1c1",
+      "preference_reason": "Leucine better preserves the side-chain volume of tryptophan; valine is a larger loss of packing surface and is redundant with several VII variants.",
+      "rank": 18
+    },
+    {
+      "candidate_id": "U_a93aa49c1b3005bc",
+      "sequence": "FFHFHFL",
+      "rationale": "FFHFHFL is a one-position cyclic register shift of the exact residue composition in FHFHFLF, moving the HxH pair from positions 2 and 4 to positions 3 and 5.",
+      "expected_advantage": "It tests whether the favorable composition can form a productive zinc-binding assembly in a different capped-terminal register.",
+      "main_risk": "Terminal order is not cyclic in the capped peptide, so the register shift may completely change assembly and has no close aligned positive reference.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_b36d1f6cec5b5d85"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Composition-matched HxH register-shift exploration",
+      "closest_alternative_candidate_id": "U_5f79b80c32dc90dc",
+      "preference_reason": "FFHFHFL exactly conserves the active reference composition, including one leucine; FFHFHFF removes leucine and increases low-complexity hydrophobicity.",
+      "rank": 19
+    },
+    {
+      "candidate_id": "U_623fe118e984f928",
+      "sequence": "QHVHVII",
+      "rationale": "QHVHVII retains the HVH-VII core of IHVHVII but introduces a polar N-terminal glutamine; it is also two changes from NHVHFII.",
+      "expected_advantage": "The Q1 branch adds N-terminal hydration diversity while preserving an aliphatic VII tail and the central HxH geometry.",
+      "main_risk": "The close QHIHVII reference was weak, so N-terminal glutamine does not by itself support high activity and the sequence may underassemble.",
+      "internal_reference_ids": [
+        "R_100a3c71bea965a3",
+        "R_fa26d2d1a75a9ba3",
+        "R_2ef9bfcf8767fe36"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Polar N-terminal hedge within the VII-tail family",
+      "closest_alternative_candidate_id": "U_7580a05906b8ba90",
+      "preference_reason": "The isoleucine analog is ranked earlier for stronger hydrophobic continuity; QHVHVII is preferred at this marginal slot because it adds a distinct N-terminal polarity test.",
+      "rank": 20
+    },
+    {
+      "candidate_id": "U_ecd2ff12dbf8aa67",
+      "sequence": "VHVHIQI",
+      "rationale": "VHVHIQI combines the VHVH prefix represented by active VHVHYSY with the QI tail found in active NHVHFQI and lies near IHVHIWI and QHVHIYI.",
+      "expected_advantage": "The sequence provides a less aromatic recombination of two favorable motif elements with a polar Q6 residue.",
+      "main_risk": "Neither positive reference contains this exact VHVHI core, and removing both aromatic Y and W contacts may reduce assembly or substrate partitioning.",
+      "internal_reference_ids": [
+        "R_537b6686dc6cb3fe",
+        "R_114acd6043c9a4a4",
+        "R_cfaf593ca72100fb",
+        "R_2ef9bfcf8767fe36"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Cross-family VHVH/QI-tail recombination",
+      "closest_alternative_candidate_id": "U_4208f1c17138e70c",
+      "preference_reason": "IHVHIQI has the closer IHVHIWI prefix and is ranked earlier; the V1 version earns this slot as a VHVH-family bridge rather than a duplicate.",
+      "rank": 21
+    },
+    {
+      "candidate_id": "U_6ba517f9de696416",
+      "sequence": "IHIHIII",
+      "rationale": "IHIHIII replaces Q6 of the assay-defined IIQ sequence with isoleucine and therefore keeps the alternating I-H-I-H-I framework with an all-isoleucine tail.",
+      "expected_advantage": "The hydrophobic Q6-to-I change could strengthen beta-sheet packing while providing a direct comparison to the benchmark-neighbor IHIHIQV.",
+      "main_risk": "Loss of Q6 polarity may cause overassembly or bury zinc sites, and nearby IHIHVII-related references were only modestly active.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_1757a4a80ea05640",
+        "R_fa26d2d1a75a9ba3"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Hydrophobic IIQ position-6 branch",
+      "closest_alternative_candidate_id": "U_e5087b93bcfd2a89",
+      "preference_reason": "Isoleucine matches the tail residue of NHVHFII and gives a clean Q6 substitution; valine provides a similar test with less direct top-reference residue support.",
+      "rank": 22
+    },
+    {
+      "candidate_id": "U_63da72edcd1e2248",
+      "sequence": "VHVHISI",
+      "rationale": "VHVHISI keeps the VHVH prefix and S6 of active VHVHYSY while replacing Y5 and Y7 with isoleucines; it also approaches the detected NHVHFSI tail context.",
+      "expected_advantage": "The sequence tests whether the VHVH/serine framework remains productive with less aromatic and more beta-branched tail packing.",
+      "main_risk": "Removing both tyrosines may remove the defining feature of VHVHYSY, and the related NHVHFSI response was modest.",
+      "internal_reference_ids": [
+        "R_537b6686dc6cb3fe",
+        "R_7668164828b7296a",
+        "R_aefc1db8cddeb9ae"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "De-aromatized VHVHYSY tail branch",
+      "closest_alternative_candidate_id": "U_e61f4daac98796ae",
+      "preference_reason": "Terminal isoleucine connects to the strong NHVHFII and active IHVHIWI tails; terminal valine offers less of that cross-family continuity.",
+      "rank": 23
+    },
+    {
+      "candidate_id": "U_7b794a15ff76a992",
+      "sequence": "MHMHFMF",
+      "rationale": "MHMHFMF retains the MHMH scaffold of the detected MHMHIMI reference while replacing I5 and I7 with phenylalanines and I6 with methionine.",
+      "expected_advantage": "Adding two aromatic residues may strengthen an otherwise distinct methionine-rich assembly family and broadens sequence diversity beyond FHVH/IHVH motifs.",
+      "main_risk": "Three simultaneous tail changes are poorly isolated, and the added phenylalanines may produce nonproductive aggregation rather than higher catalysis.",
+      "internal_reference_ids": [
+        "R_cc0f008e1960a34a",
+        "R_67298455d99c37e0"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Orthogonal methionine-rich family exploration",
+      "closest_alternative_candidate_id": "U_a4bcee3678fd1bd7",
+      "preference_reason": "MHMHFMF preserves the complete MHMH prefix of its active reference; MHFHFQF returns to the already well-covered FHFH-like family.",
+      "rank": 24
+    },
+    {
+      "candidate_id": "U_150a79a4cea8ca9f",
+      "sequence": "FHFHFWF",
+      "rationale": "FHFHFWF changes only L6 to W in FHFHFLF, and tryptophan at position 6 is independently compatible with activity in IHVHIWI.",
+      "expected_advantage": "A larger aromatic residue at position 6 could enhance substrate partitioning or packing while retaining the FHFHF scaffold.",
+      "main_risk": "The fifth aromatic residue may drive severe overaggregation or occlude the zinc-containing site, and W6 support may be scaffold-specific.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_cfaf593ca72100fb",
+        "R_67298455d99c37e0"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "High-aromatic-upside position-6 scan",
+      "closest_alternative_candidate_id": "U_07473c031f2fcebb",
+      "preference_reason": "Tryptophan has direct position-6 compatibility in IHVHIWI and offers more upside than the conservative methionine substitution, though with greater risk.",
+      "rank": 25
+    },
+    {
+      "candidate_id": "U_2d31071f86048710",
+      "sequence": "NHVHIIV",
+      "rationale": "NHVHIIV preserves the NHVH prefix and I6 residue of NHVHFII but replaces F5 with I and terminal I7 with V.",
+      "expected_advantage": "The candidate keeps the polar N terminus and a strongly aliphatic IIV tail, offering a second top-reference-derived packing arrangement after NHVHVII.",
+      "main_risk": "Two changes from the top reference and the loss of F5 aromaticity lower confidence; the terminal valine may also disturb the productive register.",
+      "internal_reference_ids": [
+        "R_100a3c71bea965a3",
+        "R_114acd6043c9a4a4",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Secondary NHVH aliphatic-tail hedge",
+      "closest_alternative_candidate_id": "U_70c1ea97fcb76147",
+      "preference_reason": "NHVHIIV retains I6 from the strongest reference, whereas NHVHIVI moves valine into position 6 and adds less direct tail continuity.",
+      "rank": 26
+    },
+    {
+      "candidate_id": "U_2e7a805ff2db450e",
+      "sequence": "IHFHFQF",
+      "rationale": "IHFHFQF combines the IHFH prefix represented by active IHFHITF and IHFHLKI with the FQF tail used in the higher-ranked FHFHFQF design.",
+      "expected_advantage": "The I1/F3 arrangement may provide a less phenylalanine-dense N-terminal face while retaining Q6 polarity and terminal aromatic packing.",
+      "main_risk": "It is two substitutions from several positive references and may inherit neither the IHFHI nor FHFHFL packing mode.",
+      "internal_reference_ids": [
+        "R_fb6e38022c72256d",
+        "R_f58a2ad93e2cc301",
+        "R_0e80df5821a65475",
+        "R_114acd6043c9a4a4"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "IHFH-family Q6 recombination",
+      "closest_alternative_candidate_id": "U_a4bcee3678fd1bd7",
+      "preference_reason": "The isoleucine N terminus is directly represented in two active IHFH references; the methionine analog is supported mainly by the more modest MHFHFVF reference.",
+      "rank": 27
+    },
+    {
+      "candidate_id": "U_2c62fddd94b42b4d",
+      "sequence": "QHVHIVI",
+      "rationale": "QHVHIVI changes only Y6 to V in the active QHVHIYI reference and retains its QHVHI prefix and terminal isoleucine.",
+      "expected_advantage": "The single aromatic-to-aliphatic substitution tests whether reduced bulk at position 6 improves access while preserving the QHVH scaffold.",
+      "main_risk": "Tyrosine may be the key favorable residue in QHVHIYI, so replacing it with valine could substantially reduce activity.",
+      "internal_reference_ids": [
+        "R_2ef9bfcf8767fe36",
+        "R_3bd055cf1f08a0ea",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "One-step QHVHIYI position-6 scan",
+      "closest_alternative_candidate_id": "U_038bc498ba0591a3",
+      "preference_reason": "QHVHIVI changes only the observed Y6 and retains terminal I7; QHVHIVV also changes the terminal residue and is less diagnostic.",
+      "rank": 28
+    },
+    {
+      "candidate_id": "U_433f4a324756d35a",
+      "sequence": "FQFHFHF",
+      "rationale": "FQFHFHF has the same F4-H2-Q1 composition as FHFHFQF but moves the HxH pair from positions 2 and 4 to positions 4 and 6.",
+      "expected_advantage": "The composition-matched register change tests a distinct zinc-site orientation while glutamine tempers an otherwise phenylalanine-rich sequence.",
+      "main_risk": "There is no close aligned positive reference, and moving the histidines toward the amidated terminus may prevent productive assembly or metal access.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_b36d1f6cec5b5d85"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Second HxH register test with composition control",
+      "closest_alternative_candidate_id": "U_278e8203743faa63",
+      "preference_reason": "Glutamine lowers hydrophobic burden and creates an exact compositional comparison to FHFHFQF; the isoleucine analog contains five phenylalanines and is more aggregation-prone.",
+      "rank": 29
+    },
+    {
+      "candidate_id": "U_e312c42d6d95e965",
+      "sequence": "VHVHLVV",
+      "rationale": "VHVHLVV combines the exact VHVH prefix of active VHVHYSY with the LVV tail region of active FHAHLVV, differing by two residues from the latter.",
+      "expected_advantage": "This low-aromatic bridge samples a distinct aliphatic assembly regime after both parent neighborhoods are represented higher in the ranking.",
+      "main_risk": "The recombination removes the YSY aromatic-polar tail and does not retain the FHAH prefix, so favorable features from both parents may be lost.",
+      "internal_reference_ids": [
+        "R_537b6686dc6cb3fe",
+        "R_8725b2e1c5020271",
+        "R_479b20ef751843fb"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Low-aromatic bridge between VHVHYSY and FHAHLVV",
+      "closest_alternative_candidate_id": "U_4bdf0334b846fe1a",
+      "preference_reason": "V1 preserves the complete VHVH prefix of VHVHYSY; the I1 alternative is a close aliphatic analog but adds less direct VHVH-family continuity.",
+      "rank": 30
+    }
+  ],
+  "external_sources": [],
+  "run_summary": {
+    "strategy": "Exploit one-step variants and cross-motif recombinations around the strongest consolidated internal references, then add sequence-diverse aliphatic, benchmark-adjacent, methionine-rich, and HxH-register alternatives while discounting redundant FHFH variants.",
+    "main_bias_risk": "Hamming-local transfer assumes that nearby sequences share assembly behavior even though this assay can change sharply with residue order, terminal context, and aggregation state.",
+    "unresolved_assumptions": [
+      "A conservative substitution near an active reference is more likely to retain productive assembly than a distant composition match.",
+      "Q, Y, and S can improve hydration or site accessibility without necessarily disrupting the assembly architecture.",
+      "The strongest consolidated reference neighborhoods are informative even though none establishes activity near 2 times IIQ.",
+      "The older separate kinetic fits are qualitative context only and were not combined with consolidated relative activities."
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "scope": "title-based coverage only",
+  "recovered_corpus_papers": 5449,
+  "benchmark_papers": 100,
+  "stated_corpus_papers": 5606,
+  "stated_benchmark_papers": 100,
+  "reference_design": "random samples matching observed benchmark count within each publication year",
+  "random_seed": 20260828,
+  "semantic_reference_draws": 2000,
+  "coverage_reference_draws": 400,
+  "embedding": "word+character TF-IDF; TruncatedSVD(128); L2 normalization",
+  "umap": "n_neighbors=30; min_dist=0.25; metric=cosine; descriptive visualization only",
+  "clusters": 12,
+  "observed_mmd2": 0.008684368653352544,
+  "mmd2_reference_median": 0.007008044401703618,
+  "mmd2_reference_95pct": [
+    0.005433092073394444,
+    0.009067106590145313
+  ],
+  "mmd2_observed_percentile": 0.949,
+  "observed_cluster_js_distance": 0.3001376706617496,
+  "cluster_js_reference_median": 0.23106095520141623,
+  "cluster_js_reference_95pct": [
+    0.17067629561673495,
+    0.2986511381924958
+  ],
+  "cluster_js_observed_percentile": 0.9765,
+  "observed_nn_distance_median": 0.5523654222488403,
+  "observed_nn_distance_p90": 0.6749951839447021,
+  "observed_nn_distance_p95": 0.7063509225845337,
+  "reference_nn_distance_p95_median": 0.7034133672714233,
+  "reference_nn_distance_p95_95pct": [
+    0.689817488193512,
+    0.7181692719459534
+  ]
+}

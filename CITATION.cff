@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "SAPIENS: Assembly-Informed AI and LLM-Assisted Rule Discovery for Catalytic Self-Assembling Peptides"
+message: "If you use this software or bundled curated datasets in your research, please cite the accompanying manuscript and repository release."
+type: software
+version: "2.0.0"
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/Taishen8/SAPIENS"
+# Uncomment and replace once the Zenodo archive DOI is minted for the v2.0.0 release.
+# doi: "10.5281/zenodo.XXXXXXX"
+authors:
+  - name: "SAPIENS Authors"
+keywords:
+  - peptide self-assembly
+  - catalytic amyloids
+  - multi-task learning
+  - positive-unlabeled learning
+  - llm-assisted discovery
+  - enzyme kinetics

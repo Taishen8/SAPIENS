@@ -1,0 +1,17 @@
+name: sapiens
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.24,<3
+  - scipy>=1.10
+  - pandas>=2.0
+  - scikit-learn>=1.3
+  - pyyaml>=6.0
+  - jsonschema>=4.18
+  - pytest>=7.4
+  - pip
+  - pip:
+      # Installs cross-platform PyTorch (CPU / MPS / CUDA depending on host wheel availability).
+      - "torch>=2.1.0"
+      - -e .

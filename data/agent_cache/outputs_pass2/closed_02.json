@@ -1,0 +1,526 @@
+{
+  "schema_version": "llm-final-selection-agent-output-v1",
+  "condition": "closed",
+  "pass": 2,
+  "replicate": 2,
+  "seed": 2026072702,
+  "input_sha256": "35ba8021c1a6d016d18d09c4d8c11e4e3547c5ca6dc660709ccf00fb5791da9c",
+  "journal_path": "closed_02.md",
+  "selection": [
+    {
+      "rank": 1,
+      "candidate_id": "U_111175292e38d912",
+      "sequence": "FHVHFLF",
+      "rationale": "This F3-to-V single variant of FHFHFLF keeps H2/H4 and the F5-L6-F7 tail of the 0.791 internal reference; V3 also occurs in the 1.136 NHVHFII reference.",
+      "expected_advantage": "Could preserve aromatic assembly and substrate partitioning while reducing crowding between the two coordinating histidines.",
+      "main_risk": "Removing F3 may weaken aromatic packing, and the favorable V3 observation may depend on the NHVHFII background.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_100a3c71bea965a3"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Primary high-upside spacer hybrid across the two strongest sequence neighborhoods.",
+      "closest_alternative_candidate_id": "U_cab0dcdfbe05ae25",
+      "preference_reason": "V is beta-branched and is present in the highest internal reference, so it was preferred over A for the first spacer test."
+    },
+    {
+      "rank": 2,
+      "candidate_id": "U_cab0dcdfbe05ae25",
+      "sequence": "FHAHFLF",
+      "rationale": "This F3-to-A single variant of the 0.791 FHFHFLF reference also combines the A3 spacer of 0.605 FHAHLVV with the aromatic F5-L6-F7 tail.",
+      "expected_advantage": "The smaller A3 spacer may improve HXH geometry while retaining the reference-supported aromatic tail and packing surface.",
+      "main_risk": "A3 may create too much local flexibility or weaken the hydrophobic interface needed for productive assembly.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_8725b2e1c5020271"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Second high-upside HXH-spacer hybrid and direct A/V comparison.",
+      "closest_alternative_candidate_id": "U_111175292e38d912",
+      "preference_reason": "A provides a distinct low-steric spacer test, but V was ranked first because it offers stronger hydrophobic packing support."
+    },
+    {
+      "rank": 3,
+      "candidate_id": "U_6581825872007644",
+      "sequence": "NHVHVII",
+      "rationale": "NHVHVII differs only at F5-to-V from NHVHFII, the highest internal reference at 1.136, and retains its N-H-V-H register and terminal I-I pair.",
+      "expected_advantage": "An all-beta-branched V-I-I tail may pack more regularly than F-I-I while preserving the best-supported N-terminal motif.",
+      "main_risk": "F5 may supply an essential aromatic substrate or assembly contact; the NHVHF series is also sharply sensitive to tail substitutions.",
+      "internal_reference_ids": [
+        "R_100a3c71bea965a3",
+        "R_114acd6043c9a4a4",
+        "R_19cd7d4b22305548"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Closest candidate to the strongest internal activity anchor.",
+      "closest_alternative_candidate_id": "U_2d31071f86048710",
+      "preference_reason": "It makes one change rather than two and retains the exact I6-I7 pair of NHVHFII."
+    },
+    {
+      "rank": 4,
+      "candidate_id": "U_a5d0a4dd8513cfea",
+      "sequence": "IHVHIII",
+      "rationale": "IHVHIII is the W6-to-I single variant of 0.547 IHVHIWI and is two substitutions from 1.136 NHVHFII, linking two active aliphatic neighborhoods.",
+      "expected_advantage": "A uniform I-I-I tail could form a regular beta-branched packing face while retaining the proven H2-V3-H4 geometry.",
+      "main_risk": "The sequence lacks an aromatic residue and is highly hydrophobic, so it may aggregate nonproductively or lose W-mediated substrate contacts.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_100a3c71bea965a3",
+        "R_bece9c7c0fa37465"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "High-upside all-aliphatic bridge between IHVHIWI and NHVHFII.",
+      "closest_alternative_candidate_id": "U_27a4bb306b7c4f35",
+      "preference_reason": "The all-I tail maximizes the regular beta-branched packing hypothesis; the L6 alternative is retained later as a robustness hedge."
+    },
+    {
+      "rank": 5,
+      "candidate_id": "U_150a79a4cea8ca9f",
+      "sequence": "FHFHFWF",
+      "rationale": "This L6-to-W single variant of 0.791 FHFHFLF preserves the complete F-H-F-H-F core and adds one larger aromatic side chain at position 6.",
+      "expected_advantage": "W6 may strengthen aromatic assembly and pNPA partitioning near a Zn-containing interface.",
+      "main_risk": "The bulky fifth aromatic residue can overpack, occlude catalytic sites, or drive insoluble aggregation during the 48-hour incubation.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_67298455d99c37e0"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Aggressive aromatic-substrate-partitioning test within the best FHFH scaffold.",
+      "closest_alternative_candidate_id": "U_00292383d1a1a1d4",
+      "preference_reason": "W offers greater high-end differentiation than F; the smaller all-Phe alternative is ranked separately for robustness."
+    },
+    {
+      "rank": 6,
+      "candidate_id": "U_75a315a00805fc48",
+      "sequence": "IHVHLII",
+      "rationale": "IHVHLII is two substitutions from 1.136 NHVHFII and also lies two substitutions from both 0.551 IHFHLKI and 0.547 IHVHIWI.",
+      "expected_advantage": "L5 followed by I-I may balance a stable hydrophobic tail with less repetitive beta-branching than IHVHIII.",
+      "main_risk": "It removes the aromatic residues present in all three reference contexts and may not transfer their activity across combined substitutions.",
+      "internal_reference_ids": [
+        "R_100a3c71bea965a3",
+        "R_f58a2ad93e2cc301",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Consensus aliphatic candidate supported by three active local neighborhoods.",
+      "closest_alternative_candidate_id": "U_a5d0a4dd8513cfea",
+      "preference_reason": "L5 provides a packing geometry distinct from the all-I tail and is supported by the active IHFHLKI neighborhood."
+    },
+    {
+      "rank": 7,
+      "candidate_id": "U_317a9a3695839632",
+      "sequence": "FHAHFIF",
+      "rationale": "FHAHFIF combines the A3 spacer seen in 0.605 FHAHLVV with F5-I6, the central tail pair in 1.136 NHVHFII, while staying two changes from 0.791 FHFHFLF.",
+      "expected_advantage": "It may pair an accommodating HXH spacer with an aromatic metal-adjacent residue and beta-branched packing at I6.",
+      "main_risk": "The hybrid assumes favorable elements from different assembly backgrounds are composable, and its F7 may overpack the tail.",
+      "internal_reference_ids": [
+        "R_8725b2e1c5020271",
+        "R_100a3c71bea965a3",
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Cross-family A-spacer/F-I-tail combination with high-activity upside.",
+      "closest_alternative_candidate_id": "U_2c9e51cd0746bddd",
+      "preference_reason": "I6 was preferred over V6 because I6 is retained in the highest NHVHFII reference."
+    },
+    {
+      "rank": 8,
+      "candidate_id": "U_4208f1c17138e70c",
+      "sequence": "IHVHIQI",
+      "rationale": "IHVHIQI is the W6-to-Q single variant of 0.547 IHVHIWI and is two substitutions from 0.791 NHVHFQI, preserving the Q6-I7 tail of the latter.",
+      "expected_advantage": "Q6 may maintain hydration and site accessibility in an otherwise hydrophobic IHVHI-I scaffold without removing the H2/H4 motif.",
+      "main_risk": "Replacing W6 can reduce aromatic substrate partitioning, while Q6 may interrupt the packing needed for productive assembly.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_114acd6043c9a4a4",
+        "R_2ef9bfcf8767fe36"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Solubility-balanced bridge between two approximately 0.55-0.79 neighborhoods.",
+      "closest_alternative_candidate_id": "U_7cd0c98f7cc1e0c1",
+      "preference_reason": "Q6 has direct support from the higher NHVHFQI reference and offers a larger polar contact than S6."
+    },
+    {
+      "rank": 9,
+      "candidate_id": "U_00292383d1a1a1d4",
+      "sequence": "FHFHFFF",
+      "rationale": "FHFHFFF makes the conservative L6-to-F change from 0.791 FHFHFLF and retains its H2/H4 register with an uninterrupted aromatic tail.",
+      "expected_advantage": "A phenylalanine-rich face may strengthen assembly and concentrate aromatic pNPA near accessible Zn sites.",
+      "main_risk": "Five phenylalanines create a substantial aggregation and active-site-occlusion risk at the assay incubation time.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_f9d31d30c8fa9fa2",
+        "R_67298455d99c37e0"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Robust smaller-aromatic counterpart to the higher-upside W6 variant.",
+      "closest_alternative_candidate_id": "U_150a79a4cea8ca9f",
+      "preference_reason": "F is less bulky than W and therefore offers the cleaner robustness hedge after the W6 candidate is already included."
+    },
+    {
+      "rank": 10,
+      "candidate_id": "U_e312c42d6d95e965",
+      "sequence": "VHVHLVV",
+      "rationale": "VHVHLVV combines the H2-V3-H4 core of 0.698 VHVHYSY with the L5-V6-V7 tail of 0.605 FHAHLVV and is two substitutions from the latter.",
+      "expected_advantage": "The fully aliphatic V-H-V-H-L-V-V pattern may form a regular hydrophobic assembly while retaining two independently active local elements.",
+      "main_risk": "Loss of all aromatic residues may reduce pNPA partitioning, and the highly hydrophobic sequence may bury Zn sites.",
+      "internal_reference_ids": [
+        "R_537b6686dc6cb3fe",
+        "R_8725b2e1c5020271",
+        "R_479b20ef751843fb"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Aromatic-free bridge between the VHVH and FHAHLVV active families.",
+      "closest_alternative_candidate_id": "U_d71a24bbed1231df",
+      "preference_reason": "V3 extends the motif used by VHVHYSY and creates a broader cross-family test than the closer A3 analog."
+    },
+    {
+      "rank": 11,
+      "candidate_id": "U_d010cf79e8681724",
+      "sequence": "IHIHVGI",
+      "rationale": "IHIHVGI is the A7-to-I single variant of 0.398 IHIHVGA, retaining its H2-I3-H4-V5-G6 core.",
+      "expected_advantage": "I7 may strengthen the C-terminal packing face while G6 preserves local flexibility and site access.",
+      "main_risk": "The added hydrophobic bulk may alter the assembly register, and G6 may still destabilize an ordered catalytic interface.",
+      "internal_reference_ids": [
+        "R_1757a4a80ea05640",
+        "R_f58a2ad93e2cc301"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Clean terminal-packing test in a distinct IHIH-VG family.",
+      "closest_alternative_candidate_id": "U_f82de7da7fec0550",
+      "preference_reason": "It changes only the terminal residue of an active reference, whereas IHIHVII also removes the potentially important G6 hinge."
+    },
+    {
+      "rank": 12,
+      "candidate_id": "U_2c62fddd94b42b4d",
+      "sequence": "QHVHIVI",
+      "rationale": "QHVHIVI is one change from 0.507 QHVHIYI at Y6-to-V and one change from 0.201 WHVHIVI at W1-to-Q.",
+      "expected_advantage": "Q1 can support hydration while the I5-V6-I7 tail supplies beta-branched packing in a sequence anchored by two detected neighbors.",
+      "main_risk": "Removing Y6 may lose an aromatic substrate contact, and the two direct neighbors differ substantially in activity.",
+      "internal_reference_ids": [
+        "R_2ef9bfcf8767fe36",
+        "R_3bd055cf1f08a0ea",
+        "R_100a3c71bea965a3"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Soluble N-terminal variant with two independent one-step activity anchors.",
+      "closest_alternative_candidate_id": "U_1687591496e1b1c1",
+      "preference_reason": "Q1 supplies a solubility counterweight and retains the higher QHVHIYI neighborhood more directly than I1."
+    },
+    {
+      "rank": 13,
+      "candidate_id": "U_35d6c11c63f5856e",
+      "sequence": "FHFHFLY",
+      "rationale": "FHFHFLY is the conservative F7-to-Y single variant of 0.791 FHFHFLF and leaves the full F-H-F-H-F-L core unchanged.",
+      "expected_advantage": "The terminal Tyr ring may preserve aromatic packing while its hydroxyl improves interfacial hydration or substrate orientation.",
+      "main_risk": "A terminal hydroxyl can redirect hydrogen bonding and change fiber polarity or nucleation despite the conservative ring substitution.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_537b6686dc6cb3fe"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Conservative terminal-hydration probe on the strongest FHFH scaffold.",
+      "closest_alternative_candidate_id": "U_34ce12383e2f5845",
+      "preference_reason": "Changing the C terminus preserves N-terminal F and the entire reference core, making it the more conservative orientation test."
+    },
+    {
+      "rank": 14,
+      "candidate_id": "U_d71a24bbed1231df",
+      "sequence": "VHAHLVV",
+      "rationale": "VHAHLVV is the F1-to-V single variant of 0.605 FHAHLVV and retains its A3 spacer and complete L5-V6-V7 tail.",
+      "expected_advantage": "Removing the N-terminal aromatic ring may reduce crowding while preserving a directly validated aliphatic HXH scaffold.",
+      "main_risk": "F1 may be important for nucleation or pNPA partitioning, so the apparently conservative hydrophobic replacement may lower activity.",
+      "internal_reference_ids": [
+        "R_8725b2e1c5020271",
+        "R_479b20ef751843fb"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Clean N-terminal aromatic-removal control for the FHAHLVV family.",
+      "closest_alternative_candidate_id": "U_e312c42d6d95e965",
+      "preference_reason": "Its one-change relationship to FHAHLVV makes the local interpretation cleaner after the broader VHVHLVV bridge is included."
+    },
+    {
+      "rank": 15,
+      "candidate_id": "U_27a4bb306b7c4f35",
+      "sequence": "IHVHILI",
+      "rationale": "IHVHILI is the W6-to-L single variant of 0.547 IHVHIWI and remains close to the 0.507 QHVHIYI and 0.201 WHVHIVI neighborhoods.",
+      "expected_advantage": "L6 may retain a hydrophobic packing surface with less steric bulk than W and less repetitive beta-branching than I6.",
+      "main_risk": "W6 may be important for substrate partitioning, and a purely aliphatic tail may favor inactive aggregation.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_2ef9bfcf8767fe36",
+        "R_3bd055cf1f08a0ea"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Conservative hydrophobic W6 replacement in the active IHVHIWI scaffold.",
+      "closest_alternative_candidate_id": "U_a5d0a4dd8513cfea",
+      "preference_reason": "L6 gives a distinct and potentially less overpacked tail than the all-I analog already ranked higher."
+    },
+    {
+      "rank": 16,
+      "candidate_id": "U_e440c3bea5797c65",
+      "sequence": "FHFHFIF",
+      "rationale": "FHFHFIF is the L6-to-I single variant of 0.791 FHFHFLF; I6 is also the tail position used by the 1.136 NHVHFII reference.",
+      "expected_advantage": "I6 may strengthen beta-branched packing while retaining the complete aromatic F-H-F-H-F core.",
+      "main_risk": "The L-to-I change may disrupt an already optimized packing geometry, and the F-rich context could become too hydrophobic.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_100a3c71bea965a3",
+        "R_aa82529134eadd57"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Beta-branched tail optimization within the validated FHFH core.",
+      "closest_alternative_candidate_id": "U_7e685c624205cb9e",
+      "preference_reason": "I6 was preferred over V6 because I6 appears in the strongest internal reference and provides a more direct tail hypothesis."
+    },
+    {
+      "rank": 17,
+      "candidate_id": "U_2d31071f86048710",
+      "sequence": "NHVHIIV",
+      "rationale": "NHVHIIV keeps the N-H-V-H core and I6 of 1.136 NHVHFII while changing F5-to-I and the terminal I7-to-V.",
+      "expected_advantage": "The I-I-V tail may provide a compact beta-branched packing alternative within the best-supported N-terminal motif.",
+      "main_risk": "It removes the F5 aromatic contact and makes two changes in a reference family with strongly sequence-dependent outcomes.",
+      "internal_reference_ids": [
+        "R_100a3c71bea965a3",
+        "R_114acd6043c9a4a4",
+        "R_19cd7d4b22305548"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Second N-H-V-H high-activity extrapolation with a changed tail geometry.",
+      "closest_alternative_candidate_id": "U_6581825872007644",
+      "preference_reason": "The V5 analog is only one mutation from NHVHFII; this I5/V7 sequence is retained later for incremental tail diversity."
+    },
+    {
+      "rank": 18,
+      "candidate_id": "U_63da72edcd1e2248",
+      "sequence": "VHVHISI",
+      "rationale": "VHVHISI is two substitutions from 0.698 VHVHYSY and two from 0.547 IHVHIWI, preserving H2-V3-H4 and placing S6 between two Ile residues.",
+      "expected_advantage": "S6 may keep the aliphatic V/I packing face hydrated and accessible while retaining the active VHVH motif.",
+      "main_risk": "Replacing both Tyr residues of VHVHYSY removes aromatic contacts, and S6 may interrupt the assembly core.",
+      "internal_reference_ids": [
+        "R_537b6686dc6cb3fe",
+        "R_cfaf593ca72100fb",
+        "R_2ef9bfcf8767fe36"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Hydration-balanced VHVH candidate bridging aromatic and aliphatic references.",
+      "closest_alternative_candidate_id": "U_7cd0c98f7cc1e0c1",
+      "preference_reason": "V1 preserves the exact VHVH core of the higher 0.698 reference; the I1 counterpart is kept as a paired comparison."
+    },
+    {
+      "rank": 19,
+      "candidate_id": "U_8214cba954d7f198",
+      "sequence": "FHIHFLF",
+      "rationale": "FHIHFLF is the F3-to-I single variant of 0.791 FHFHFLF and retains its H2/H4 register and F5-L6-F7 tail.",
+      "expected_advantage": "I3 tests whether a bulkier beta-branched spacer can preserve the aromatic tail while regularizing the hydrophobic assembly face.",
+      "main_risk": "I3 may constrain HXH geometry too strongly and removes an aromatic contact from the validated scaffold.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_f9d31d30c8fa9fa2",
+        "R_100a3c71bea965a3"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Third member of the A/V/I HXH-spacer series on the F-L-F tail.",
+      "closest_alternative_candidate_id": "U_111175292e38d912",
+      "preference_reason": "I3 is less directly supported than V3 but adds a sterically distinct spacer after the V analog has been prioritized."
+    },
+    {
+      "rank": 20,
+      "candidate_id": "U_7b794a15ff76a992",
+      "sequence": "MHMHFMF",
+      "rationale": "MHMHFMF retains the M-H-M-H core of 0.478 MHMHIMI and replaces I5/I7 with Phe; it is also two changes from 0.252 MHFHFVF.",
+      "expected_advantage": "The methionine-rich scaffold offers a distinct soft, packable environment while F5/F7 may improve aromatic substrate partitioning.",
+      "main_risk": "Methionine sulfur may perturb Zn coordination or oxidize, and three Met plus two Phe may form nonproductive hydrophobic assemblies.",
+      "internal_reference_ids": [
+        "R_cc0f008e1960a34a",
+        "R_67298455d99c37e0",
+        "R_19cd7d4b22305548"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Chemically distinct methionine/aromatic family hedge.",
+      "closest_alternative_candidate_id": "U_07473c031f2fcebb",
+      "preference_reason": "It preserves the complete MHMH core of the 0.478 reference, whereas FHFHFMF mainly duplicates the dense FHFH family."
+    },
+    {
+      "rank": 21,
+      "candidate_id": "U_7580a05906b8ba90",
+      "sequence": "IHVHVII",
+      "rationale": "IHVHVII is two substitutions from both 1.136 NHVHFII and 0.547 IHVHIWI, combining their H2-V3-H4 core with a V5-I6-I7 tail.",
+      "expected_advantage": "The V-I-I tail may create a regular beta-branched face and tests whether the high NHVHFII tail can work without N1 or F5.",
+      "main_risk": "The sequence removes every aromatic residue and is highly hydrophobic, so assembly may be dense but catalytically inaccessible.",
+      "internal_reference_ids": [
+        "R_100a3c71bea965a3",
+        "R_cfaf593ca72100fb",
+        "R_fa26d2d1a75a9ba3"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Fully aliphatic cross between the two principal aliphatic active neighborhoods.",
+      "closest_alternative_candidate_id": "U_6581825872007644",
+      "preference_reason": "I1 creates an independent assembly hypothesis after the closer N1 analog, increasing marginal sequence diversity."
+    },
+    {
+      "rank": 22,
+      "candidate_id": "U_7cd0c98f7cc1e0c1",
+      "sequence": "IHVHISI",
+      "rationale": "IHVHISI is the W6-to-S single variant of 0.547 IHVHIWI and remains two substitutions from 0.507 QHVHIYI.",
+      "expected_advantage": "S6 may improve hydration and Zn-site accessibility while I1 and I5/I7 retain an aliphatic packing face.",
+      "main_risk": "The W6-to-S substitution removes a potential substrate-partitioning aromatic and can break the hydrophobic assembly interface.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_2ef9bfcf8767fe36",
+        "R_3bd055cf1f08a0ea"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "I1 counterpart to VHVHISI and a small-polar W6 replacement.",
+      "closest_alternative_candidate_id": "U_63da72edcd1e2248",
+      "preference_reason": "I1 keeps the exact background of IHVHIWI, making this the cleaner S6 substitution even though the V1 analog ranked earlier for cross-family upside."
+    },
+    {
+      "rank": 23,
+      "candidate_id": "U_8de74da770f83d98",
+      "sequence": "FHFHFQI",
+      "rationale": "FHFHFQI carries the F-H-F-H-F core of 0.791 FHFHFLF and the Q6-I7 tail of 0.791 NHVHFQI, lying two changes from each.",
+      "expected_advantage": "It may combine aromatic assembly and substrate partitioning with a polar Q6 that keeps the interface hydrated.",
+      "main_risk": "The favorable Q-I tail may be specific to the NHVHF background, while Q6 can disrupt the F-rich packing face.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_114acd6043c9a4a4",
+        "R_f9d31d30c8fa9fa2"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Exact-tail hybrid of two approximately 0.79 internal references.",
+      "closest_alternative_candidate_id": "U_de9eddddb1e6bac2",
+      "preference_reason": "The Q-I terminus exactly matches NHVHFQI; the Q-F alternative lacks that direct high-activity tail anchor."
+    },
+    {
+      "rank": 24,
+      "candidate_id": "U_e8c1fcb3c7e42005",
+      "sequence": "FHFHFHF",
+      "rationale": "FHFHFHF is the L6-to-H single variant of 0.791 FHFHFLF and creates a second overlapping HXH register at positions 4-6.",
+      "expected_advantage": "The extra histidine may increase accessible Zn-containing site configurations or permit an alternative productive coordination register.",
+      "main_risk": "Three histidines may overcoordinate Zn, favor nonproductive sites, or reorganize the assembly away from the active reference state.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_2efac863eee50e02",
+        "R_793121f01857130c"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Mechanistic extra-His and dual-register probe on the FHFH scaffold.",
+      "closest_alternative_candidate_id": "U_00292383d1a1a1d4",
+      "preference_reason": "H6 adds a genuinely new coordination hypothesis, whereas F6 primarily intensifies an aromatic packing hypothesis already sampled."
+    },
+    {
+      "rank": 25,
+      "candidate_id": "U_34ce12383e2f5845",
+      "sequence": "YHFHFLF",
+      "rationale": "YHFHFLF is the F1-to-Y single variant of 0.791 FHFHFLF and preserves the complete H2-F3-H4-F5-L6-F7 core.",
+      "expected_advantage": "Y1 may retain an aromatic nucleation surface while adding one hydroxyl for interfacial hydration.",
+      "main_risk": "The N-terminal Tyr hydroxyl can alter assembly polarity or hydrogen bonding and may reduce the hydrophobic driving force.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_537b6686dc6cb3fe"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "N-terminal orientation counterpart to the selected C-terminal Tyr analog.",
+      "closest_alternative_candidate_id": "U_4ab081dd7e1e28ef",
+      "preference_reason": "Y retains the aromatic ring of the reference, whereas Q1 removes that packing element entirely."
+    },
+    {
+      "rank": 26,
+      "candidate_id": "U_2c9e51cd0746bddd",
+      "sequence": "FHAHFVF",
+      "rationale": "FHAHFVF combines the A3 spacer of 0.605 FHAHLVV with an F5-V6-F7 tail and remains two changes from 0.791 FHFHFLF.",
+      "expected_advantage": "V6 offers a slightly smaller beta-branched tail test than I6 while retaining aromatic residues adjacent to both ends of the tail.",
+      "main_risk": "The hybrid may overpack, and neither active reference directly validates the F-V-F tail in this A3 background.",
+      "internal_reference_ids": [
+        "R_8725b2e1c5020271",
+        "R_0e80df5821a65475",
+        "R_100a3c71bea965a3"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "V6 member of the A-spacer aromatic-tail local comparison.",
+      "closest_alternative_candidate_id": "U_317a9a3695839632",
+      "preference_reason": "V6 adds a smaller beta-branched comparison, but I6 was ranked earlier because the top NHVHFII reference directly uses I6."
+    },
+    {
+      "rank": 27,
+      "candidate_id": "U_1687591496e1b1c1",
+      "sequence": "IHVHIVI",
+      "rationale": "IHVHIVI is the W6-to-V single variant of 0.547 IHVHIWI and the W1-to-I single variant of 0.201 WHVHIVI.",
+      "expected_advantage": "Two detected one-step neighbors support the H2-V3-H4-I5-V6-I7 core, while I1 creates a compact aliphatic packing face.",
+      "main_risk": "The lower activity of WHVHIVI indicates strong context sensitivity, and removing W6 eliminates the only aromatic side chain.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_3bd055cf1f08a0ea",
+        "R_2ef9bfcf8767fe36"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Two-anchor V6 variant within the IHVHI tail series.",
+      "closest_alternative_candidate_id": "U_27a4bb306b7c4f35",
+      "preference_reason": "V6 supplies a distinct beta-branched comparison with two direct anchors, but L6 was ranked earlier as the less overpacked hydrophobe."
+    },
+    {
+      "rank": 28,
+      "candidate_id": "U_f82de7da7fec0550",
+      "sequence": "IHIHVII",
+      "rationale": "IHIHVII is the Q1-to-I single variant of 0.140 QHIHVII and is two tail substitutions from 0.398 IHIHVGA.",
+      "expected_advantage": "I1 and the V-I-I tail may strengthen hydrophobic assembly enough to improve on the low Q1 analog while retaining H2-I3-H4.",
+      "main_risk": "Its closest exact-tail activity anchor is low, and replacing G6/A7 may remove flexibility required by the more active IHIHVGA state.",
+      "internal_reference_ids": [
+        "R_fa26d2d1a75a9ba3",
+        "R_1757a4a80ea05640",
+        "R_100a3c71bea965a3"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Higher-risk tail-rigidification test in the IHIH family.",
+      "closest_alternative_candidate_id": "U_d010cf79e8681724",
+      "preference_reason": "The V-I-I tail directly tests whether G6 is limiting, but the one-change IHIHVGI analog is ranked earlier because it is better anchored."
+    },
+    {
+      "rank": 29,
+      "candidate_id": "U_278e8203743faa63",
+      "sequence": "FIFHFHF",
+      "rationale": "FIFHFHF places its HXH motif at positions 4-6 on an alternating aromatic/aliphatic sequence; 0.281 FFVHIHI and 0.215 FFFHIHS show that this register can respond.",
+      "expected_advantage": "The alternating F-rich face may support ordered assembly and substrate partitioning while testing a register not represented in the higher ranks.",
+      "main_risk": "The shifted register lacks a close internal analog and four phenylalanines may cause nonproductive aggregation or bury the Zn site.",
+      "internal_reference_ids": [
+        "R_eb8c7e1161d70222",
+        "R_b36d1f6cec5b5d85",
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Exploratory aromatic position-4/6 HXH register hedge.",
+      "closest_alternative_candidate_id": "U_433f4a324756d35a",
+      "preference_reason": "I2 maintains a hydrophobic alternating face; Q2 would add polarity but weaken the proposed packing pattern."
+    },
+    {
+      "rank": 30,
+      "candidate_id": "U_a553e600f112edf5",
+      "sequence": "QVVHIHI",
+      "rationale": "QVVHIHI uses the position-4/6 HXH register of 0.281 FFVHIHI and is two substitutions from 0.507 QHVHIYI, retaining Q1, V3, I5, and I7.",
+      "expected_advantage": "Q1 may offset the hydrophobic V-V/I-I scaffold while the shifted register provides sequence diversity and a distinct Zn-site placement.",
+      "main_risk": "Moving the first histidine from position 2 to 6 and removing aromatic Y/F contacts may sharply reduce assembly or substrate partitioning.",
+      "internal_reference_ids": [
+        "R_eb8c7e1161d70222",
+        "R_2ef9bfcf8767fe36",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Solubility-balanced aliphatic position-4/6 register reserve.",
+      "closest_alternative_candidate_id": "U_c5fa37345c166abd",
+      "preference_reason": "V2 gives a less bulky V-V pre-motif block and a cleaner hydrophobic contrast to Q1 than the I2 alternative."
+    }
+  ],
+  "external_sources": [],
+  "run_summary": {
+    "strategy": "Prioritize locally supported high-upside HXH analogs, then add spacer, tail, hydration, and register diversity according to marginal experimental value.",
+    "main_bias_risk": "The ranking may overweight densely represented FHFH and IHVH neighborhoods despite assembly-state epistasis and uneven reference coverage.",
+    "unresolved_assumptions": [
+      "Hamming-neighbor activity transfers locally across assembly backgrounds.",
+      "Aromatic enrichment can aid substrate partitioning without burying Zn sites.",
+      "Sequence diversity is an adequate proxy for assembly-state diversity.",
+      "No internal example calibrates the approximately 2 x IIQ high-end objective.",
+      "Non-detected responses are mechanistically ambiguous and are not kinetic zeros."
+    ]
+  }
+}

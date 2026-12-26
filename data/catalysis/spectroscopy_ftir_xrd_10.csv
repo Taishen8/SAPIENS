@@ -1,0 +1,11 @@
+sample_id,sequence,eff_M_1_s_1,ftir_peak_minus_zn_cm1,ftir_peak_plus_zn_cm1,ftir_fwhm_minus_zn_cm1,ftir_fwhm_plus_zn_cm1,xrd_4p7_ratio_minus_zn,xrd_4p7_ratio_plus_zn,iiq_xrd_source
+F6,NHVHFII,119.0641,1622.81,1623.53,30.61,18.56,1.4863,1.2058,standard_paired
+H1,VHVHIYI,108.4388,1621.12,1624.25,25.55,20.25,1.6677,1.1623,standard_paired
+IIQ,IHIHIQI,94.6466,1623.77,1625.94,17.36,16.15,1.3259,1.0242,261218_resampled
+K14,IHIHVQI,82.1202,1624.25,1625.70,11.09,13.98,1.3599,1.0799,standard_paired
+K8,IHVHIYI,101.7994,1622.32,1624.25,26.76,18.08,1.0817,1.1662,standard_paired
+N17,IHVHFYI,116.3894,1619.43,1623.53,26.03,20.49,1.2966,1.1088,standard_paired
+N19,IHVHIYV,97.9443,1620.88,1624.49,27.96,8.92,1.0722,1.1853,standard_paired
+N20,IHVHLYI,205.8711,1620.88,1624.25,24.83,15.91,1.5327,1.5560,standard_paired
+N6,VHVHFQI,120.6130,1614.61,1622.81,38.33,20.01,1.7256,1.4879,standard_paired
+N7,VHVHFQV,98.6054,1610.75,1622.08,30.61,23.38,1.4301,1.3413,standard_paired

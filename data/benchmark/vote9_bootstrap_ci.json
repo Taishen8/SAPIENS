@@ -1,0 +1,27 @@
+{
+  "all": {
+    "n_papers": 63,
+    "tp": 130,
+    "pred": 152,
+    "truth": 277,
+    "precision": 0.8552631578947368,
+    "precision_ci_low": 0.7986111111111112,
+    "precision_ci_high": 0.9050632911392406,
+    "recall": 0.4693140794223827,
+    "recall_ci_low": 0.3639042269611577,
+    "recall_ci_high": 0.6175328099367237
+  },
+  "yes_only": {
+    "n_papers": 63,
+    "tp": 117,
+    "pred": 131,
+    "truth": 243,
+    "precision": 0.8931297709923665,
+    "precision_ci_low": 0.8425925925925926,
+    "precision_ci_high": 0.9435512267151295,
+    "recall": 0.48148148148148145,
+    "recall_ci_low": 0.3733902095758319,
+    "recall_ci_high": 0.6395363593436431
+  },
+  "method": "10,000 paper-clustered bootstrap replicates across 63 labeled papers (groundtruth_100_2.tsv)"
+}

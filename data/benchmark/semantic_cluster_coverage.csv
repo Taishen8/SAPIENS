@@ -1,0 +1,13 @@
+cluster,top_title_terms,corpus_papers,benchmark_observed,year_matched_expected_mean,year_matched_2.5pct,year_matched_97.5pct
+8,peptide / assemblies / peptides,1445,25,25.606,18.0,33.0
+10,self assembly / assembly / self,997,21,18.6115,12.0,26.0
+6,supramolecular / peptide / supramolecular peptide,432,1,5.0775,1.9750000000000014,10.0
+4,peptide / based / peptide based,420,2,4.7765,1.0,9.0
+7,assembled / self assembled / self,366,5,4.8895,1.0,9.0
+0,amyloid / fibril / fibrils,335,21,16.7945,13.0,22.0
+1,cancer / therapy / tumor,293,2,2.5775,0.0,6.0
+2,assembling / self assembling / assembling peptide,293,2,5.175,2.0,9.0
+3,amphiphilic / amphiphile / peptide amphiphile,264,8,5.4775,2.0,10.0
+5,nanoparticles / nanoparticle / self,247,2,2.733,0.0,6.0
+11,protein / proteins / assembly,239,8,7.3305,4.0,11.0
+9,phase / liquid / separation,118,3,0.951,0.0,3.0

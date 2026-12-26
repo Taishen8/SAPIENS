@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "llm-final-selection-agent-output-v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "condition",
+    "pass",
+    "replicate",
+    "seed",
+    "input_sha256",
+    "journal_path",
+    "selection",
+    "external_sources",
+    "run_summary"
+  ],
+  "properties": {
+    "schema_version": {"const": "llm-final-selection-agent-output-v1"},
+    "condition": {"enum": ["closed", "retrieval"]},
+    "pass": {"enum": [1, 2]},
+    "replicate": {"type": "integer", "minimum": 1, "maximum": 5},
+    "seed": {"type": "integer"},
+    "input_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "journal_path": {"type": "string", "minLength": 1},
+    "selection": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "rank",
+          "candidate_id",
+          "sequence",
+          "rationale",
+          "expected_advantage",
+          "main_risk",
+          "internal_reference_ids",
+          "external_source_ids",
+          "comparison_role",
+          "closest_alternative_candidate_id",
+          "preference_reason"
+        ],
+        "properties": {
+          "rank": {"type": "integer", "minimum": 1, "maximum": 40},
+          "candidate_id": {"type": "string", "pattern": "^[CU]_[0-9a-f]{16}$"},
+          "sequence": {"type": "string", "pattern": "^[ACDEFGHIKLMNPQRSTVWY]{7}$"},
+          "rationale": {"type": "string", "minLength": 12},
+          "expected_advantage": {"type": "string", "minLength": 8},
+          "main_risk": {"type": "string", "minLength": 8},
+          "internal_reference_ids": {
+            "type": "array",
+            "items": {"type": "string", "pattern": "^R_[0-9a-f]{16}$"},
+            "uniqueItems": true
+          },
+          "external_source_ids": {
+            "type": "array",
+            "items": {"type": "string"},
+            "uniqueItems": true
+          },
+          "comparison_role": {"type": "string"},
+          "closest_alternative_candidate_id": {
+            "type": ["string", "null"],
+            "pattern": "^[CU]_[0-9a-f]{16}$"
+          },
+          "preference_reason": {"type": "string", "minLength": 8}
+        },
+        "additionalProperties": false
+      }
+    },
+    "external_sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_id",
+          "title",
+          "year",
+          "source_class",
+          "doi_or_url",
+          "accessed_date",
+          "claim_supported",
+          "queries"
+        ],
+        "properties": {
+          "source_id": {"type": "string", "minLength": 1},
+          "title": {"type": "string", "minLength": 1},
+          "year": {"type": ["integer", "null"]},
+          "source_class": {
+            "enum": ["primary", "structure", "database", "review", "preprint"]
+          },
+          "doi_or_url": {"type": "string", "minLength": 1},
+          "accessed_date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+          "claim_supported": {"type": "string", "minLength": 1},
+          "queries": {"type": "array", "items": {"type": "string"}}
+        },
+        "additionalProperties": false
+      }
+    },
+    "run_summary": {
+      "type": "object",
+      "required": ["strategy", "main_bias_risk", "unresolved_assumptions"],
+      "properties": {
+        "strategy": {"type": "string", "minLength": 20},
+        "main_bias_risk": {"type": "string", "minLength": 10},
+        "unresolved_assumptions": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

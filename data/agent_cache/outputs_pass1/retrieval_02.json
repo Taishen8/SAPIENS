@@ -1,0 +1,825 @@
+{
+  "schema_version": "llm-final-selection-agent-output-v1",
+  "condition": "retrieval",
+  "pass": 1,
+  "replicate": 2,
+  "seed": 2026072602,
+  "input_sha256": "44879b84c2335db9dd62c7e6c9c54b5996048d85096997243f303649311d78cb",
+  "journal_path": "retrieval_02.md",
+  "selection": [
+    {
+      "rank": 1,
+      "candidate_id": "C_48362ff718fea55d",
+      "sequence": "IHVHIQI",
+      "rationale": "This is one substitution from internal IHVHIWI (0.547x IIQ), one from the IIQ benchmark, and one from structured IHVHLQI. It preserves H2/H4 and four hydrophobic packing residues while installing Q6.",
+      "expected_advantage": "It may combine the benchmark's substrate-facing Q6 chemistry with a V3/I5 hydrophobic face already tolerated in active and structurally characterized assemblies.",
+      "main_risk": "The three anchors were not compared in one preparation, and Q6 could change fibril polymorph or site accessibility instead of improving turnover.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_114acd6043c9a4a4"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014",
+        "EXT_LEE_2017",
+        "EXT_PDB_5UGK",
+        "EXT_HEERDE_2023",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Primary cross-evidence exploitation; IIQ/HHQ/internal bridge",
+      "closest_alternative_candidate_id": "C_95f5ce35524baa6a",
+      "preference_reason": "IHVHIQI retains the terminal Ile shared by IIQ, IHVHLQI, and IHVHIWI; the Val-terminated alternative adds an unsupported endpoint change."
+    },
+    {
+      "rank": 2,
+      "candidate_id": "C_90292242f333b6d3",
+      "sequence": "IHIHIII",
+      "rationale": "A single position-6 substitution separates this sequence from both published IHIHIQI and IHIHIYI. The internal NHVHFII/NHVHFQI series independently makes Ile and Gln the two strongest observed residues at position 6.",
+      "expected_advantage": "It tests whether an Ile at the substrate-facing sixth position can retain the benchmark scaffold while benefiting from the unusually strong internal Ile-6 signal.",
+      "main_risk": "Position-6 effects are strongly epistatic: the internal Ile result may not transfer to the IHIHI-I framework, and increased hydrophobicity can alter assembly.",
+      "internal_reference_ids": [
+        "R_100a3c71bea965a3",
+        "R_114acd6043c9a4a4",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014",
+        "EXT_ALGARAWI_2017",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Position-6 interpolation between published Q6/Y6 scaffolds",
+      "closest_alternative_candidate_id": "C_f841b6b7177e0906",
+      "preference_reason": "The selected sequence keeps the terminal Ile of both published scaffolds; IHIHIIV changes the terminus in addition to introducing Ile at position 6."
+    },
+    {
+      "rank": 3,
+      "candidate_id": "C_1fdfabb50aabc4b0",
+      "sequence": "IHIHVQI",
+      "rationale": "This is the conservative I5-to-V mutation of IIQ and retains its H2/H4/Q6/I7 pattern. Internal IHIHVGA (0.398x) shows that the IHIHV prefix can support a detected response.",
+      "expected_advantage": "Val5 may tune dry-face packing without removing the Q6 group implicated in pNPA interaction, giving a minimal structural perturbation of IIQ.",
+      "main_risk": "Even a conservative beta-branched substitution can select a different fibril polymorph, and the internal IHIHVGA anchor has a different C-terminal pair.",
+      "internal_reference_ids": [
+        "R_1757a4a80ea05640",
+        "R_114acd6043c9a4a4"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014",
+        "EXT_LEE_2017",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Single-mutation IIQ dry-face test",
+      "closest_alternative_candidate_id": "C_2812a8354e36afca",
+      "preference_reason": "IHIHVQI changes only position 5 from IIQ; VHIHVQI also changes the N-terminal packing residue and is therefore less diagnostic and less conservative."
+    },
+    {
+      "rank": 4,
+      "candidate_id": "C_394a889d8e7aaced",
+      "sequence": "FHFHFQF",
+      "rationale": "Replacing L6 of internal FHFHFLF (0.791x) with Gln preserves the four-Phe hydrophobic face and the H2/H4 motif. It directly combines the strongest F-rich internal scaffold with the literature-supported Q6 hypothesis.",
+      "expected_advantage": "Q6 could orient or polarize pNPA while the phenylalanine-rich face maintains assembly and hydrophobic substrate partitioning.",
+      "main_risk": "The highly aromatic scaffold may overaggregate or sequester substrate, and the Q6 mechanism was developed in an Ile-rich rather than Phe-rich assembly.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_114acd6043c9a4a4"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "F-rich position-6 mechanism transfer; independent high-family exploit",
+      "closest_alternative_candidate_id": "C_aba842a509c03fdc",
+      "preference_reason": "FHFHFQF is one mutation from the 0.791x internal anchor and retains F5; FHFHYQF adds an untested Tyr at a packing-face position."
+    },
+    {
+      "rank": 5,
+      "candidate_id": "C_53f3b009f734e27c",
+      "sequence": "NHVHVII",
+      "rationale": "This is the only one-mutation candidate around the strongest internal sequence NHVHFII (1.136x): F5 is replaced by beta-branched Val while the favorable I6/I7 tail is retained.",
+      "expected_advantage": "Val5 may preserve beta-sheet packing while reducing aromatic crowding, potentially improving the number or accessibility of assembled Zn sites.",
+      "main_risk": "Phe5 may be responsible for substrate partitioning or the particular active polymorph; removing it could erase the advantage of NHVHFII.",
+      "internal_reference_ids": [
+        "R_100a3c71bea965a3",
+        "R_114acd6043c9a4a4"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017"
+      ],
+      "comparison_role": "Direct exploitation of the best internal anchor",
+      "closest_alternative_candidate_id": "C_816e205e021d10d2",
+      "preference_reason": "NHVHVII retains the terminal Ile and changes only F5 from the best anchor; NHVHVIV also changes I7 to Val."
+    },
+    {
+      "rank": 6,
+      "candidate_id": "C_63f316ee2e67c8c8",
+      "sequence": "IHIHIQV",
+      "rationale": "This is the single C-terminal I7-to-V analogue of IIQ, leaving its H2/H4 and Q6 chemistry untouched. It provides a direct terminal-packing perturbation rather than changing the proposed substrate-facing residue.",
+      "expected_advantage": "A slightly smaller beta-branched terminus may change fibril packing or active-site exposure while preserving the benchmark chemical face.",
+      "main_risk": "The terminal Ile can be important to the steric zipper; the internal table has no close enough analogue to establish the direction of this change.",
+      "internal_reference_ids": [
+        "R_114acd6043c9a4a4",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014",
+        "EXT_HEERDE_2023",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Single-mutation IIQ terminal test",
+      "closest_alternative_candidate_id": "C_95f5ce35524baa6a",
+      "preference_reason": "IHIHIQV preserves IIQ at position 3 and changes only the terminus; IHVHIQV introduces both V3 and V7 relative to IIQ."
+    },
+    {
+      "rank": 7,
+      "candidate_id": "C_92b00a1a518c9765",
+      "sequence": "IHVHLII",
+      "rationale": "This is the Q6-to-I analogue of the solid-state-NMR scaffold IHVHLQI. It is also two substitutions from internal NHVHFII (1.136x) and IHFHLKI (0.551x), joining an established Leu5 packing context to the strongest internal I6 choice.",
+      "expected_advantage": "It may retain the IHVHL dry interface while replacing Q6 with the position-6 residue associated with the best internal response.",
+      "main_risk": "Removing Gln may lose favorable pNPA hydrogen bonding, and the literature structure does not show that the Ile-6 variant adopts the same Zn geometry.",
+      "internal_reference_ids": [
+        "R_100a3c71bea965a3",
+        "R_f58a2ad93e2cc301",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017",
+        "EXT_PDB_5UGK",
+        "EXT_HEERDE_2023",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Structure-guided Q6-to-I exploitation",
+      "closest_alternative_candidate_id": "C_85a11423e9b7807b",
+      "preference_reason": "IHVHLII retains the terminal Ile present in both IHVHLQI and NHVHFII; IHVHLIV adds a second terminal change."
+    },
+    {
+      "rank": 8,
+      "candidate_id": "C_affba9add7f491f0",
+      "sequence": "FHVHFQF",
+      "rationale": "This sequence is two mutations from both FHFHFLF (0.791x) and NHVHFQI (0.791x), retaining F1/F5/F7, V3, H2/H4, and Q6. It is a deliberate hybrid of two independent high internal families.",
+      "expected_advantage": "The hybrid may combine aromatic substrate partitioning with the V3/Q6 features supported in the NHVHFQI family.",
+      "main_risk": "Combining locally favorable residues from different fibril backgrounds can be nonadditive and may create an incompatible packing surface.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_114acd6043c9a4a4"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Hybrid of two 0.79x internal anchors",
+      "closest_alternative_candidate_id": "C_007c890491b87bf0",
+      "preference_reason": "The selected Gln retains the high NHVHFQI position-6 identity and the literature hydrogen-bond hypothesis; Ser6 was much weaker in the internal NHVHF series."
+    },
+    {
+      "rank": 9,
+      "candidate_id": "C_1ea828b1e13d5d9e",
+      "sequence": "VHIHIQI",
+      "rationale": "This is the single I1-to-V analogue of IIQ, preserving the complete H2/I3/H4/I5/Q6/I7 catalytic and packing pattern.",
+      "expected_advantage": "Val1 offers a minimal beta-branched change that could tune fibril packing while leaving the proposed metal and substrate-contacting positions unchanged.",
+      "main_risk": "There is no close internal measurement for this exact background, and a terminal change can alter nucleation or polymorph selection.",
+      "internal_reference_ids": [
+        "R_114acd6043c9a4a4",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014",
+        "EXT_HEERDE_2023"
+      ],
+      "comparison_role": "Single-mutation IIQ N-terminal test",
+      "closest_alternative_candidate_id": "C_2812a8354e36afca",
+      "preference_reason": "VHIHIQI changes only position 1 from IIQ; VHIHVQI additionally changes I5 to Val and is less directly interpretable."
+    },
+    {
+      "rank": 10,
+      "candidate_id": "C_ab3e3b08b5009d77",
+      "sequence": "IHIHIVI",
+      "rationale": "This sequence differs only at position 6 from both IHIHIQI and IHIHIYI, using Val as an intermediate beta-branched hydrophobe. It is also two mutations from internal IHVHIWI (0.547x).",
+      "expected_advantage": "Val6 may balance packing and solvent exposure between the polar Q6 and aromatic Y6 published scaffolds without disrupting H2/H4.",
+      "main_risk": "Val lacks the hydrogen-bonding capacity proposed for Gln and the phenolic chemistry of Tyr, so the interpolation may instead remove productive substrate contacts.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_100a3c71bea965a3"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014",
+        "EXT_ALGARAWI_2017",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Published-scaffold position-6 interpolation",
+      "closest_alternative_candidate_id": "C_d6f1cda826ee83a4",
+      "preference_reason": "IHIHIVI changes only position 6 from the published scaffolds; IHIHVVI also changes the dry-face residue at position 5."
+    },
+    {
+      "rank": 11,
+      "candidate_id": "C_609f0ee5ad44b7cf",
+      "sequence": "IHVHVQI",
+      "rationale": "This is the L5-to-V analogue of structured IHVHLQI and retains Q6/I7. It is two substitutions from internal NHVHFQI and IHVHIWI, so both its polar and hydrophobic faces have local support.",
+      "expected_advantage": "Val5 may favor beta-sheet packing while preserving Gln-mediated substrate contacts and the IHVH register.",
+      "main_risk": "The L5 side chain participates in the characterized hydrophobic interface; replacing it can change sheet mating or Zn-site geometry.",
+      "internal_reference_ids": [
+        "R_114acd6043c9a4a4",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017",
+        "EXT_PDB_5UGK",
+        "EXT_HEERDE_2023",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Structured HHQ dry-face variant",
+      "closest_alternative_candidate_id": "C_dc0a5af4449a3a45",
+      "preference_reason": "IHVHVQI retains the I7 endpoint of IHVHLQI and NHVHFQI; IHVHVQV adds an unsupported terminal Val."
+    },
+    {
+      "rank": 12,
+      "candidate_id": "C_d4b7acedbd082764",
+      "sequence": "VHAHLVV",
+      "rationale": "This is the sole one-mutation candidate around internal FHAHLVV (0.605x), changing only F1 to Val while retaining A3/L5/V6/V7.",
+      "expected_advantage": "Val1 may preserve a hydrophobic end while reducing aromatic crowding, testing whether the active FHAHLVV architecture can be improved by a smaller beta-branched residue.",
+      "main_risk": "F1 may contribute substrate partitioning or nucleation, so loss of its aromatic ring could lower both assembly and apparent efficiency.",
+      "internal_reference_ids": [
+        "R_8725b2e1c5020271"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Direct FHAHLVV family exploit",
+      "closest_alternative_candidate_id": "C_b21a0a31e0b55a68",
+      "preference_reason": "VHAHLVV is exactly one mutation from FHAHLVV; VHAHIVV also changes the internally supported Leu5."
+    },
+    {
+      "rank": 13,
+      "candidate_id": "C_3fea42be96efd6d8",
+      "sequence": "QHVHIVI",
+      "rationale": "This is the single Y6-to-V variant of internal QHVHIYI (0.507x), retaining Q1/V3/I5/I7 and H2/H4. It tests whether the aromatic sixth residue is dispensable in that family.",
+      "expected_advantage": "Val6 may reduce steric bulk while retaining a fully hydrophobic odd face and could improve access to the Zn-containing surface.",
+      "main_risk": "Tyr6 may have been a productive substrate contact in QHVHIYI; internal position-6 effects are highly context dependent.",
+      "internal_reference_ids": [
+        "R_2ef9bfcf8767fe36",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [
+        "EXT_ALGARAWI_2017",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Direct QHVHIYI position-6 test",
+      "closest_alternative_candidate_id": "C_cd684b2dc8a4187d",
+      "preference_reason": "QHVHIVI changes only Y6 from the active anchor and retains I7; QHVHIVV adds a terminal substitution."
+    },
+    {
+      "rank": 14,
+      "candidate_id": "C_5c1eb61c210b8e6b",
+      "sequence": "FHFHFQI",
+      "rationale": "This is a two-mutation bridge between FHFHFLF (0.791x) and NHVHFQI (0.791x): the F-rich H2/H4/F5 framework receives Q6 and an Ile terminus.",
+      "expected_advantage": "It may combine the aromatic assembly/substrate face of FHFHFLF with the Q6/I7 tail supported by NHVHFQI and IIQ.",
+      "main_risk": "The extra hydrophobic/aromatic content can change solubility and fibril polymorphism, and favorable residues from separate families need not combine additively.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_114acd6043c9a4a4"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "F-rich/NHVHFQI tail hybrid",
+      "closest_alternative_candidate_id": "C_287de3fd0ede09fc",
+      "preference_reason": "FHFHFQI retains the terminal Ile shared by NHVHFQI and IIQ; the alternative replaces that endpoint with Val."
+    },
+    {
+      "rank": 15,
+      "candidate_id": "C_6635ad2d68b9d8b2",
+      "sequence": "IHVHIVI",
+      "rationale": "A single W6-to-V mutation separates this candidate from internal IHVHIWI (0.547x). All four odd positions remain beta-branched hydrophobes and H2/H4 are unchanged.",
+      "expected_advantage": "The smaller Val6 could improve active-site access or reduce nonproductive aromatic binding while preserving the well-supported IHVHI-I scaffold.",
+      "main_risk": "Trp6 may be important for pNPA partitioning; replacing it with Val could reduce substrate affinity or select a different assembly.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_2ef9bfcf8767fe36"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017",
+        "EXT_ALGARAWI_2017"
+      ],
+      "comparison_role": "Direct IHVHIWI position-6 test",
+      "closest_alternative_candidate_id": "C_9f8610d258eeace9",
+      "preference_reason": "IHVHIVI is the direct W6-to-V mutation and preserves the I7 of the active anchor; IHVHIVV changes the terminus as well."
+    },
+    {
+      "rank": 16,
+      "candidate_id": "C_db0a8cfdbe4c43a8",
+      "sequence": "FHFHFIF",
+      "rationale": "This is the L6-to-I analogue of internal FHFHFLF (0.791x). It retains the entire F/H alternating framework while applying the strong internal Ile-6 signal from NHVHFII.",
+      "expected_advantage": "Ile6 may tighten local hydrophobic packing or alter pNPA partitioning without changing the four-Phe face.",
+      "main_risk": "The favorable Ile6 observation is from a different sequence family, and increased hydrophobicity on the nominal wet face may bury Zn sites.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_100a3c71bea965a3"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017"
+      ],
+      "comparison_role": "F-rich position-6 aliphatic test",
+      "closest_alternative_candidate_id": "C_3b94d8a64dbde8be",
+      "preference_reason": "Ile6 is prioritized over Val6 because Ile was the strongest position-6 residue in the internally resolved NHVHF series; the transfer remains explicitly uncertain."
+    },
+    {
+      "rank": 17,
+      "candidate_id": "C_6e60fc7089412924",
+      "sequence": "IHVHIII",
+      "rationale": "This is the direct W6-to-I mutation of internal IHVHIWI (0.547x) and lies two substitutions from the strongest internal NHVHFII sequence. H2/H4 and all odd-position hydrophobes are retained.",
+      "expected_advantage": "It tests the internally favored Ile6 in a second active scaffold while avoiding any terminal or register change.",
+      "main_risk": "A nearby non-detected reference at distance 2 underscores strong epistasis, and removal of Trp may reduce substrate partitioning.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_100a3c71bea965a3"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017",
+        "EXT_ALGARAWI_2017"
+      ],
+      "comparison_role": "Cross-family Ile6 validation",
+      "closest_alternative_candidate_id": "C_d5f1d13ca21a2779",
+      "preference_reason": "IHVHIII is the exact W6-to-I change and keeps the anchor's I7; IHVHIIV adds a terminal Val substitution."
+    },
+    {
+      "rank": 18,
+      "candidate_id": "C_ffa97d97c8c81ec7",
+      "sequence": "FHFHFLY",
+      "rationale": "This is a conservative F7-to-Y mutation of internal FHFHFLF (0.791x), leaving H2/H4, F1/F3/F5, and L6 unchanged.",
+      "expected_advantage": "The Tyr hydroxyl may improve interfacial polarity or substrate orientation while preserving an aromatic terminus and the known F-rich scaffold.",
+      "main_risk": "Tyrosine can alter oxidation, hydrogen bonding, and fibril polymorphism; the internal NHVHFYI non-detection shows that Tyr is not generically beneficial.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_100a3c71bea965a3"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Conservative aromatic endpoint test",
+      "closest_alternative_candidate_id": "C_c5b936131b70a004",
+      "preference_reason": "Tyr is closer in size to Phe and adds one polar handle; Trp is bulkier and poses a larger packing perturbation."
+    },
+    {
+      "rank": 19,
+      "candidate_id": "C_532d250367a43b57",
+      "sequence": "IHVHLVI",
+      "rationale": "This is the Q6-to-V variant of structured IHVHLQI and is two mutations from internal IHFHLKI (0.551x) and IHVHIWI (0.547x). It retains the characterized IHVHL dry-face pattern.",
+      "expected_advantage": "Val6 may reduce steric bulk while preserving hydrophobic assembly support, providing an independent comparison to the higher-ranked Ile6 variant.",
+      "main_risk": "Removing Q6 can lose substrate hydrogen bonding, and the Val6 assembly may not preserve the NMR-defined Zn geometry.",
+      "internal_reference_ids": [
+        "R_f58a2ad93e2cc301",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017",
+        "EXT_PDB_5UGK",
+        "EXT_HEERDE_2023"
+      ],
+      "comparison_role": "Matched Q6-to-V comparison in the HHQ scaffold",
+      "closest_alternative_candidate_id": "C_d2774247dba988f0",
+      "preference_reason": "Val supplies a beta-branched side chain for packing; Gly removes the side chain and introduces substantially more local flexibility."
+    },
+    {
+      "rank": 20,
+      "candidate_id": "C_8c095f3c28816e08",
+      "sequence": "FHLHFLF",
+      "rationale": "This is a single F3-to-L mutation of internal FHFHFLF (0.791x), preserving H2/H4, F1/F5/F7, and L6. Leu is independently compatible with characterized catalytic amyloid dry interfaces.",
+      "expected_advantage": "Leu3 may preserve hydrophobic sheet mating while reducing aromatic crowding and maintaining three phenylalanines for substrate partitioning.",
+      "main_risk": "F3 may be important for the specific active polymorph; the lower aromatic content could weaken assembly or pNPA enrichment.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017",
+        "EXT_HEERDE_2023"
+      ],
+      "comparison_role": "FHFHFLF dry-face de-aromatization test",
+      "closest_alternative_candidate_id": "C_ed55bee23ccdeab1",
+      "preference_reason": "Leu has direct structural precedent in catalytic amyloid dry interfaces; Ile is also plausible but provides less differentiation from the IIQ family."
+    },
+    {
+      "rank": 21,
+      "candidate_id": "C_83950f1fd6db8e1a",
+      "sequence": "FHFHYSY",
+      "rationale": "This candidate preserves the Y5/S6/Y7 tail of internal VHVHYSY (0.698x) while replacing V1/V3 with Phe. It therefore tests the active YSY chemical face in an aromatic packing background.",
+      "expected_advantage": "Additional Phe residues may strengthen assembly and pNPA partitioning while retaining the polar Ser6 and terminal Tyr pattern of the active anchor.",
+      "main_risk": "The higher aromatic load may overaggregate, and two simultaneous mutations make attribution less direct than the one-step nominations.",
+      "internal_reference_ids": [
+        "R_537b6686dc6cb3fe",
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Aromatic transplant of the VHVHYSY tail",
+      "closest_alternative_candidate_id": "C_9693d88764e1d7bc",
+      "preference_reason": "Phe3 avoids a third Tyr and its additional phenolic chemistry, limiting the change to a cleaner F-rich packing face."
+    },
+    {
+      "rank": 22,
+      "candidate_id": "C_05a7dcf72394cdea",
+      "sequence": "FHAHLLL",
+      "rationale": "This is a high-BLOSUM two-mutation analogue of internal FHAHLVV (0.605x), replacing the terminal V6/V7 pair with L6/L7 while retaining F1/A3/L5 and H2/H4.",
+      "expected_advantage": "A contiguous Leu-rich tail may stabilize sheet mating and tests whether the FHAHL core tolerates a less beta-branched packing mode.",
+      "main_risk": "Leu6/Leu7 may reduce the beta-branched preference associated with active scaffolds or produce overly stable, inaccessible fibrils.",
+      "internal_reference_ids": [
+        "R_8725b2e1c5020271"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017",
+        "EXT_HEERDE_2023"
+      ],
+      "comparison_role": "Leu-tail diversification of FHAHLVV",
+      "closest_alternative_candidate_id": "C_96489d1740c84158",
+      "preference_reason": "The all-Leu tail is more similar to the aliphatic FHAHLVV anchor; the Phe-terminated alternative adds aromaticity while also changing both terminal residues."
+    },
+    {
+      "rank": 23,
+      "candidate_id": "C_d5ac602a86873d02",
+      "sequence": "VHVHISV",
+      "rationale": "This is a two-mutation analogue of internal VHVHYSY (0.698x), replacing Y5/Y7 with I5/V7 while retaining V1/V3, H2/H4, and S6.",
+      "expected_advantage": "It separates the contribution of the S6 wet-face residue from the aromatic Y5/Y7 pair and supplies a fully beta-branched hydrophobic face.",
+      "main_risk": "Both tyrosines may be responsible for substrate partitioning or the active polymorph, so the double replacement could sharply reduce activity.",
+      "internal_reference_ids": [
+        "R_537b6686dc6cb3fe",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017"
+      ],
+      "comparison_role": "Aliphatic matched comparison to VHVHYSY",
+      "closest_alternative_candidate_id": "C_bce1a2e5331a9ec2",
+      "preference_reason": "I5 preserves the Ile packing identity seen in other active internal scaffolds; the all-Val alternative removes that distinction."
+    },
+    {
+      "rank": 24,
+      "candidate_id": "C_2357e91047462aa1",
+      "sequence": "MHMHFMF",
+      "rationale": "This preserves M1/M3/M6 and H2/H4 from the independent active MHMHIMI family (0.478x) while replacing I5/I7 with phenylalanines. It deliberately samples a methionine-rich region absent from the leading families.",
+      "expected_advantage": "Phe5/Phe7 may add pNPA partitioning to a methionine-supported assembly, offering a mechanistically distinct route to higher apparent efficiency.",
+      "main_risk": "The two aromatic substitutions may disrupt the unusual methionine-rich polymorph, and this family has no close candidate with only one mutation.",
+      "internal_reference_ids": [
+        "R_cc0f008e1960a34a",
+        "R_67298455d99c37e0"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Independent methionine-family diversification",
+      "closest_alternative_candidate_id": "C_860363658f4da66a",
+      "preference_reason": "MHMHFMF preserves M3 from the active MHMHIMI anchor; MHLHFMF adds a third change by replacing that residue with Leu."
+    },
+    {
+      "rank": 25,
+      "candidate_id": "C_3c53a4db964ef882",
+      "sequence": "FHFHLLF",
+      "rationale": "This is the single F5-to-L analogue of internal FHFHFLF (0.791x), producing adjacent L5/L6 while retaining F1/F3/F7 and H2/H4.",
+      "expected_advantage": "Leu5 may reduce aromatic congestion while preserving a strong hydrophobic interface, complementing the F3-to-L comparison already ranked.",
+      "main_risk": "Moving Leu onto the odd packing face may alter the F-rich active polymorph, and adjacent leucines could lower substrate partitioning.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_f58a2ad93e2cc301"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017"
+      ],
+      "comparison_role": "Positional Leu scan of FHFHFLF",
+      "closest_alternative_candidate_id": "C_3b051e14e1e8877d",
+      "preference_reason": "Leu has direct packing precedent and is closer to Phe without introducing sulfur; Met adds greater conformational and oxidation uncertainty."
+    },
+    {
+      "rank": 26,
+      "candidate_id": "C_2eaeffaa6055c944",
+      "sequence": "FHYHFLF",
+      "rationale": "This is the conservative F3-to-Y analogue of internal FHFHFLF (0.791x), retaining the remaining F/H/L/F pattern and adding a single phenolic hydroxyl on the packing face.",
+      "expected_advantage": "Tyr3 may add an interfacial hydrogen-bond or alter pNPA orientation while maintaining aromatic sheet support.",
+      "main_risk": "The hydroxyl can redirect packing or oxidation chemistry, and aromatic substitutions have shown family-specific rather than universal effects.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Aromatic polarity scan at position 3",
+      "closest_alternative_candidate_id": "C_e9914911830a75b2",
+      "preference_reason": "Tyr is a smaller and more conservative Phe substitution than Trp and adds a defined polar group rather than only bulk."
+    },
+    {
+      "rank": 27,
+      "candidate_id": "C_013a08e8591031d0",
+      "sequence": "FHAHFLF",
+      "rationale": "This is the direct F3-to-A mutation of internal FHFHFLF (0.791x). The A3 choice also echoes the independently active FHAHLVV scaffold while retaining F1/F5/F7 and L6.",
+      "expected_advantage": "Ala3 may relieve packing strain yet preserve the aromatic substrate-facing residues at positions 1, 5, and 7.",
+      "main_risk": "Removing the F3 aromatic contact could weaken assembly; the supporting FHAHLVV sequence differs at three additional positions.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_8725b2e1c5020271"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Small-side-chain bridge between two active F-start families",
+      "closest_alternative_candidate_id": "C_8223e394747ab87f",
+      "preference_reason": "FHAHFLF is one mutation from the 0.791x anchor; FHAHFIF also changes L6 to Ile and is less diagnostic."
+    },
+    {
+      "rank": 28,
+      "candidate_id": "C_ae51906835b54e34",
+      "sequence": "FHVHVVV",
+      "rationale": "This two-mutation analogue of internal FHAHLVV (0.605x) changes A3/L5 to V3/V5, creating a fully beta-branched odd face while retaining F1 and the V6/V7 tail.",
+      "expected_advantage": "The uniform Val face may favor regular beta-sheet packing, while F1 retains one aromatic site for substrate partitioning.",
+      "main_risk": "Replacing Ala and Leu simultaneously can select a different polymorph, and an overly hydrophobic Val-rich sequence may reduce site accessibility.",
+      "internal_reference_ids": [
+        "R_8725b2e1c5020271",
+        "R_537b6686dc6cb3fe"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017"
+      ],
+      "comparison_role": "Beta-branched packing-face optimization",
+      "closest_alternative_candidate_id": "C_d6e37c4d9ff4e18e",
+      "preference_reason": "F1 is retained to preserve an aromatic partitioning element from FHAHLVV; the Ile-start alternative removes that element and is not closer to the internal anchor."
+    },
+    {
+      "rank": 29,
+      "candidate_id": "C_3b125e8e32e8a8f8",
+      "sequence": "IHVHLVV",
+      "rationale": "This is two substitutions from internal FHAHLVV (0.605x) and two from structured IHVHLQI. It retains IHVHL from the structure and the LVV tail from the internal anchor.",
+      "expected_advantage": "The sequence may join a characterized IHVHL packing core to a tail observed in an active internal family, providing a cross-family structural hybrid.",
+      "main_risk": "Both source sequences are changed at two positions, and the loss of Q6 from IHVHLQI may remove a productive substrate contact.",
+      "internal_reference_ids": [
+        "R_8725b2e1c5020271",
+        "R_f58a2ad93e2cc301"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017",
+        "EXT_PDB_5UGK",
+        "EXT_HEERDE_2023"
+      ],
+      "comparison_role": "IHVHL structure/FHAHLVV tail hybrid",
+      "closest_alternative_candidate_id": "C_e505e0f520d512f8",
+      "preference_reason": "I1 preserves the N-terminal residue of structured IHVHLQI; the Val-start alternative is less directly linked to that structure."
+    },
+    {
+      "rank": 30,
+      "candidate_id": "C_424daf8c688cac92",
+      "sequence": "LHLHLVV",
+      "rationale": "This lies two mutations from internal FHAHLVV (0.605x) and two from the cryo-EM scaffold LHLHLRL. It keeps the LHLHL core while replacing the charged R6/L7 tail with V6/V7.",
+      "expected_advantage": "It tests whether the LHLHL assembly core can be coupled to the internally supported hydrophobic LVV region without the Arg side chain.",
+      "main_risk": "Arg6 may be essential to the LHLHLRL morphology or solubility, and the external cryo-EM scaffold was not an internal activity measurement.",
+      "internal_reference_ids": [
+        "R_8725b2e1c5020271"
+      ],
+      "external_source_ids": [
+        "EXT_HEERDE_2023"
+      ],
+      "comparison_role": "Cryo-EM core/internal-tail bridge",
+      "closest_alternative_candidate_id": "C_4fef521255d20db4",
+      "preference_reason": "LHLHLVV is closer to active FHAHLVV because it retains V7; LHLHLVL is closer only to the external scaffold and lacks the same internal bridge."
+    },
+    {
+      "rank": 31,
+      "candidate_id": "C_5dbf144ddb63aa21",
+      "sequence": "QHFHFLF",
+      "rationale": "This is the single F1-to-Q mutation of internal FHFHFLF (0.791x), preserving H2/H4 and the F3/F5/L6/F7 core. Q1 also samples the polar N-terminal identity seen in active QHVHIYI.",
+      "expected_advantage": "A polar N terminus may improve dispersion or expose more active sites while leaving three phenylalanines for assembly and substrate partitioning.",
+      "main_risk": "Q1 may disrupt the dry interface of the F-rich scaffold; the QHVHIYI comparison is distant and only supports a broad context hypothesis.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_2ef9bfcf8767fe36"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Solubility/packing-edge comparison in the F-rich family",
+      "closest_alternative_candidate_id": "C_8094d89faa5b3a86",
+      "preference_reason": "Gln provides a distinct polar perturbation and a solubility test; Met1 is mainly another hydrophobic substitution and adds less portfolio information."
+    },
+    {
+      "rank": 32,
+      "candidate_id": "C_41701e29bb7d28fc",
+      "sequence": "FHFHISF",
+      "rationale": "This is two mutations from internal IHFHITF (0.465x) and two from FHFHFLF (0.791x), combining I5/S6 with the F-rich H2/H4 framework.",
+      "expected_advantage": "It may retain the I5 packing of IHFHITF while using Ser6 for a small polar wet-face group and an aromatic F1/F3/F7 surface.",
+      "main_risk": "Ser6 was weak in the NHVHF series, and the hybrid may not preserve either parent assembly.",
+      "internal_reference_ids": [
+        "R_fb6e38022c72256d",
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "IHFHITF/FHFHFLF hybrid comparison",
+      "closest_alternative_candidate_id": "C_837037a725c44640",
+      "preference_reason": "I5 exactly matches the IHFHITF anchor at that position; the Val5 alternative loses that direct relationship."
+    },
+    {
+      "rank": 33,
+      "candidate_id": "C_3b9f23ff49a91130",
+      "sequence": "IHFHFSF",
+      "rationale": "This is two mutations from internal IHFHITF (0.465x) and two from FHFHFLF (0.791x), retaining the I1/F3/F5/S6/F7 pattern as a less aromatic companion to FHFHISF.",
+      "expected_advantage": "The I1/F3/F5 face may balance assembly and substrate partitioning while Ser6 remains solvent compatible.",
+      "main_risk": "The position-5 and position-6 changes from IHFHITF are simultaneous, and Ser6 has not shown high internal activity in the NHVHF background.",
+      "internal_reference_ids": [
+        "R_fb6e38022c72256d",
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Matched N-terminal comparison for the IHFHITF hybrid",
+      "closest_alternative_candidate_id": "C_065a18bd3bf3b57d",
+      "preference_reason": "I1 exactly preserves the active IHFHITF N terminus; the Val-start alternative weakens that local comparison."
+    },
+    {
+      "rank": 34,
+      "candidate_id": "C_8489347f092c4877",
+      "sequence": "IHIHVGV",
+      "rationale": "This is the single A7-to-V mutation of internal IHIHVGA (0.398x), retaining H2/H4, V5, and G6 while adding a beta-branched terminal residue.",
+      "expected_advantage": "Val7 may strengthen terminal packing relative to Ala without perturbing the detected IHIHVG core.",
+      "main_risk": "G6 may impose flexibility or limit catalytic geometry, and the internal anchor is moderate rather than high activity.",
+      "internal_reference_ids": [
+        "R_1757a4a80ea05640"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014"
+      ],
+      "comparison_role": "Direct terminal optimization of IHIHVGA",
+      "closest_alternative_candidate_id": "C_b49df184a8f54a17",
+      "preference_reason": "Val is more similar to the anchor's Ala terminus by BLOSUM62 and makes a smaller hydrophobic increase than Ile."
+    },
+    {
+      "rank": 35,
+      "candidate_id": "C_f9ed6ecc88ff4eca",
+      "sequence": "VHIHLAV",
+      "rationale": "This is the direct M1-to-V mutation of internal MHIHLAV (0.372x), preserving H2/H4, I3/L5/A6/V7 while replacing sulfur-containing Met with a beta-branched hydrophobe.",
+      "expected_advantage": "Val1 may improve regular packing and reduce oxidation sensitivity while keeping the remainder of a detected sequence unchanged.",
+      "main_risk": "Met1 may be specifically important to the parent polymorph, and the parent activity is below the leading families.",
+      "internal_reference_ids": [
+        "R_479b20ef751843fb"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Direct MHIHLAV N-terminal test",
+      "closest_alternative_candidate_id": "C_1cb68c3661fbe8c6",
+      "preference_reason": "Val maintains a substantial hydrophobic packing side chain; Gly removes it and is much less conservative relative to Met."
+    },
+    {
+      "rank": 36,
+      "candidate_id": "C_2db63389b0b45ab8",
+      "sequence": "FHFHFFI",
+      "rationale": "This is the direct V3-to-F mutation of internal FHVHFFI (0.348x) and also lies two mutations from FHFHFLF (0.791x). It creates an F-rich core while retaining the active parent's I7.",
+      "expected_advantage": "Added aromatic packing may increase assembly or pNPA partitioning, and the sequence connects two detected F-rich families.",
+      "main_risk": "The extra Phe may overaggregate or bury active sites; the FHVHFFI parent is only moderately active.",
+      "internal_reference_ids": [
+        "R_f9d31d30c8fa9fa2",
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Bridge between two detected F-rich families",
+      "closest_alternative_candidate_id": "C_0475bc5b37bac790",
+      "preference_reason": "I7 preserves the terminus of internal FHVHFFI; the Val-terminated alternative adds another change from that parent."
+    },
+    {
+      "rank": 37,
+      "candidate_id": "C_399833039cc8e1aa",
+      "sequence": "GHVHVIV",
+      "rationale": "This is the single K6-to-I mutation of internal GHVHVKV (0.285x), retaining G1/V3/V5/V7 and H2/H4. It removes a positive charge while keeping the candidate one step from a detected parent.",
+      "expected_advantage": "Ile6 may improve packing or substrate partitioning and directly tests whether Lys6 was limiting the parent assembly.",
+      "main_risk": "Lys may support solubility, proton transfer, or a productive wet interface; the parent response is modest.",
+      "internal_reference_ids": [
+        "R_aefc1db8cddeb9ae",
+        "R_100a3c71bea965a3"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017"
+      ],
+      "comparison_role": "Charged-to-hydrophobic position-6 comparison",
+      "closest_alternative_candidate_id": "C_883eb85eeadacda2",
+      "preference_reason": "GHVHVIV is the exact K6-to-I mutation and retains the parent's V7; GHVHVII also changes the terminus."
+    },
+    {
+      "rank": 38,
+      "candidate_id": "C_e7acb6c428a1959b",
+      "sequence": "GHVHVQV",
+      "rationale": "This is the single K6-to-Q mutation of internal GHVHVKV (0.285x). It keeps the G1/V3/V5/V7 and H2/H4 framework while exchanging a cationic side chain for the literature-motivated amide.",
+      "expected_advantage": "Gln6 may provide substrate hydrogen bonding without the permanent positive charge of Lys, offering a matched comparison to GHVHVIV.",
+      "main_risk": "The Gln6 mechanism may not transfer to this Gly-start family, and removing Lys can reduce solubility or alter assembly.",
+      "internal_reference_ids": [
+        "R_aefc1db8cddeb9ae",
+        "R_114acd6043c9a4a4"
+      ],
+      "external_source_ids": [
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Matched Q6 test in the GHVHV-KV family",
+      "closest_alternative_candidate_id": "C_1f5aa0970ac764da",
+      "preference_reason": "Gln has both the strongest internal polar position-6 precedent and a specific pNPA interaction hypothesis; Ser offers only a shorter generic polar group."
+    },
+    {
+      "rank": 39,
+      "candidate_id": "C_97e9fd4c0c49ba45",
+      "sequence": "VIVHQHI",
+      "rationale": "This is the single F2-to-I analogue of internal VFVHQHI (0.261x), retaining the alternative H4/Q5/H6 register and all other residues. It deliberately broadens the portfolio beyond H2/H4 scaffolds.",
+      "expected_advantage": "Ile2 is a conservative hydrophobe that may regularize packing while preserving the shifted Zn-binding register and Q5 wet-face residue.",
+      "main_risk": "F2 may be important for substrate partitioning, and the parent activity is modest with no evidence that this register can reach the primary target.",
+      "internal_reference_ids": [
+        "R_d3592b77aa2e8009"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Alternative-register diversity probe",
+      "closest_alternative_candidate_id": "C_a196b89206f309c8",
+      "preference_reason": "Ile is more conservative than Val relative to the parent's Phe2 by BLOSUM62 and retains a larger hydrophobic side chain."
+    },
+    {
+      "rank": 40,
+      "candidate_id": "C_3ffead64b2e5b781",
+      "sequence": "FFVHLHF",
+      "rationale": "This is the closest high-BLOSUM candidate retained around internal FFVHIHI (0.281x), changing I5 to Leu and I7 to Phe while preserving H4/H6 and the FFV prefix.",
+      "expected_advantage": "Leu5 and Phe7 may strengthen the shifted-register fibril while adding aromatic substrate partitioning, providing a second independent H4/H6 design.",
+      "main_risk": "Two substitutions separate it from a modest parent, and the added terminal Phe may overaggregate or distort the shifted Zn site.",
+      "internal_reference_ids": [
+        "R_eb8c7e1161d70222"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Second alternative-register diversity probe",
+      "closest_alternative_candidate_id": "C_99da1d4f6eae5b8d",
+      "preference_reason": "FFVHLHF is two mutations from FFVHIHI and preserves V3; FFIHLHF adds a third change at that packing position."
+    }
+  ],
+  "external_sources": [
+    {
+      "source_id": "EXT_RUFO_2014",
+      "title": "Short peptides self-assemble to produce catalytic amyloids",
+      "year": 2014,
+      "source_class": "primary",
+      "doi_or_url": "https://doi.org/10.1038/nchem.1894",
+      "accessed_date": "2026-07-26",
+      "claim_supported": "Seven-residue amphiphilic peptides, including Ac-IHIHIQI-CONH2, self-assemble into Zn2+-dependent pNPA esterases; intact histidine ligation and assembly are required for strong activity.",
+      "queries": [
+        "zinc HXH heptapeptide p-nitrophenyl acetate hydrolysis self-assembly",
+        "histidine zinc amyloid peptide catalyst pNPA hydrolysis",
+        "Rufo Morozova Moroz Stöhr Smith Hu Xiong Sestito DeGrado Korendovych Short peptides self-assemble catalytic amyloids PNAS 2014 DOI",
+        "\"IHIHIQI\" esterase sequence variants primary research"
+      ]
+    },
+    {
+      "source_id": "EXT_ALGARAWI_2017",
+      "title": "The amyloid architecture provides a scaffold for enzyme-like catalysts",
+      "year": 2017,
+      "source_class": "primary",
+      "doi_or_url": "https://doi.org/10.1039/C7NR02675G",
+      "accessed_date": "2026-07-26",
+      "claim_supported": "Capped Ac-IHIHIYI-NH2 formed Zn-dependent pNPA-hydrolyzing fibrils at 24 micromolar peptide, pH 8, and 1 mM ZnCl2; activity and fibril order changed with incubation time, limiting cross-condition rate transfer.",
+      "queries": [
+        "\"IHIHIYI\" zinc esterase amyloid catalytic efficiency",
+        "site:pubmed.ncbi.nlm.nih.gov IHIHIYI catalytic efficiency pNPA zinc amyloid",
+        "Al-Garawi IHIHIYI zinc-dependent esterase 2017 DOI",
+        "\"Ac-IHIHIYI-CONH2\" pNPA DOI"
+      ]
+    },
+    {
+      "source_id": "EXT_LEE_2017",
+      "title": "Zinc-binding structure of a catalytic amyloid from solid-state NMR",
+      "year": 2017,
+      "source_class": "structure",
+      "doi_or_url": "https://doi.org/10.1073/pnas.1706179114",
+      "accessed_date": "2026-07-26",
+      "claim_supported": "Ac-IHVHLQI-CONH2 forms amphiphilic parallel beta sheets with a hydrophobic interface and a hydrated histidine/Zn interface; each Zn site uses histidines across strands and leaves a water-activation site.",
+      "queries": [
+        "\"Catalytic amyloids\" IHIHIQI crystal structure zinc histidine NMR simulation primary",
+        "\"Zinc-binding structure of a catalytic amyloid from solid-state NMR\" DOI PDB 5UGK",
+        "PDB 5UGK catalytic amyloid IHVHLQI"
+      ]
+    },
+    {
+      "source_id": "EXT_PDB_5UGK",
+      "title": "RCSB PDB 5UGK: Zinc-Binding Structure of a Catalytic Amyloid from Solid-State NMR Spectroscopy",
+      "year": 2017,
+      "source_class": "database",
+      "doi_or_url": "https://www.rcsb.org/structure/5UGK",
+      "accessed_date": "2026-07-26",
+      "claim_supported": "The authoritative structure record identifies the solid-state-NMR ensemble for the synthetic IHVHLQI zinc-binding catalytic amyloid and links it to the primary PNAS report.",
+      "queries": [
+        "PDB 5UGK catalytic amyloid IHVHLQI",
+        "PDB catalytic amyloid IHIHIQI cryo-EM"
+      ]
+    },
+    {
+      "source_id": "EXT_HEERDE_2023",
+      "title": "Cryo-EM structure of a catalytic amyloid fibril",
+      "year": 2023,
+      "source_class": "structure",
+      "doi_or_url": "https://doi.org/10.1038/s41598-023-30711-y",
+      "accessed_date": "2026-07-26",
+      "claim_supported": "Ac-IHIHIQI-amide, Ac-IHVHLQI-amide, and Ac-LHLHLRL-amide formed aggregates after three days at 22 C in 25 mM Tris pH 8 with 1 mM ZnCl2; the LHLHLRL cryo-EM structure shows hydrophobic sheet packing and an exposed Zn-site architecture.",
+      "queries": [
+        "\"Cryo-EM structure of a catalytic amyloid fibril\" DOI",
+        "PDB catalytic amyloid IHIHIQI cryo-EM"
+      ]
+    },
+    {
+      "source_id": "EXT_ROLDAN_2024",
+      "title": "Exploring the Esterase Catalytic Activity of Minimalist Heptapeptide Amyloid Fibers",
+      "year": 2024,
+      "source_class": "primary",
+      "doi_or_url": "https://doi.org/10.1002/chem.202401797",
+      "accessed_date": "2026-07-26",
+      "claim_supported": "MD and QM/MM calculations support a hypothesis that Gln6 can contact the pNPA nitro group and lower the computed reaction barrier; this is computational mechanistic evidence, not a sequence-level activity prediction.",
+      "queries": [
+        "\"IHIHIYI\" zinc esterase amyloid catalytic efficiency",
+        "site:pubmed.ncbi.nlm.nih.gov IHIHIYI catalytic efficiency pNPA zinc amyloid"
+      ]
+    }
+  ],
+  "run_summary": {
+    "strategy": "Prioritize conservative analogues and cross-family hybrids around the strongest internal references and published catalytic-amyloid scaffolds, then add independent active families and two shifted-register probes. External retrieval constrains mechanism and assembly plausibility but is never converted into a cross-study numerical activity prediction.",
+    "main_bias_risk": "Both the frozen references and retrievable literature are concentrated in H2/H4 amphiphilic amyloids, so the portfolio may overrepresent that register and over-transfer sequence effects between assembly backgrounds.",
+    "unresolved_assumptions": [
+      "A candidate close in Hamming or BLOSUM62 space to an active sequence can still form a different or inactive fibril polymorph.",
+      "Internal non-detections conflate failure to assemble with failure of assembled material to catalyze and were not treated as measured zero activity.",
+      "Literature results after 3 days at 22 C or 10 days at 37 C may not transfer to the frozen 48-hour room-temperature assembly.",
+      "The computational Gln6-pNPA interaction may not transfer from IHIHIQI-like fibrils to F-rich or Gly-start families.",
+      "No empirical basis supports numerical extrapolation from the 1.136x best internal reference to the approximately 2x objective."
+    ]
+  }
+}

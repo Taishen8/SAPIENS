@@ -1,0 +1,685 @@
+{
+  "schema_version": "llm-final-selection-agent-output-v1",
+  "condition": "closed",
+  "pass": 1,
+  "replicate": 5,
+  "seed": 2026072605,
+  "input_sha256": "907582523567c9d581818da3a47bd2396190542ca238f04a326b58f915ed08e6",
+  "journal_path": "closed_05.md",
+  "selection": [
+    {
+      "rank": 1,
+      "candidate_id": "C_53f3b009f734e27c",
+      "sequence": "NHVHVII",
+      "rationale": "NHVHVII is the sole Hamming-1 candidate around the 1.136x reference NHVHFII: it retains the N-H-V-H register and terminal II while replacing Phe5 with Val.",
+      "expected_advantage": "May preserve the leader-family assembly and II tail while opening a less bulky, less aromatic environment near the catalytic site.",
+      "main_risk": "Phe5 is conserved across the measured NHVHF variants, so its removal may eliminate essential packing or pNPA contact.",
+      "internal_reference_ids": [
+        "R_100a3c71bea965a3",
+        "R_114acd6043c9a4a4",
+        "R_19cd7d4b22305548"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Highest-upside one-step perturbation of the strongest measured internal sequence.",
+      "closest_alternative_candidate_id": "C_72ffdeed85f59b3e",
+      "preference_reason": "Preferred to NHVHVVI because it changes only Phe5 and exactly preserves the best reference's terminal II pair."
+    },
+    {
+      "rank": 2,
+      "candidate_id": "C_48362ff718fea55d",
+      "sequence": "IHVHIQI",
+      "rationale": "IHVHIQI is one substitution from IHVHIWI and one substitution from the IIQ comparator, preserving the comparator's IQI tail while using the active H-V-H register.",
+      "expected_advantage": "Combines a measured active scaffold with the comparator's polar Gln6, potentially balancing assembly, substrate access, and hydrophobic partitioning.",
+      "main_risk": "Val3 may change register geometry relative to IIQ, and replacing Trp6 may remove a productive aromatic interaction in IHVHIWI.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_114acd6043c9a4a4",
+        "R_2ef9bfcf8767fe36"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Bridge between the IIQ comparator and the 0.547x IHVHIWI family.",
+      "closest_alternative_candidate_id": "C_77c2b447feeac507",
+      "preference_reason": "Preferred to IHVHIAI because Gln6 is present in IIQ and is supported by the active NHVHFQI result, whereas Ala6 lacks comparable support."
+    },
+    {
+      "rank": 3,
+      "candidate_id": "C_db0a8cfdbe4c43a8",
+      "sequence": "FHFHFIF",
+      "rationale": "FHFHFIF changes only Leu6 to Ile in the 0.791x FHFHFLF scaffold, retaining both phenylalanine caps and the F-H-F-H-F core.",
+      "expected_advantage": "The beta-branched Ile may tighten hydrophobic packing while retaining the high-performing aromatic scaffold and an aromatic terminal residue.",
+      "main_risk": "A small change in side-chain branching at position 6 could redirect assembly or overpack the substrate-access region.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_100a3c71bea965a3"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Conservative high-priority tail optimization of FHFHFLF.",
+      "closest_alternative_candidate_id": "C_ba4d8a8913b38e97",
+      "preference_reason": "Preferred to FHFHFMF because Ile6 is the tail residue in the strongest NHVHFII reference and is less conformationally flexible than Met6."
+    },
+    {
+      "rank": 4,
+      "candidate_id": "C_63f316ee2e67c8c8",
+      "sequence": "IHIHIQV",
+      "rationale": "IHIHIQV is a single conservative terminal Ile7-to-Val change from the IIQ assay comparator, leaving its H-I-H register and IQ segment intact.",
+      "expected_advantage": "A slightly smaller terminal hydrophobe may alter fibril packing or site exposure without perturbing the comparator's central catalytic environment.",
+      "main_risk": "The comparator's terminal Ile may be geometrically important, and the frozen references do not isolate this terminal substitution.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_2ef9bfcf8767fe36",
+        "R_1757a4a80ea05640"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Minimal IIQ perturbation aimed at a small assembly improvement.",
+      "closest_alternative_candidate_id": "C_ae3517561ef72066",
+      "preference_reason": "Preferred to VHIHIQV because it makes only one change from IIQ rather than also replacing the N-terminal Ile."
+    },
+    {
+      "rank": 5,
+      "candidate_id": "C_394a889d8e7aaced",
+      "sequence": "FHFHFQF",
+      "rationale": "FHFHFQF changes only Leu6 to Gln in the 0.791x FHFHFLF scaffold and imports the Gln6 chemistry present in IIQ and active NHVHFQI.",
+      "expected_advantage": "Gln6 may provide a solvated or hydrogen-bonding edge while the five aromatic or packing residues maintain assembly and pNPA partitioning.",
+      "main_risk": "Introducing a polar amide into an aromatic hydrophobic core may destabilize assembly or misorient the substrate.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_114acd6043c9a4a4",
+        "R_7668164828b7296a"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Polar-tail high-upside variant of the strongest aromatic scaffold.",
+      "closest_alternative_candidate_id": "C_70282893d6d69947",
+      "preference_reason": "Preferred to FHFHFSF because Gln6 has stronger internal support from NHVHFQI than Ser6 has from the lower NHVHFSI response."
+    },
+    {
+      "rank": 6,
+      "candidate_id": "C_90292242f333b6d3",
+      "sequence": "IHIHIII",
+      "rationale": "IHIHIII replaces only Gln6 of IIQ with Ile, creating an all-Ile tail while preserving every other comparator residue.",
+      "expected_advantage": "The additional Ile may strengthen ordered hydrophobic packing and pNPA partitioning, with terminal II chemistry supported by NHVHFII.",
+      "main_risk": "Removing Gln6 may sacrifice substrate orientation or solvent access, and the highly hydrophobic III tail may form inaccessible aggregates.",
+      "internal_reference_ids": [
+        "R_100a3c71bea965a3",
+        "R_cfaf593ca72100fb",
+        "R_3bd055cf1f08a0ea"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Direct hydrophobic tail scan of the IIQ comparator.",
+      "closest_alternative_candidate_id": "C_390b4b71f6e18588",
+      "preference_reason": "Preferred to VHIHIII because it preserves the comparator's N-terminal Ile and therefore isolates the Gln6-to-Ile change."
+    },
+    {
+      "rank": 7,
+      "candidate_id": "C_3fea42be96efd6d8",
+      "sequence": "QHVHIVI",
+      "rationale": "QHVHIVI changes only Tyr6 to Val in the 0.507x QHVHIYI reference, preserving Gln1, the H-V-H register, Ile5, and terminal Ile7.",
+      "expected_advantage": "Val6 may reduce steric congestion and excessive aromatic association while Gln1 retains a polar counterweight to the hydrophobic tail.",
+      "main_risk": "Tyr6 may be responsible for substrate partitioning or productive assembly in QHVHIYI, so its removal could lower activity.",
+      "internal_reference_ids": [
+        "R_2ef9bfcf8767fe36",
+        "R_3bd055cf1f08a0ea",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "One-step aliphatic optimization of the QHVHI family.",
+      "closest_alternative_candidate_id": "C_45206bca811d99bc",
+      "preference_reason": "Preferred to QHVHIIV because it changes only Tyr6 from the measured reference; the alternative also changes terminal Ile7 to Val."
+    },
+    {
+      "rank": 8,
+      "candidate_id": "C_3b94d8a64dbde8be",
+      "sequence": "FHFHFVF",
+      "rationale": "FHFHFVF is the Leu6-to-Val one-step variant of 0.791x FHFHFLF and is also one N-terminal substitution from measured MHFHFVF.",
+      "expected_advantage": "Val6 conservatively shortens the hydrophobic side chain and may improve packing or active-site access without adding polarity.",
+      "main_risk": "The shorter Val side chain may create a packing defect, and the nearby MHFHFVF reference was only moderately active.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_67298455d99c37e0"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Conservative tail-volume scan with support from two measured families.",
+      "closest_alternative_candidate_id": "C_790b3438efc9a690",
+      "preference_reason": "Preferred to FHFHFYF because Val is a conservative aliphatic replacement for Leu, whereas Tyr adds aromatic bulk and Y-rich references were often inactive."
+    },
+    {
+      "rank": 9,
+      "candidate_id": "C_d4b7acedbd082764",
+      "sequence": "VHAHLVV",
+      "rationale": "VHAHLVV changes only Phe1 to Val in the 0.605x FHAHLVV reference, preserving its unusual H-A-H spacer, Leu5, and VV tail.",
+      "expected_advantage": "Val1 may retain hydrophobic nucleation while reducing aromatic crowding at the N terminus and exposing the assembled catalytic site.",
+      "main_risk": "Phe1 may drive productive assembly or pNPA enrichment; all seven Phe1 references were detected in the small cohort.",
+      "internal_reference_ids": [
+        "R_8725b2e1c5020271",
+        "R_87a3103d394a029d"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Direct N-terminal packing test in the high FHAHLVV scaffold.",
+      "closest_alternative_candidate_id": "C_fe2c7a0507c84841",
+      "preference_reason": "Preferred to GHAHLVV because Val is a conservative hydrophobic substitute, whereas Gly adds backbone flexibility at the assembly edge."
+    },
+    {
+      "rank": 10,
+      "candidate_id": "C_1fdfabb50aabc4b0",
+      "sequence": "IHIHVQI",
+      "rationale": "IHIHVQI is a single Ile5-to-Val change from IIQ and retains the H-I-H register plus the comparator's Gln6-Ile7 terminus.",
+      "expected_advantage": "The slightly smaller Val5 may open the substrate-facing region while retaining a strongly hydrophobic assembly core.",
+      "main_risk": "Ile5 may set the comparator's local geometry, and activity of IHIHVGA does not isolate the effect of Val5.",
+      "internal_reference_ids": [
+        "R_1757a4a80ea05640",
+        "R_fa26d2d1a75a9ba3",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Direct central-core scan of the IIQ comparator.",
+      "closest_alternative_candidate_id": "C_2812a8354e36afca",
+      "preference_reason": "Preferred to VHIHVQI because it preserves Ile1 and isolates the single Ile5-to-Val perturbation from IIQ."
+    },
+    {
+      "rank": 11,
+      "candidate_id": "C_5e13f23e6f8b9dfd",
+      "sequence": "NHVHIVI",
+      "rationale": "NHVHIVI retains the N-H-V-H signature of the two strongest NHVHF references but replaces the F-I-I tail with an all-aliphatic I-V-I tail.",
+      "expected_advantage": "The Asn-capped hydrophobic sequence may retain balanced assembly while reducing aromatic trapping and steric bulk near residue 5.",
+      "main_risk": "It removes the conserved Phe5 and changes Ile6; its one-step p1 analogue WHVHIVI reached only 0.201x IIQ.",
+      "internal_reference_ids": [
+        "R_100a3c71bea965a3",
+        "R_114acd6043c9a4a4",
+        "R_3bd055cf1f08a0ea",
+        "R_19cd7d4b22305548"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Second leader-family hypothesis testing an aromatic-to-aliphatic tail transition.",
+      "closest_alternative_candidate_id": "C_0372f969f567027d",
+      "preference_reason": "Preferred to NHVHIVV because terminal Ile7 is common to the strongest NHVHF references and changes one fewer tail property."
+    },
+    {
+      "rank": 12,
+      "candidate_id": "C_5dbf144ddb63aa21",
+      "sequence": "QHFHFLF",
+      "rationale": "QHFHFLF changes only Phe1 to Gln in 0.791x FHFHFLF, retaining the complete H-F-H-F-L-F aromatic packing pattern.",
+      "expected_advantage": "A polar N-terminal side chain may improve colloidal balance and site accessibility while the remaining aromatic scaffold maintains assembly.",
+      "main_risk": "Removing the N-terminal phenyl ring may weaken nucleation or substrate partitioning in the FHFHFLF family.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_2ef9bfcf8767fe36",
+        "R_fa26d2d1a75a9ba3"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Solubility-balanced N-terminal variant of the strongest aromatic family.",
+      "closest_alternative_candidate_id": "C_c28703a36749b9a3",
+      "preference_reason": "Preferred to WHFHFLF because Gln1 provides a polarity counterweight and both measured Gln1 references were detected, while Trp1 evidence was mixed."
+    },
+    {
+      "rank": 13,
+      "candidate_id": "C_ab3e3b08b5009d77",
+      "sequence": "IHIHIVI",
+      "rationale": "IHIHIVI replaces only Gln6 of IIQ with Val, preserving the comparator's other six residues and creating an I-V-I tail.",
+      "expected_advantage": "Val6 may improve hydrophobic packing with less steric demand than Ile6 while maintaining a direct one-change comparison to IIQ.",
+      "main_risk": "Loss of the Gln amide may reduce substrate orientation or solvent access, and the aliphatic tail may overassemble.",
+      "internal_reference_ids": [
+        "R_3bd055cf1f08a0ea",
+        "R_cfaf593ca72100fb",
+        "R_100a3c71bea965a3"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Companion IIQ tail scan separating Val6 from the higher-ranked Ile6 variant.",
+      "closest_alternative_candidate_id": "C_293f2778c585b799",
+      "preference_reason": "Preferred to VHIHIVI because it keeps the comparator's N-terminal Ile and isolates the Gln6-to-Val substitution."
+    },
+    {
+      "rank": 14,
+      "candidate_id": "C_fe27ec632295ee08",
+      "sequence": "IHVHILI",
+      "rationale": "IHVHILI replaces only Trp6 with Leu in the 0.547x IHVHIWI reference, retaining its H-V-H register and both terminal Ile residues.",
+      "expected_advantage": "Leu6 may preserve hydrophobic packing while reducing aromatic steric bulk, with Leu6 independently present in 0.791x FHFHFLF.",
+      "main_risk": "Trp6 may provide a productive pNPA interaction in IHVHIWI, and Leu substitution could reduce substrate enrichment.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Conservative aliphatic tail replacement in the IHVHI family.",
+      "closest_alternative_candidate_id": "C_92b7dd17399797ff",
+      "preference_reason": "Preferred to IHVHIGI because Leu maintains a structured hydrophobic side chain, whereas Gly6 may destabilize assembly."
+    },
+    {
+      "rank": 15,
+      "candidate_id": "C_affba9add7f491f0",
+      "sequence": "FHVHFQF",
+      "rationale": "FHVHFQF combines the V3-F5-Q6 pattern of 0.791x NHVHFQI with aromatic Phe termini and lies two substitutions from that reference.",
+      "expected_advantage": "It may couple the NHVHF family's polar Gln6 environment to stronger aromatic assembly and pNPA partitioning at both ends.",
+      "main_risk": "Replacing Asn1 and Ile7 with Phe greatly increases hydrophobicity and may lose the balance that made NHVHFQI active.",
+      "internal_reference_ids": [
+        "R_114acd6043c9a4a4",
+        "R_0e80df5821a65475",
+        "R_f9d31d30c8fa9fa2"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "High-upside bridge between the NHVHF leader and aromatic FHFH families.",
+      "closest_alternative_candidate_id": "C_aa9bbed5535f2f83",
+      "preference_reason": "Preferred to FHVHFLF because Gln6 preserves the distinctive polar residue supported by NHVHFQI and the IIQ comparator."
+    },
+    {
+      "rank": 16,
+      "candidate_id": "C_013a08e8591031d0",
+      "sequence": "FHAHFLF",
+      "rationale": "FHAHFLF is a one-step Phe3-to-Ala variant of 0.791x FHFHFLF and imports the H-A-H spacer found in 0.605x FHAHLVV.",
+      "expected_advantage": "Ala3 may relieve aromatic crowding within a high-performing F5-L6-F7 tail while retaining an established HXH spacing chemistry.",
+      "main_risk": "The Ala spacer may require the L-V-V tail of FHAHLVV, so combining it with F-L-F could create an incompatible assembly.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_8725b2e1c5020271"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Mechanistically interpretable bridge between two high aromatic/aliphatic scaffolds.",
+      "closest_alternative_candidate_id": "C_e5b13c50c15621f8",
+      "preference_reason": "Preferred to FHAHFVF because it preserves the L6 residue of FHFHFLF and changes only the HXH spacer relative to that reference."
+    },
+    {
+      "rank": 17,
+      "candidate_id": "C_6e60fc7089412924",
+      "sequence": "IHVHIII",
+      "rationale": "IHVHIII replaces only Trp6 with Ile in 0.547x IHVHIWI, yielding an I-I-I tail while retaining the H-V-H register.",
+      "expected_advantage": "Ile6 may provide compact beta-branched packing and reproduces the terminal II chemistry of the strongest NHVHFII reference.",
+      "main_risk": "The all-Ile tail may overaggregate, and removing Trp6 may eliminate a productive aromatic interaction with pNPA.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_100a3c71bea965a3",
+        "R_3bd055cf1f08a0ea"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Hydrophobic upper-tail probe in the IHVHI family.",
+      "closest_alternative_candidate_id": "C_6635ad2d68b9d8b2",
+      "preference_reason": "Preferred to IHVHIVI because Ile6 exactly matches the high NHVHFII tail and retains more side-chain volume than Val6."
+    },
+    {
+      "rank": 18,
+      "candidate_id": "C_3c53a4db964ef882",
+      "sequence": "FHFHLLF",
+      "rationale": "FHFHLLF changes only Phe5 to Leu in 0.791x FHFHFLF; Leu5 is independently present in the 0.605x FHAHLVV and 0.551x IHFHLKI references.",
+      "expected_advantage": "Leu5 may retain strong hydrophobic packing while reducing aromatic crowding at the position nearest the HXH motif.",
+      "main_risk": "Phe5 may directly support pNPA partitioning or a productive fibril interface, making its aromaticity nonreplaceable.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_8725b2e1c5020271",
+        "R_f58a2ad93e2cc301"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Position-5 aromatic-to-aliphatic transfer test across three active families.",
+      "closest_alternative_candidate_id": "C_3b051e14e1e8877d",
+      "preference_reason": "Preferred to FHFHMLF because Leu5 has direct support in two relatively strong internal references, unlike Met5."
+    },
+    {
+      "rank": 19,
+      "candidate_id": "C_aaaf9a73cbc899fd",
+      "sequence": "IHVHISI",
+      "rationale": "IHVHISI replaces only Trp6 with Ser in 0.547x IHVHIWI, while Ser6 also occurs in detected VHVHYSY and NHVHFSI contexts.",
+      "expected_advantage": "A small hydroxyl side chain may improve solvent access or orient substrate while the four Ile/Val residues preserve assembly support.",
+      "main_risk": "Ser6 may weaken the hydrophobic core, and its favorable behavior may not transfer from the VHVHYSY or NHVHF contexts.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_537b6686dc6cb3fe",
+        "R_7668164828b7296a"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Polar tail diversification within the active IHVHI scaffold.",
+      "closest_alternative_candidate_id": "C_62d49fb117d1e218",
+      "preference_reason": "Preferred to IHVHINI because Ser is smaller and has two detected position-6 precedents, whereas the matched NHVHFNI reference was not detected."
+    },
+    {
+      "rank": 20,
+      "candidate_id": "C_371a69b13baec09c",
+      "sequence": "FHFHFFF",
+      "rationale": "FHFHFFF replaces only Leu6 with Phe in 0.791x FHFHFLF, producing five phenylalanines around the two-His catalytic register.",
+      "expected_advantage": "The enlarged aromatic surface may strongly partition pNPA and stabilize an ordered assembly with many substrate-access sites.",
+      "main_risk": "Extreme aromaticity may instead produce insoluble or tightly packed aggregates with inaccessible Zn sites.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_f9d31d30c8fa9fa2"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "High-aromaticity boundary probe for the FHFHFLF family.",
+      "closest_alternative_candidate_id": "C_3d6d7958806385b2",
+      "preference_reason": "Preferred to FHFHFWF because Phe6 is less sterically extreme than Trp6 and more closely preserves the parent scaffold's aromatic geometry."
+    },
+    {
+      "rank": 21,
+      "candidate_id": "C_8094d89faa5b3a86",
+      "sequence": "MHFHFLF",
+      "rationale": "MHFHFLF is one substitution from both 0.791x FHFHFLF at position 1 and 0.252x MHFHFVF at position 6.",
+      "expected_advantage": "This dual-neighbor sequence retains the strong F-H-F-H-F-L-F tail while testing a sulfur-containing hydrophobic N-terminal cap.",
+      "main_risk": "Met1 may weaken aromatic nucleation, and the lower activity of MHFHFVF suggests the Met-capped family may assemble less productively.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_67298455d99c37e0"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Convergent one-step bridge between two detected aromatic scaffolds.",
+      "closest_alternative_candidate_id": "C_572f591227f2ff2e",
+      "preference_reason": "Preferred to MHFHFMF because Leu6 exactly preserves the stronger FHFHFLF reference and avoids adding a second methionine."
+    },
+    {
+      "rank": 22,
+      "candidate_id": "C_83950f1fd6db8e1a",
+      "sequence": "FHFHYSY",
+      "rationale": "FHFHYSY preserves the Y-S-Y tail of 0.698x VHVHYSY while replacing both valines before the second His with phenylalanines from the 0.791x FHFH scaffold.",
+      "expected_advantage": "It may combine the distinctive polar-aromatic YSY substrate environment with stronger aromatic assembly support in the FHFH core.",
+      "main_risk": "The resulting five-aromatic sequence may overassemble, and several Y-rich internal sequences were not detected.",
+      "internal_reference_ids": [
+        "R_537b6686dc6cb3fe",
+        "R_0e80df5821a65475",
+        "R_b1ab5408d017511b"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "High-upside cross-family transfer of the active YSY tail.",
+      "closest_alternative_candidate_id": "C_9693d88764e1d7bc",
+      "preference_reason": "Preferred to FHYHYSY because Phe3 preserves the well-supported F-H-F-H core, whereas Tyr3 adds further polarity and bulk."
+    },
+    {
+      "rank": 23,
+      "candidate_id": "C_b568d9b14dea33e5",
+      "sequence": "IHIHIGI",
+      "rationale": "IHIHIGI replaces only Gln6 of IIQ with Gly, and the detected IHIHVGA reference independently supports Gly6 in the same H-I-H register.",
+      "expected_advantage": "Gly6 may create local space and flexibility for substrate access while terminal Ile7 preserves hydrophobic assembly support.",
+      "main_risk": "Gly can disrupt ordered secondary structure, and IHIHVGA differs at positions 5 and 7 so it does not isolate the Gly effect.",
+      "internal_reference_ids": [
+        "R_1757a4a80ea05640",
+        "R_100a3c71bea965a3"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Direct flexible-tail scan of the IIQ comparator.",
+      "closest_alternative_candidate_id": "C_e38042388313d4de",
+      "preference_reason": "Preferred to IHIHIGV because terminal Ile exactly matches IIQ and the high NHVHFII reference, isolating the Gly6 change."
+    },
+    {
+      "rank": 24,
+      "candidate_id": "C_92b00a1a518c9765",
+      "sequence": "IHVHLII",
+      "rationale": "IHVHLII combines Leu5 from 0.551x IHFHLKI with the H-V-H register of 0.547x IHVHIWI and the terminal II pair of 1.136x NHVHFII.",
+      "expected_advantage": "It removes Lys6 while retaining a compact all-hydrophobic tail that may support ordered assembly and accessible Zn sites.",
+      "main_risk": "The sequence is two substitutions from each closest active scaffold and may become too hydrophobic without Lys or Trp.",
+      "internal_reference_ids": [
+        "R_f58a2ad93e2cc301",
+        "R_cfaf593ca72100fb",
+        "R_100a3c71bea965a3"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Cross-family transfer of the favorable Leu5 and terminal II features.",
+      "closest_alternative_candidate_id": "C_532d250367a43b57",
+      "preference_reason": "Preferred to IHVHLVI because Ile6-Ile7 exactly matches the strongest NHVHFII tail and avoids shortening position 6 to Val."
+    },
+    {
+      "rank": 25,
+      "candidate_id": "C_a30bfc4f13b5e6b2",
+      "sequence": "FHFHFTF",
+      "rationale": "FHFHFTF changes only Leu6 to Thr in 0.791x FHFHFLF; Thr6 also occurs in detected IHFHITF and NHVHFTI references.",
+      "expected_advantage": "Thr6 may add a compact hydrogen-bonding group at the assembly edge while four phenylalanines preserve substrate partitioning.",
+      "main_risk": "The hydroxyl may disrupt the aromatic hydrophobic interface, and the NHVHFTI response was only 0.164x IIQ.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_fb6e38022c72256d",
+        "R_33b11f5129d8b37d"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Hydroxyl-tail scan within the strong FHFHFLF scaffold.",
+      "closest_alternative_candidate_id": "C_70282893d6d69947",
+      "preference_reason": "Preferred to FHFHFSF because Thr6 has support from the 0.465x IHFHITF scaffold and retains more hydrophobic volume than Ser6."
+    },
+    {
+      "rank": 26,
+      "candidate_id": "C_b49df184a8f54a17",
+      "sequence": "IHIHVGI",
+      "rationale": "IHIHVGI changes only terminal Ala7 to Ile in 0.398x IHIHVGA and remains two changes from IIQ while preserving Gly6.",
+      "expected_advantage": "Ile7 may strengthen assembly and pNPA partitioning while Gly6 maintains the open or flexible tail sampled by IHIHVGA.",
+      "main_risk": "Ala7 may be necessary for the productive flexibility or solubility of IHIHVGA, so the bulkier Ile could overpack the tail.",
+      "internal_reference_ids": [
+        "R_1757a4a80ea05640",
+        "R_100a3c71bea965a3"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Direct terminal optimization of the active IHIHVGA sequence.",
+      "closest_alternative_candidate_id": "C_8489347f092c4877",
+      "preference_reason": "Preferred to IHIHVGV because Ile7 matches IIQ and the strongest NHVHFII tail more closely than Val7."
+    },
+    {
+      "rank": 27,
+      "candidate_id": "C_2db63389b0b45ab8",
+      "sequence": "FHFHFFI",
+      "rationale": "FHFHFFI changes only Val3 to Phe in 0.348x FHVHFFI and also places the FHFH core of the 0.791x reference before an F-F-I tail.",
+      "expected_advantage": "The aromatic FHFH core may improve assembly and substrate partitioning while terminal Ile retains support from several active families.",
+      "main_risk": "Four phenylalanines may cause excessive association, and changing the HXH spacer from Val to Phe may alter Zn-site geometry.",
+      "internal_reference_ids": [
+        "R_f9d31d30c8fa9fa2",
+        "R_0e80df5821a65475",
+        "R_100a3c71bea965a3"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Bridge between the FHVHFFI and FHFHFLF aromatic families.",
+      "closest_alternative_candidate_id": "C_0b9d62297bae4d13",
+      "preference_reason": "Preferred to FHFHFFL because terminal Ile is supported by the measured FHVHFFI reference and the strongest NHVHFII result."
+    },
+    {
+      "rank": 28,
+      "candidate_id": "C_f9ed6ecc88ff4eca",
+      "sequence": "VHIHLAV",
+      "rationale": "VHIHLAV changes only Met1 to Val in 0.372x MHIHLAV, retaining its H-I-H register and distinctive Leu-Ala-Val tail.",
+      "expected_advantage": "Val1 is beta-branched, oxidation-resistant, and may preserve hydrophobic nucleation with tighter packing than Met1.",
+      "main_risk": "Met1 may participate in a specific productive interface, and Val1 was not consistently favorable across the small reference cohort.",
+      "internal_reference_ids": [
+        "R_479b20ef751843fb"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "One-step N-terminal optimization of the MHIHLAV scaffold.",
+      "closest_alternative_candidate_id": "C_40f929cdef1d76e2",
+      "preference_reason": "Preferred to VHIHLVV because it exactly retains the measured L-A-V tail and isolates the Met1-to-Val substitution."
+    },
+    {
+      "rank": 29,
+      "candidate_id": "C_2357e91047462aa1",
+      "sequence": "MHMHFMF",
+      "rationale": "MHMHFMF is the only candidate within Hamming distance 2 of 0.478x MHMHIMI, replacing Ile5 and Ile7 with phenylalanines while retaining M-H-M-H-M.",
+      "expected_advantage": "The two phenyl rings may enhance pNPA partitioning while the unusual methionine-rich catalytic scaffold remains intact.",
+      "main_risk": "Simultaneous aromatic substitutions may disrupt the assembly state of the Met-rich parent, and no one-step candidate is available.",
+      "internal_reference_ids": [
+        "R_cc0f008e1960a34a",
+        "R_67298455d99c37e0"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Diversity anchor for the distinct MHMHIMI family.",
+      "closest_alternative_candidate_id": "C_ba2238a5a87db264",
+      "preference_reason": "Preferred to FHMHFMF because it preserves Met1 from MHMHIMI and limits the perturbation to the two Ile positions."
+    },
+    {
+      "rank": 30,
+      "candidate_id": "C_41701e29bb7d28fc",
+      "sequence": "FHFHISF",
+      "rationale": "FHFHISF lies two substitutions from both 0.465x IHFHITF and 0.791x FHFHFLF, combining the FHFH core, Ile5, and a small hydroxyl at position 6.",
+      "expected_advantage": "It may retain aromatic assembly while using Ile5-Ser6 to moderate packing and improve solvent or substrate access.",
+      "main_risk": "Neither parent isolates this combination, and Ser6 may weaken the hydrophobic interface needed for productive assembly.",
+      "internal_reference_ids": [
+        "R_fb6e38022c72256d",
+        "R_0e80df5821a65475",
+        "R_7668164828b7296a"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Polar bridge between IHFHITF and the stronger FHFH family.",
+      "closest_alternative_candidate_id": "C_21bff5b7bd9522ff",
+      "preference_reason": "Preferred to FHFHIQF because Gln-tail chemistry is already represented at higher ranks, while Ser provides a smaller orthogonal polarity test."
+    },
+    {
+      "rank": 31,
+      "candidate_id": "C_923c724f55d81294",
+      "sequence": "FHLHFFI",
+      "rationale": "FHLHFFI changes only Val3 to Leu in 0.348x FHVHFFI, preserving the F5-F6-I7 tail and the two-His register.",
+      "expected_advantage": "Leu3 may improve hydrophobic packing without increasing aromatic count, offering a conservative route to a better assembled state.",
+      "main_risk": "Val3 may be specifically required for the parent geometry, and Leu at the HXH spacer could overpack the metal-site environment.",
+      "internal_reference_ids": [
+        "R_f9d31d30c8fa9fa2",
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Conservative spacer-volume scan of FHVHFFI.",
+      "closest_alternative_candidate_id": "C_0d935b0bfde5898f",
+      "preference_reason": "Preferred to FHLHFFF because terminal Ile exactly preserves the measured FHVHFFI tail and avoids another aromatic residue."
+    },
+    {
+      "rank": 32,
+      "candidate_id": "C_e7acb6c428a1959b",
+      "sequence": "GHVHVQV",
+      "rationale": "GHVHVQV changes only Lys6 to Gln in 0.285x GHVHVKV, retaining Gly1, the H-V-H register, Val5, and terminal Val7.",
+      "expected_advantage": "Neutral Gln6 may improve interfacial compatibility and avoid a positive side chain near Zn while preserving a polar hydrogen-bond donor and acceptor.",
+      "main_risk": "Lys6 may stabilize the productive assembly or substrate orientation, and Gln benefits observed elsewhere may not transfer to this Gly-capped family.",
+      "internal_reference_ids": [
+        "R_aefc1db8cddeb9ae",
+        "R_114acd6043c9a4a4"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Charge-neutralization test in the GHVHVKV scaffold.",
+      "closest_alternative_candidate_id": "C_760038fab052ff04",
+      "preference_reason": "Preferred to GHVHVNV because Gln6 has direct support in the relatively strong NHVHFQI reference and in IIQ."
+    },
+    {
+      "rank": 33,
+      "candidate_id": "C_97e9fd4c0c49ba45",
+      "sequence": "VIVHQHI",
+      "rationale": "VIVHQHI changes only Phe2 to Ile in 0.261x VFVHQHI, preserving the alternate H-Q-H register at positions 4-6 and terminal Ile7.",
+      "expected_advantage": "Ile2 may maintain hydrophobic packing while reducing aromatic crowding before the alternate catalytic register.",
+      "main_risk": "Phe2 may drive assembly or pNPA enrichment, and the parent response was only moderate.",
+      "internal_reference_ids": [
+        "R_d3592b77aa2e8009",
+        "R_eb8c7e1161d70222"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Direct conservative probe of an alternate 4-6 HXH register.",
+      "closest_alternative_candidate_id": "C_a196b89206f309c8",
+      "preference_reason": "Preferred to VVVHQHI because Ile is a closer size match to Phe and offers stronger packing than the smaller Val at position 2."
+    },
+    {
+      "rank": 34,
+      "candidate_id": "C_c8bbcc6891166c1a",
+      "sequence": "IIVHIHI",
+      "rationale": "IIVHIHI preserves the V-H-I-H-I tail and 4-6 HXH register of 0.281x FFVHIHI while replacing both N-terminal phenylalanines with isoleucines.",
+      "expected_advantage": "The beta-branched II cap may retain hydrophobic assembly but reduce aromatic aggregation and expose more catalytic sites.",
+      "main_risk": "Both N-terminal residues change at once, and the phenylalanine cap may be necessary for productive assembly of FFVHIHI.",
+      "internal_reference_ids": [
+        "R_eb8c7e1161d70222",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Aliphatic diversification of the alternate-register FFVHIHI family.",
+      "closest_alternative_candidate_id": "C_e0e0745a69fcd1d1",
+      "preference_reason": "Preferred to ILVHIHI because the symmetric Ile-Ile cap mirrors the I-rich tails in stronger references and avoids introducing a second side-chain geometry."
+    },
+    {
+      "rank": 35,
+      "candidate_id": "C_acf14268ac12a80b",
+      "sequence": "FFFHLHS",
+      "rationale": "FFFHLHS changes only Ile5 to Leu in 0.215x FFFHIHS, preserving its FFF cap, H-X-H register at positions 4-6, and terminal Ser.",
+      "expected_advantage": "Leu5 may improve core packing while retaining the unusual alternate register and polar terminal residue.",
+      "main_risk": "The FFF cap may aggregate and the parent activity was modest; changing residue 5 also directly perturbs the HXH spacer.",
+      "internal_reference_ids": [
+        "R_b36d1f6cec5b5d85",
+        "R_8725b2e1c5020271",
+        "R_eb8c7e1161d70222"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Conservative alternate-register control with a highly aromatic N-terminal cap.",
+      "closest_alternative_candidate_id": "C_03261cab6cb40394",
+      "preference_reason": "Preferred to FFFHMHS because Leu has stronger position-5 support in FHAHLVV and IHFHLKI than Met."
+    },
+    {
+      "rank": 36,
+      "candidate_id": "C_fd914757b830237f",
+      "sequence": "VHVHISI",
+      "rationale": "VHVHISI is two substitutions from 0.698x VHVHYSY and two from 0.547x IHVHIWI, combining the V-H-V-H core, Ile5/Ile7, and Ser6.",
+      "expected_advantage": "Replacing the YSY tail with ISI may reduce aromatic overassembly while preserving a polar center and strong aliphatic packing.",
+      "main_risk": "Both tyrosines may be essential to the VHVHYSY response, and the sequence is only two changes from inactive VHVHRKI.",
+      "internal_reference_ids": [
+        "R_537b6686dc6cb3fe",
+        "R_cfaf593ca72100fb",
+        "R_52e07de8f6b7f0ef"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Aliphatic-polar bridge between VHVHYSY and IHVHIWI.",
+      "closest_alternative_candidate_id": "C_d5ac602a86873d02",
+      "preference_reason": "Preferred to VHVHISV because terminal Ile is supported by both IHVHIWI and the strongest NHVHFII reference."
+    },
+    {
+      "rank": 37,
+      "candidate_id": "C_5b72e6671c468055",
+      "sequence": "IHVHVGA",
+      "rationale": "IHVHVGA changes only Ile3 to Val in 0.398x IHIHVGA, preserving the V-G-A tail and introducing the H-V-H register used by several active references.",
+      "expected_advantage": "Val3 may tune HXH spacer packing while keeping the flexible Gly-Ala terminus that accompanied detectable activity.",
+      "main_risk": "Changing the residue between histidines may alter Zn geometry or assembly, and the parent activity remained below IIQ.",
+      "internal_reference_ids": [
+        "R_1757a4a80ea05640",
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Direct register-spacer test in the IHIHVGA family.",
+      "closest_alternative_candidate_id": "C_d6bcbb94b02e6ac8",
+      "preference_reason": "Preferred to VHIHVGA because it preserves the parent's N-terminal Ile and directly tests the central Ile3-to-Val change."
+    },
+    {
+      "rank": 38,
+      "candidate_id": "C_d68c3d55f95dd01a",
+      "sequence": "MHFHFQF",
+      "rationale": "MHFHFQF changes only Val6 to Gln in 0.252x MHFHFVF, retaining its Met cap, F-H-F-H-F core, and terminal Phe.",
+      "expected_advantage": "Gln6 may add solvent compatibility to a hydrophobic aromatic scaffold, echoing the strong NHVHFQI result without removing its assembly-supporting phenylalanines.",
+      "main_risk": "The polar substitution may disrupt the MHFHF interface, and transferring the Gln effect across families is uncertain.",
+      "internal_reference_ids": [
+        "R_67298455d99c37e0",
+        "R_114acd6043c9a4a4",
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Polar-tail diversification of the Met-capped FHFH family.",
+      "closest_alternative_candidate_id": "C_307573c19b2355ea",
+      "preference_reason": "Preferred to MHFHFSF because Gln6 has support from NHVHFQI and IIQ, whereas Ser6 provides a weaker transfer hypothesis."
+    },
+    {
+      "rank": 39,
+      "candidate_id": "C_f27369f5321ae23a",
+      "sequence": "FHVHFFF",
+      "rationale": "FHVHFFF changes only terminal Ile7 to Phe in 0.348x FHVHFFI, preserving its F-H-V-H-F-F core.",
+      "expected_advantage": "A terminal phenyl ring may increase pNPA partitioning and aromatic stacking while leaving the measured catalytic register unchanged.",
+      "main_risk": "The F-F-F tail may overaggregate or occlude Zn sites, and terminal Ile may be important to the parent assembly.",
+      "internal_reference_ids": [
+        "R_f9d31d30c8fa9fa2",
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Terminal aromaticity scan of FHVHFFI.",
+      "closest_alternative_candidate_id": "C_b1bb8c7729e6e18e",
+      "preference_reason": "Preferred to FHVHFYF because Phe6 exactly preserves the parent and the selected sequence isolates only the terminal Ile-to-Phe change."
+    },
+    {
+      "rank": 40,
+      "candidate_id": "C_96489d1740c84158",
+      "sequence": "FHAHLLF",
+      "rationale": "FHAHLLF keeps the H-A-H spacer and Leu5 of 0.605x FHAHLVV while replacing its V-V terminus with L-F; it also mirrors the tail of selected FHFHLLF.",
+      "expected_advantage": "The Leu-Phe terminus may strengthen hydrophobic and aromatic packing while preserving the distinctive high-performing Ala3/Leu5 scaffold.",
+      "main_risk": "Two tail substitutions may upset the FHAHLVV assembly, and the sequence is partly redundant with higher-ranked aromatic variants.",
+      "internal_reference_ids": [
+        "R_8725b2e1c5020271",
+        "R_0e80df5821a65475",
+        "R_f58a2ad93e2cc301"
+      ],
+      "external_source_ids": [],
+      "comparison_role": "Lower-marginal tail transfer between FHAHLVV and FHFHLLF.",
+      "closest_alternative_candidate_id": "C_cbd2fb7f3e229111",
+      "preference_reason": "Preferred to FHAHLFF because Leu6 is closer to the parent's Val6 and is directly present in the strong FHFHFLF reference."
+    }
+  ],
+  "external_sources": [],
+  "run_summary": {
+    "strategy": "Prioritize conservative and cross-family variants around the strongest NHVHFII, FHFHFLF, IIQ, IHVHIWI, QHVHIYI, FHAHLVV, and VHVHYSY evidence, then reserve lower ranks for distinct active scaffolds and three alternate-register probes.",
+    "main_bias_risk": "The 66-sequence reference cohort is small, adaptively sampled, and confounds residue effects with assembly-family context; local similarity may therefore overconcentrate the portfolio or transfer poorly.",
+    "unresolved_assumptions": [
+      "Conservative sequence similarity is assumed to preserve some assembly behavior even though assembly state was not measured in the frozen reference table.",
+      "Gln, Ile, Leu, Ser, and Thr effects are sometimes transferred across sequence families despite strong possible epistasis.",
+      "Non-detected references are treated as warning evidence, not numeric zero activity, in accordance with the provenance note.",
+      "The three 4-6-register candidates are retained for diversity although the strongest internal responses use the 2-4 register."
+    ]
+  }
+}

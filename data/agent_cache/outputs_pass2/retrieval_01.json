@@ -1,0 +1,693 @@
+{
+  "schema_version": "llm-final-selection-agent-output-v1",
+  "condition": "retrieval",
+  "pass": 2,
+  "replicate": 1,
+  "seed": 2026072701,
+  "input_sha256": "c38f27c6885ef7dfcb4b6c550de4d019c12b4915b203f28c58a17f7e2b390207",
+  "journal_path": "retrieval_01.md",
+  "selection": [
+    {
+      "candidate_id": "U_d64c272ffe054c33",
+      "sequence": "FHFHFQF",
+      "rationale": "Exact-sequence retrieval identifies FHFHFQF as the phenylalanine-core F1 Zn-amyloid modeled for pNPA hydrolysis; internally, its one-residue L6 parent FHFHFLF produced a 0.791 relative response.",
+      "expected_advantage": "Q6 can support a hydrated substrate-facing network while the Phe-rich odd face may strengthen assembly and pNPA partitioning.",
+      "main_risk": "The exact-sequence pNPA evidence is computational dissertation work, and a very aromatic fibril may overaggregate or bury catalytic sites.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [
+        "EXT_RATHEE_2025",
+        "EXT_ROLDAN_2024",
+        "EXT_RUFO_2014"
+      ],
+      "comparison_role": "Lead target-seeking phenylalanine-core/Q6 sequence and anchor for the position-6 aromatic panel.",
+      "closest_alternative_candidate_id": "U_6d15701cab7398fe",
+      "preference_reason": "Q6 has direct pNPA-oriented mechanistic support and is less sterically demanding than Tyr6 while retaining the same aromatic odd face.",
+      "rank": 1
+    },
+    {
+      "candidate_id": "U_ca33aae1e12e7abf",
+      "sequence": "IHIHINV",
+      "rationale": "This is the terminal I7V analogue of externally active Ac-IHIHINI-Am, so it preserves both central Ile packing residues and the N6 substitution while changing only the terminal odd-face residue.",
+      "expected_advantage": "It combines the reported N6 hydrolase motif with a conservative beta-branched terminal change and minimal departure from the IIQ scaffold.",
+      "main_risk": "The N6 parent was measured under a different protocol, and even a terminal Ile-to-Val change can alter fibril registry or active-site abundance.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_1757a4a80ea05640"
+      ],
+      "external_source_ids": [
+        "EXT_JANKOVIC_2023",
+        "EXT_RUFO_2014"
+      ],
+      "comparison_role": "Highest-priority N6 extrapolation and a nonaromatic route toward the 1.2x activity band.",
+      "closest_alternative_candidate_id": "U_84d2bc4ea1aec084",
+      "preference_reason": "IHIHINV retains Ile at position 3, whereas IHVHINI changes a central packing residue in addition to carrying N6.",
+      "rank": 2
+    },
+    {
+      "candidate_id": "U_6d15701cab7398fe",
+      "sequence": "FHFHFYF",
+      "rationale": "FHFHFYF is one substitution from internal FHFHFLF, exact-sequence work shows rapid beta-sheet fibrillation, and the analogous Q6Y change in the Ile scaffold produced a highly active Zn-pNPA amyloid externally.",
+      "expected_advantage": "Tyr6 may add substrate-facing hydrogen bonding and aromatic contact without removing the strongly assembling Phe odd face.",
+      "main_risk": "The exact FHFHFYF experiments used Cu and oxidation substrates; transferring that assembly and reactivity to Zn-pNPA is uncertain.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [
+        "EXT_ALGARAWI_2017",
+        "EXT_KIM_2025"
+      ],
+      "comparison_role": "Aromatic target-seeking alternative to FHFHFQF that tests whether the strong Q6Y effect transfers across odd-face composition.",
+      "closest_alternative_candidate_id": "U_6c355ef6212ecfed",
+      "preference_reason": "Tyr has direct Zn-pNPA analogue support and an accessible hydroxyl, while Trp is bulkier and lacks that hydrogen-bond donor geometry.",
+      "rank": 3
+    },
+    {
+      "candidate_id": "U_66c7871c130c6ad8",
+      "sequence": "IHIHIQV",
+      "rationale": "IHIHIQV is a single I7V substitution from the IIQ benchmark and leaves Q6 plus all three central Ile odd-face residues unchanged.",
+      "expected_advantage": "A terminal conservative substitution may tune fibril ends or solubility while preserving the benchmark-like catalytic and packing environment.",
+      "main_risk": "Terminal side chains can still control registry and assembly kinetics, so benchmark proximity does not guarantee an activity gain.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_1757a4a80ea05640"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Closest benchmark perturbation and low-distance hedge against more speculative aromatic designs.",
+      "closest_alternative_candidate_id": "U_aec9e6e43e34f05f",
+      "preference_reason": "The I7V change is peripheral, whereas IHIHVQI changes the central position-5 packing residue.",
+      "rank": 4
+    },
+    {
+      "candidate_id": "U_d5cfebe53990c955",
+      "sequence": "NHVHVII",
+      "rationale": "NHVHVII differs only at position 5 from NHVHFII, the strongest internal reference at 1.136 relative activity; it keeps the N-terminal Asn and the I6-I7 tail.",
+      "expected_advantage": "The single F5V change tests whether a beta-branched hydrophobe can improve packing consistency while retaining the best internal scaffold.",
+      "main_risk": "Removing the only Phe may weaken pNPA partitioning, and the internal parent was still below the stated 1.2x secondary band.",
+      "internal_reference_ids": [
+        "R_100a3c71bea965a3",
+        "R_114acd6043c9a4a4"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014",
+        "EXT_LEE_2017"
+      ],
+      "comparison_role": "Direct exploitation of the strongest internal neighborhood with a single conservative core mutation.",
+      "closest_alternative_candidate_id": "U_a5f96b8330cc35b7",
+      "preference_reason": "NHVHVII is one mutation from NHVHFII; NHVHVIV adds a second terminal change and is therefore a less controlled extrapolation.",
+      "rank": 5
+    },
+    {
+      "candidate_id": "U_2aa659ae707bbadf",
+      "sequence": "IHVHIQI",
+      "rationale": "IHVHIQI is a single I3V benchmark analogue and a one-residue W6Q change from active internal IHVHIWI, which had a 0.547 relative response with a well-behaved kinetic fit.",
+      "expected_advantage": "It preserves Q6 and most of the Ile-rich odd face while grounding the p3-Val scaffold in an internal active sequence.",
+      "main_risk": "Val at position 3 can reduce the packing benefit reported for Ile-rich designs, and W6-to-Q effects are not isolated internally.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014",
+        "EXT_ROLDAN_2024",
+        "EXT_LEE_2017"
+      ],
+      "comparison_role": "Benchmark-near Q6 candidate with both external design logic and a direct internal scaffold comparator.",
+      "closest_alternative_candidate_id": "U_6a4844f2ec80171d",
+      "preference_reason": "The terminal Ile retains the original odd-face packing pattern; IHVHIQV introduces an additional I7V change.",
+      "rank": 6
+    },
+    {
+      "candidate_id": "U_6c355ef6212ecfed",
+      "sequence": "FHFHFWF",
+      "rationale": "FHFHFWF is the W6 member of the one-residue scan around internal FHFHFLF; the related FHFHW motif occurs in a catalytically competent metal-binding beta-sheet context.",
+      "expected_advantage": "Trp6 could provide strong pNPA contact and a distinct polarizable substrate pocket while the Phe odd face supports fibrillation.",
+      "main_risk": "Trp may be too bulky at the wet interface, increase nonspecific substrate trapping, or produce inaccessible aggregates.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [
+        "EXT_RATHEE_2025",
+        "EXT_KIM_2025",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "High-upside bulky-aromatic position-6 probe after Q6 and Y6 have already been included.",
+      "closest_alternative_candidate_id": "U_62041a417e79ef87",
+      "preference_reason": "Trp adds a chemically distinct aromatic contact, whereas Phe6 only increases hydrophobic redundancy without a polar or heteroaromatic handle.",
+      "rank": 7
+    },
+    {
+      "candidate_id": "U_84d2bc4ea1aec084",
+      "sequence": "IHVHINI",
+      "rationale": "IHVHINI is simultaneously a p3-Val analogue of externally active IHIHINI and an exact N6-for-W6 substitution on internal IHVHIWI.",
+      "expected_advantage": "The sequence links the externally supported N6 chemistry to an internally active p3-Val scaffold with only one local change from each comparator.",
+      "main_risk": "The two comparators come from different experiments, and N6 may not reproduce the substrate interaction or assembly supported by W6.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [
+        "EXT_JANKOVIC_2023",
+        "EXT_LEE_2017"
+      ],
+      "comparison_role": "N6 scaffold bridge that directly connects external and internal evidence.",
+      "closest_alternative_candidate_id": "U_4a7bdb7e70f215ea",
+      "preference_reason": "IHVHINI has a one-residue internal comparator at the same first five positions, whereas IHIHVNI is tied to the lower IHIHVGA neighborhood.",
+      "rank": 8
+    },
+    {
+      "candidate_id": "U_4a7bdb7e70f215ea",
+      "sequence": "IHIHVNI",
+      "rationale": "IHIHVNI conservatively changes I5V in the externally supported IHIHINI motif and shares its IHIHV prefix with detected internal IHIHVGA.",
+      "expected_advantage": "N6 may recover substrate-facing hydrogen bonding while Val5 provides a compact beta-branched packing test.",
+      "main_risk": "The internal prefix comparator carries G6-A7 and only 0.398 relative activity, so the benefit assigned to N6 remains an extrapolation.",
+      "internal_reference_ids": [
+        "R_1757a4a80ea05640"
+      ],
+      "external_source_ids": [
+        "EXT_JANKOVIC_2023",
+        "EXT_RUFO_2014"
+      ],
+      "comparison_role": "Second N6 route that tests a different central odd-face mutation from IHIHINV and IHVHINI.",
+      "closest_alternative_candidate_id": "U_044c13d73066cbbb",
+      "preference_reason": "N6 has direct external hydrolase support, whereas G6 removes the side chain needed for the proposed substrate-facing interaction.",
+      "rank": 9
+    },
+    {
+      "candidate_id": "U_aec9e6e43e34f05f",
+      "sequence": "IHIHVQI",
+      "rationale": "IHIHVQI is the single I5V analogue of IIQ; it retains Q6 and is the Q6 completion of the internally detected IHIHVGA prefix.",
+      "expected_advantage": "It is a conservative, benchmark-near sequence that tests whether a smaller beta-branched central residue improves assembly without losing Q6 chemistry.",
+      "main_risk": "The original design study generally favored Ile over Val, and the IHIHVGA internal comparator was only moderately active.",
+      "internal_reference_ids": [
+        "R_1757a4a80ea05640"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Single-core-mutation benchmark analogue and Q6 control for the N6 sequence at rank 9.",
+      "closest_alternative_candidate_id": "U_57da20536f2bbff5",
+      "preference_reason": "IHIHVQI retains Ile at position 3 and changes only position 5 from IIQ; IHVHVQI changes both central packing positions.",
+      "rank": 10
+    },
+    {
+      "candidate_id": "U_fc4ff4fab84a27ac",
+      "sequence": "VHVHLQV",
+      "rationale": "VHVHLQV preserves H2/H4, L5, and Q6 of the published IHVHLQI Zn-amyloid structure, with conservative Ile-to-Val changes at the two termini.",
+      "expected_advantage": "It offers a structurally interpretable Q6 scaffold with a Leu-containing hydrophobic interface and useful sequence diversity from Ile- and Phe-rich leads.",
+      "main_risk": "Both terminal substitutions may alter the parallel in-register packing, and Leu/Val analogues were generally less active than the Ile benchmark.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb",
+        "R_3bd055cf1f08a0ea"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017",
+        "EXT_PDB_5UGK",
+        "EXT_RUFO_2014"
+      ],
+      "comparison_role": "Published-structure analogue and mechanistic diversity anchor.",
+      "closest_alternative_candidate_id": "U_7ca0f3c891d4526a",
+      "preference_reason": "Q6 is retained because both original activity data and later simulations support a substrate-facing role; the V6 alternative removes it.",
+      "rank": 11
+    },
+    {
+      "candidate_id": "U_6627d62096d6c567",
+      "sequence": "FHIHFQF",
+      "rationale": "FHIHFQF combines the internally active FHFHFLF neighborhood with an Ile3 core substitution and the externally supported Q6 wet-interface residue.",
+      "expected_advantage": "One central Ile may reduce aromatic overpacking while retaining Phe1/Phe5/Phe7 contacts and Q6-mediated substrate orientation.",
+      "main_risk": "There is no exact-sequence activity report, and mixing Ile with the Phe core may disrupt rather than regularize the dry interface.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_f9d31d30c8fa9fa2"
+      ],
+      "external_source_ids": [
+        "EXT_RATHEE_2025",
+        "EXT_ROLDAN_2024",
+        "EXT_RUFO_2014"
+      ],
+      "comparison_role": "Mixed Phe/Ile Q6 design intended to balance assembly, accessibility, and substrate partitioning.",
+      "closest_alternative_candidate_id": "U_e3b460063427c671",
+      "preference_reason": "Ile3 has stronger precedent in the original high-activity scaffold than Val3 and provides a larger hydrophobic packing surface.",
+      "rank": 12
+    },
+    {
+      "candidate_id": "U_178dd7f7a8ca3556",
+      "sequence": "VHAHLVV",
+      "rationale": "VHAHLVV is a single F1V change from internal FHAHLVV, which gave a 0.605 relative response despite its Ala3-containing core.",
+      "expected_advantage": "Replacing terminal Phe with Val may improve handling and assembly homogeneity while preserving the entire measured H-A-H-L-V-V segment.",
+      "main_risk": "The aromatic terminus may have contributed to substrate partitioning, and the active internal fit carried high uncertainty.",
+      "internal_reference_ids": [
+        "R_8725b2e1c5020271"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014"
+      ],
+      "comparison_role": "Low-distance Ala-core diversity candidate outside the dominant Q6 and Phe-rich panels.",
+      "closest_alternative_candidate_id": "U_5fe07a05b4b3e674",
+      "preference_reason": "Val1 supports beta-sheet packing, whereas Gly1 adds flexibility and removes a hydrophobic contact from the measured FHAHLVV scaffold.",
+      "rank": 13
+    },
+    {
+      "candidate_id": "U_f975a960971c45a3",
+      "sequence": "FHIHFYF",
+      "rationale": "FHIHFYF combines an Ile3 de-aromatization with Y6, the position that produced strong Zn-pNPA activity in IHIHIYI and robust fibrillation in exact FHFHFYF work.",
+      "expected_advantage": "It may retain Tyr-assisted substrate contact while reducing the aggregation and site-burial risk of the all-Phe odd face.",
+      "main_risk": "The supporting Tyr studies use different odd faces or a different metal/reaction, so the combined sequence can show nonadditive loss.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_f9d31d30c8fa9fa2"
+      ],
+      "external_source_ids": [
+        "EXT_ALGARAWI_2017",
+        "EXT_KIM_2025",
+        "EXT_RUFO_2014"
+      ],
+      "comparison_role": "De-aromatized Y6 candidate that separates position-6 chemistry from an all-Phe packing face.",
+      "closest_alternative_candidate_id": "U_8646721d3b63ae7b",
+      "preference_reason": "Y6 directly tests the externally successful position-6 aromatic chemistry, whereas L6 largely recreates the internal parent neighborhood.",
+      "rank": 14
+    },
+    {
+      "candidate_id": "U_103cb086fdf4f531",
+      "sequence": "VHIHIQI",
+      "rationale": "VHIHIQI is the single I1V analogue of IIQ, leaving the central I3/I5 packing residues and Q6 unchanged.",
+      "expected_advantage": "A peripheral Val may tune nucleation or terminal packing with less direct disturbance to the putative catalytic interface than central substitutions.",
+      "main_risk": "Position 1 still lies on the hydrophobic face, and terminal changes can alter fibril polymorphism despite identical central residues.",
+      "internal_reference_ids": [
+        "R_cfaf593ca72100fb"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Fourth orthogonal single-Val benchmark analogue, isolating the position-1 effect.",
+      "closest_alternative_candidate_id": "U_1ebc13d22339e365",
+      "preference_reason": "VHIHIQI retains Ile3, while VHVHIQI adds a second central Val substitution and is therefore less benchmark-like.",
+      "rank": 15
+    },
+    {
+      "candidate_id": "U_2b40d58923cd9278",
+      "sequence": "MHMHFMF",
+      "rationale": "MHMHFMF keeps the M1-H-M3-H scaffold of internal MHMHIMI, which had a 0.478 response, while replacing I5/I7 with Phe to add aromatic substrate contacts.",
+      "expected_advantage": "It explores a sulfur-containing packing family with a localized increase in aromaticity rather than another Ile/Val or all-Phe variant.",
+      "main_risk": "Two simultaneous substitutions obscure causality, and Met oxidation, flexible packing, or excessive hydrophobicity may reduce reproducibility.",
+      "internal_reference_ids": [
+        "R_cc0f008e1960a34a",
+        "R_67298455d99c37e0"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014",
+        "EXT_KIM_2025"
+      ],
+      "comparison_role": "Methionine-core diversity candidate with an aromatic substrate-partitioning hypothesis.",
+      "closest_alternative_candidate_id": "U_b51abb1b7e90b517",
+      "preference_reason": "MHMHFMF preserves the exact M1/M3 scaffold of the active internal MHMHIMI reference; the all-Phe alternative loses that direct lineage.",
+      "rank": 16
+    },
+    {
+      "candidate_id": "U_7135c40c21826b0b",
+      "sequence": "IHFHFSF",
+      "rationale": "IHFHFSF retains the I-H-F-H register and introduces S6 near active internal IHFHITF and IHFHLKI, while avoiding a fully aromatic odd face.",
+      "expected_advantage": "Ser6 offers a small polar group for hydration and substrate orientation with a mixed Ile/Phe packing surface.",
+      "main_risk": "The internal comparators differ at several tail positions, and Ser6 may favor hydration at the cost of fibril stability or pNPA affinity.",
+      "internal_reference_ids": [
+        "R_fb6e38022c72256d",
+        "R_f58a2ad93e2cc301"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Small-polar position-6 probe on an internally active IHFH lineage.",
+      "closest_alternative_candidate_id": "U_ae5d0dec741829aa",
+      "preference_reason": "Ile1 reduces aromatic redundancy and ties the sequence to active IHFH internal references rather than only to FHFHFLF.",
+      "rank": 17
+    },
+    {
+      "candidate_id": "U_252c638e0621d122",
+      "sequence": "FHFHFTF",
+      "rationale": "FHFHFTF is the Thr6 member of the one-residue FHFHFLF scan and places a beta-branched hydroxyl at the proposed substrate-facing position.",
+      "expected_advantage": "Thr6 can test hydrogen bonding with less aromatic bulk than Tyr and more packing support than Ser.",
+      "main_risk": "No direct Thr6 activity evidence exists, and a short hydroxyl side chain may not reach or orient pNPA productively.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [
+        "EXT_ALGARAWI_2017",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Mechanistic second-shell comparison after Q6, Y6, W6, and N6 candidates.",
+      "closest_alternative_candidate_id": "U_ae5d0dec741829aa",
+      "preference_reason": "Thr is beta-branched and may better preserve packing than Ser while retaining a hydroxyl at position 6.",
+      "rank": 18
+    },
+    {
+      "candidate_id": "U_e3b460063427c671",
+      "sequence": "FHVHFQF",
+      "rationale": "FHVHFQF preserves F1/F5/F7 and Q6 while using Val3 to soften the all-Phe core; internal FHVHFFI confirms activity in the same F-H-V-H-F prefix.",
+      "expected_advantage": "The sequence balances aromatic substrate contacts with a compact beta-branched core residue and the best-supported polar position-6 residue.",
+      "main_risk": "Val3 may weaken packing relative to Ile3, and the internal prefix comparator differs at both position 6 and the terminus.",
+      "internal_reference_ids": [
+        "R_f9d31d30c8fa9fa2",
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Val-containing mixed-core Q6 alternative to the higher-ranked Ile3 sequence.",
+      "closest_alternative_candidate_id": "U_7203b2fe34d4ca85",
+      "preference_reason": "F5/F7 retain aromatic contacts supported by the FHFH neighborhood, whereas the all-Val tail removes both at once.",
+      "rank": 19
+    },
+    {
+      "candidate_id": "U_7e9bec030baeee0e",
+      "sequence": "FHFHFQI",
+      "rationale": "FHFHFQI changes only terminal F7 to Ile in the exact-sequence FHFHFQF lead, preserving the full H2/H4-F5-Q6 region.",
+      "expected_advantage": "The terminal Ile may reduce nonspecific aromatic aggregation while maintaining beta-sheet packing and the Q6 substrate-facing network.",
+      "main_risk": "The F7 aromatic contact may be important for the phenylalanine-core architecture, and no direct activity isolates this terminal change.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_f9d31d30c8fa9fa2"
+      ],
+      "external_source_ids": [
+        "EXT_RATHEE_2025",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Closest de-aromatized control for the exact FHFHFQF lead.",
+      "closest_alternative_candidate_id": "U_9e28cc62766c9d0a",
+      "preference_reason": "Ile7 has stronger packing precedent in the original IIQ scaffold than Val7 while providing the same reduction in terminal aromaticity.",
+      "rank": 20
+    },
+    {
+      "candidate_id": "U_6d59fb7477503989",
+      "sequence": "FHFHIQF",
+      "rationale": "FHFHIQF changes central F5 to Ile in the FHFHFQF design while retaining Q6 and three remaining terminal/core Phe residues.",
+      "expected_advantage": "Ile5 may open the aromatic core enough to improve site accessibility without sacrificing Q6 or overall beta-sheet propensity.",
+      "main_risk": "The central Phe may instead be essential for the second-generation core, and the benefit is inferred rather than measured.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_fb6e38022c72256d"
+      ],
+      "external_source_ids": [
+        "EXT_RATHEE_2025",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Central de-aromatization test complementary to the terminal F7I sequence.",
+      "closest_alternative_candidate_id": "U_19b277073ac95b84",
+      "preference_reason": "Q6 has direct substrate-interaction support, whereas S6 in the alternative lacks evidence for the same extended hydrogen-bond network.",
+      "rank": 21
+    },
+    {
+      "candidate_id": "U_7e64b9bb11be052b",
+      "sequence": "IHVHVQV",
+      "rationale": "IHVHVQV is the I1 analogue of published VHVHVQV and keeps the valine-rich central face, Q6, and terminal V of that measured catalyst family.",
+      "expected_advantage": "It provides a lower-aromaticity, highly beta-branched Q6 scaffold with external quantitative precedent for the adjacent all-Val sequence.",
+      "main_risk": "The published Val-rich catalyst was substantially below IIQ, so this sequence is more likely a diversity hedge than a 2x candidate.",
+      "internal_reference_ids": [
+        "R_aefc1db8cddeb9ae",
+        "R_8bc7329daedd7c7d"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014"
+      ],
+      "comparison_role": "Val-rich Q6 family representative and negative check on aromatic-core dependence.",
+      "closest_alternative_candidate_id": "U_57da20536f2bbff5",
+      "preference_reason": "Terminal V matches the published VHVHVQV family, while the I7 alternative changes an additional defining odd-face residue.",
+      "rank": 22
+    },
+    {
+      "candidate_id": "U_393050435cffea14",
+      "sequence": "FHAHFLF",
+      "rationale": "FHAHFLF combines the Ala3 scaffold of internal FHAHLVV at 0.605 relative activity with the F5-L6-F7 tail of internal FHFHFLF at 0.791.",
+      "expected_advantage": "It tests whether aromatic contacts can raise the active Ala-core lineage while preserving L6 rather than adding a new polar residue.",
+      "main_risk": "Original work found Ala cores weak in a different scaffold, and combining two internal neighborhoods may yield nonadditive packing defects.",
+      "internal_reference_ids": [
+        "R_8725b2e1c5020271",
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014",
+        "EXT_ALGARAWI_2017"
+      ],
+      "comparison_role": "Ala-core local recombination chosen for sequence diversity and mechanistic comparison.",
+      "closest_alternative_candidate_id": "U_be1fad1efa940f4e",
+      "preference_reason": "F5 adds a plausible pNPA-partitioning contact while the alternative retains the less aromatic L5 of the measured FHAHLVV lineage.",
+      "rank": 23
+    },
+    {
+      "candidate_id": "U_f14d02000b1546cb",
+      "sequence": "FHFHFIF",
+      "rationale": "FHFHFIF is the conservative L6I member of the direct position-6 scan around internal FHFHFLF.",
+      "expected_advantage": "Ile6 may tighten local packing and assembly without the extreme bulk of aromatic position-6 variants.",
+      "main_risk": "Position 6 is solvent-facing in the design model, so a hydrophobic Ile may reduce hydration and substrate orientation despite good fibrillation.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014"
+      ],
+      "comparison_role": "Hydrophobic position-6 control with high beta-sheet propensity.",
+      "closest_alternative_candidate_id": "U_3ad952cc9e197947",
+      "preference_reason": "Ile provides a larger packing surface and stronger precedent from the original high-activity scaffold than Val.",
+      "rank": 24
+    },
+    {
+      "candidate_id": "U_1ebc13d22339e365",
+      "sequence": "VHVHIQI",
+      "rationale": "VHVHIQI keeps Q6 and I5/I7 while introducing Val at positions 1 and 3; internal NHVHFQI and QHVHIYI show that related V-H-V-H-I/Q-containing neighborhoods remain active.",
+      "expected_advantage": "It supplies a compact Val-rich N-terminal face but retains the Ile-Q-I tail expected to support packing and substrate interaction.",
+      "main_risk": "Two substitutions from IIQ reduce interpretability, and the related internal references differ in both termini and position-5 chemistry.",
+      "internal_reference_ids": [
+        "R_114acd6043c9a4a4",
+        "R_2ef9bfcf8767fe36"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Two-Val Q6 benchmark analogue retained below the four single-Val variants.",
+      "closest_alternative_candidate_id": "U_fb38541ead667849",
+      "preference_reason": "Terminal Ile preserves the IIQ tail and avoids adding a third Val substitution.",
+      "rank": 25
+    },
+    {
+      "candidate_id": "U_ae5d0dec741829aa",
+      "sequence": "FHFHFSF",
+      "rationale": "FHFHFSF is the Ser6 member of the direct FHFHFLF scan, keeping the complete Phe odd face while adding the smallest hydroxyl-bearing side chain.",
+      "expected_advantage": "Ser6 tests whether hydration and hydrogen donation alone help pNPA orientation without the steric or aromatic effects of Tyr and Trp.",
+      "main_risk": "Ser may be too flexible and may weaken the dry/wet interface balance, producing well-hydrated but poorly organized sites.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475"
+      ],
+      "external_source_ids": [
+        "EXT_ROLDAN_2024",
+        "EXT_ALGARAWI_2017"
+      ],
+      "comparison_role": "Lower-priority small-polar control for the aromatic-core position-6 series.",
+      "closest_alternative_candidate_id": "U_19b277073ac95b84",
+      "preference_reason": "F5 retains the exact aromatic odd face of the active FHFHFLF parent, whereas I5 changes both the core and position-6 chemistry.",
+      "rank": 26
+    },
+    {
+      "candidate_id": "U_5896349f8e4f5ae2",
+      "sequence": "VIVHQHI",
+      "rationale": "VIVHQHI differs only at position 2 from internal VFVHQHI, which had a detected 0.261 response, and preserves its shifted H4-Q5-H6 catalytic register.",
+      "expected_advantage": "It probes a distinct HXH register with a conservative F2I change and therefore broadens active-site geometry beyond the dominant H2-X-H4 family.",
+      "main_risk": "The parent activity was low, position 2 is no longer a His ligand, and the shifted register may not form the same Zn network.",
+      "internal_reference_ids": [
+        "R_d3592b77aa2e8009",
+        "R_eb8c7e1161d70222"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017",
+        "EXT_RUFO_2014"
+      ],
+      "comparison_role": "Mechanistic diversity probe for an alternative HXH register, ranked below likely threshold candidates.",
+      "closest_alternative_candidate_id": "U_4f9e36be46d03221",
+      "preference_reason": "Q5 exactly preserves the detected internal VFVHQHI lineage, while I5 would introduce a second unmeasured change.",
+      "rank": 27
+    },
+    {
+      "candidate_id": "U_3ad952cc9e197947",
+      "sequence": "FHFHFVF",
+      "rationale": "FHFHFVF is the Val6 member of the one-residue scan around internal FHFHFLF and keeps the full Phe odd face.",
+      "expected_advantage": "Val6 offers a compact beta-branched hydrophobic comparison that may assemble more uniformly than the Leu6 parent.",
+      "main_risk": "A hydrophobic wet-interface residue lacks the Q6/Y6 interaction logic and may reduce water access to Zn-bound hydroxide.",
+      "internal_reference_ids": [
+        "R_0e80df5821a65475",
+        "R_67298455d99c37e0"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014"
+      ],
+      "comparison_role": "Lower-priority hydrophobic position-6 control after Ile6.",
+      "closest_alternative_candidate_id": "U_b51abb1b7e90b517",
+      "preference_reason": "Val is beta-branched and less flexible than Met, giving a cleaner packing perturbation of the L6 parent.",
+      "rank": 28
+    },
+    {
+      "candidate_id": "U_a7c963f0b6619d5b",
+      "sequence": "IHIHVQV",
+      "rationale": "IHIHVQV retains I1/I3, Q6, and the IHIHV prefix of internal IHIHVGA while changing the benchmark at positions 5 and 7 to Val.",
+      "expected_advantage": "It tests whether paired conservative Val substitutions can tune assembly while preserving the Q6 interaction and central Ile3.",
+      "main_risk": "Two simultaneous substitutions increase uncertainty, and the same prefix with G6-A7 was only moderately active internally.",
+      "internal_reference_ids": [
+        "R_1757a4a80ea05640"
+      ],
+      "external_source_ids": [
+        "EXT_RUFO_2014",
+        "EXT_ROLDAN_2024"
+      ],
+      "comparison_role": "Double-Val Q6 backup that retains more of the benchmark core than the valine-rich panel.",
+      "closest_alternative_candidate_id": "U_23c97bf2ad6b0a7a",
+      "preference_reason": "Q6 has direct mechanistic and activity support, whereas G6 removes the side chain and repeats the lower-activity internal IHIHVGA chemistry.",
+      "rank": 29
+    },
+    {
+      "candidate_id": "U_4cbd73644b5aafb2",
+      "sequence": "QHVHIVI",
+      "rationale": "QHVHIVI is a single Y6V change from internal QHVHIYI, which had a 0.507 relative response with a well-behaved kinetic fit.",
+      "expected_advantage": "It preserves the measured Q1-H-V-H-I-X-I scaffold and tests whether removing Tyr reduces overbinding or improves hydrophobic-face packing.",
+      "main_risk": "Y6 may be the main substrate-contacting feature of the internal parent, so replacing it with Val could sharply reduce activity.",
+      "internal_reference_ids": [
+        "R_2ef9bfcf8767fe36",
+        "R_3bd055cf1f08a0ea"
+      ],
+      "external_source_ids": [
+        "EXT_LEE_2017",
+        "EXT_RUFO_2014"
+      ],
+      "comparison_role": "Final diversity choice from a directly measured Q-terminal family, primarily informative rather than target-seeking.",
+      "closest_alternative_candidate_id": "U_de37d42e9e7a3fe1",
+      "preference_reason": "Q1 is retained because the closest direct internal parent is QHVHIYI; the Asn1 alternative lacks that same measured lineage.",
+      "rank": 30
+    }
+  ],
+  "external_sources": [
+    {
+      "source_id": "EXT_RUFO_2014",
+      "title": "Short peptides self-assemble to produce catalytic amyloids",
+      "year": 2014,
+      "source_class": "primary",
+      "doi_or_url": "https://doi.org/10.1038/nchem.1894",
+      "accessed_date": "2026-07-26",
+      "claim_supported": "Terminally capped HXH heptapeptides form Zn-dependent pNPA-hydrolyzing fibrils; beta-branched odd-face residues and Q6 were additive design features, with the Ile/Q sequence strongest in that study.",
+      "queries": [
+        "\"IHIHIQI\" peptide zinc pNPA hydrolysis",
+        "HXH heptapeptide catalytic amyloid Zn pNPA hydrolysis",
+        "\"Short peptides self-assemble to produce catalytic amyloids\" DOI"
+      ]
+    },
+    {
+      "source_id": "EXT_LEE_2017",
+      "title": "Zinc-binding structure of a catalytic amyloid from solid-state NMR",
+      "year": 2017,
+      "source_class": "structure",
+      "doi_or_url": "https://doi.org/10.1073/pnas.1706179114",
+      "accessed_date": "2026-07-26",
+      "claim_supported": "Ac-IHVHLQI forms parallel in-register amphiphilic beta sheets with a hydrophobic interface and a hydrated His-Zn interface that leaves a water-activation site.",
+      "queries": [
+        "IHIHIQI solid-state NMR catalytic amyloid structure DOI",
+        "\"Zinc-binding structure of a catalytic amyloid from solid-state NMR\" DOI",
+        "\"Ac-IHVHLQI-CONH2\""
+      ]
+    },
+    {
+      "source_id": "EXT_PDB_5UGK",
+      "title": "RCSB PDB 5UGK: Zinc-Binding Structure of a Catalytic Amyloid from Solid-State NMR Spectroscopy",
+      "year": 2017,
+      "source_class": "database",
+      "doi_or_url": "https://www.rcsb.org/structure/5UGK",
+      "accessed_date": "2026-07-26",
+      "claim_supported": "Authoritative structure record for the synthetic IHVHLQI Zn-bound catalytic amyloid dodecamer determined by solid-state NMR.",
+      "queries": [
+        "site:rcsb.org IHVHLQI catalytic amyloid zinc"
+      ]
+    },
+    {
+      "source_id": "EXT_ALGARAWI_2017",
+      "title": "The amyloid architecture provides a scaffold for enzyme-like catalysts",
+      "year": 2017,
+      "source_class": "primary",
+      "doi_or_url": "https://doi.org/10.1039/C7NR02675G",
+      "accessed_date": "2026-07-26",
+      "claim_supported": "Sequence-dependent ordered assembly was linked to Zn binding and pNPA esterase activity; IHIHIYI was a strong aromatic position-6 catalyst under that study's conditions.",
+      "queries": [
+        "\"IHIHIYI\" zinc pNPA DOI",
+        "Al-Garawi 2017 Nanoscale IHIHIYI amyloid esterase",
+        "\"Ac-IHIHIYI-NH2\" Nanoscale 2017"
+      ]
+    },
+    {
+      "source_id": "EXT_JANKOVIC_2023",
+      "title": "Factors influencing the catalytic activity of metal-dependent histidine-rich peptides: sequence, conformation, stereochemistry, self-assembly or their interplay?",
+      "year": 2023,
+      "source_class": "primary",
+      "doi_or_url": "https://doi.org/10.1039/D3ME00117B",
+      "accessed_date": "2026-07-26",
+      "claim_supported": "Linear Ac-IHIHINI-Am assembled into beta-sheet material, coordinated Zn, and was the efficient ester-hydrolysis member of the tested linear/cyclic analogue set.",
+      "queries": [
+        "\"Ac-IHIHINI-Am\" peptide",
+        "\"IHIHINI\" 83.21",
+        "\"Factors influencing the catalytic activity of metal-dependent histidine-rich peptides\" DOI"
+      ]
+    },
+    {
+      "source_id": "EXT_ROLDAN_2024",
+      "title": "Exploring the Esterase Catalytic Activity of Minimalist Heptapeptide Amyloid Fibers",
+      "year": 2024,
+      "source_class": "primary",
+      "doi_or_url": "https://doi.org/10.1002/chem.202401797",
+      "accessed_date": "2026-07-26",
+      "claim_supported": "QM/MM analysis supports a substrate-facing role for residue 6 and a Q6 hydrogen-bond network with pNPA; it does not establish activities for the candidates here.",
+      "queries": [
+        "minimalist peptide HXH zinc ester hydrolysis amyloid",
+        "\"Exploring the Esterase Catalytic Activity of Minimalist Heptapeptide Amyloid Fibers\" DOI"
+      ]
+    },
+    {
+      "source_id": "EXT_RATHEE_2025",
+      "title": "Computational Insights into Factors Controlling Diverse Metal-Catalyzed Reactions",
+      "year": 2025,
+      "source_class": "primary",
+      "doi_or_url": "https://scholarship.miami.edu/esploro/outputs/doctoral/Computational-Insights-into-Factors-Controlling-Diverse/991032728821202976",
+      "accessed_date": "2026-07-26",
+      "claim_supported": "Doctoral dissertation computational work treats exact FHFHFQF (F1) as a Zn-containing beta-sheet amyloid and analyzes pNPA hydrolysis; this is mechanistic, non-peer-reviewed evidence rather than same-assay kinetics.",
+      "queries": [
+        "\"FHFHFQF\" zinc pNPA",
+        "\"FHFHFQF\" QM/MM",
+        "\"F1-Zn2+\" amyloid pNPA",
+        "\"Computational Insights into Factors Controlling Diverse Metal-Catalyzed Reactions\""
+      ]
+    },
+    {
+      "source_id": "EXT_KIM_2025",
+      "title": "Amyloid Peptide Nanofibrils Promote Efficient Neurotransmitter Oxidation and Serve as Scaffolds for Melanin Production",
+      "year": 2025,
+      "source_class": "primary",
+      "doi_or_url": "https://doi.org/10.1002/anie.202510234",
+      "accessed_date": "2026-07-26",
+      "claim_supported": "Exact FHFHFYF rapidly forms beta-sheet fibrils and binds a catalytic metal in a Cu-oxidation system; it supports assembly, not Zn-pNPA activity.",
+      "queries": [
+        "\"FHFHFYF\" peptide",
+        "\"FHFHFYF\" zinc ester hydrolysis",
+        "\"FHFHFYF\" pNPA"
+      ]
+    }
+  ],
+  "run_summary": {
+    "strategy": "Use exact-sequence retrieval and close internal experimental neighborhoods first, then allocate marginal ranks across Q6, N6, aromatic, Ala-core, Met-core, and shifted-register families while censoring non-detections and avoiding numerical activity predictions.",
+    "main_bias_risk": "External evidence is uneven and often differs in temperature, pH, metal, substrate, incubation, or evidence type, so aromatic and Q6/N6 motifs may be over-weighted relative to unobserved assembly polymorphism.",
+    "unresolved_assumptions": [
+      "A conservative Ile-to-Val substitution has a smaller effect at a terminal odd-face position than at positions 3 or 5.",
+      "The position-6 interaction trends from published scaffolds transfer at least qualitatively to Phe-rich and mixed odd faces.",
+      "Exact FHFHFQF computational structures correspond to an experimentally accessible fibril under the frozen assay conditions.",
+      "Internal response non-detections are censored observations and cannot be treated as kinetic zeros.",
+      "Apparent kcat/KM differences can reflect active-site abundance and substrate partitioning as well as site-level chemistry."
+    ]
+  }
+}
