@@ -16,7 +16,7 @@ All notable changes between the initial submission release (`v1.0.0`, package `p
 - **Cross-platform verification:**
   - Replaced bash-only `scripts/smoke_test_review.sh` with Python `smoke_test.py` (`< 60 s` on CPU/MPS, zero API keys).
   - Added offline `pytest` suite (`tests/`) covering all four stages.
-  - Added GitHub Actions CI matrix (`.github/workflows/ci.yml`) testing `macos-latest` and `ubuntu-latest` on Python `3.11`.
+  - Added GitHub Actions CI matrix (`.github/workflows/ci.yml`) testing `macos-15-intel` and `ubuntu-latest` on Python `3.11`.
   - Added `sapiens.device.resolve_device()` with an explicit masked-Transformer MPS probe and automatic CPU fallback for Apple Silicon Macs.
 - **Added `MIT` `LICENSE`, `CITATION.cff`, `environment_macos.yml`, `environment.yml`, and `docs/PIPELINE_WALKTHROUGH.md`.**
 - Unified CLI entry point (`sapiens` / `python -m sapiens`).

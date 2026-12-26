@@ -48,7 +48,7 @@ conda env create -f environment.yml
 conda activate sapiens
 ```
 
-> **Apple Silicon note:** `sapiens.device.resolve_device("auto")` tests whether masked Transformer attention runs cleanly on `mps`; if your PyTorch build lacks an MPS op, it prints a notice to `stderr` and falls back automatically to `cpu`. (CI runs `pip install -e ".[dev]"` on `macos-latest` and `ubuntu-latest`.)
+> **Apple Silicon note:** `sapiens.device.resolve_device("auto")` tests whether masked Transformer attention runs cleanly on `mps`; if your PyTorch build lacks an MPS op, it prints a notice to `stderr` and falls back automatically to `cpu`. (CI runs on `macos-15-intel` and `ubuntu-latest` with Python `3.11`.)
 
 ## Quickstart (< 60 s, Offline)
 
@@ -133,7 +133,7 @@ All apparent catalytic efficiencies (`k_cat/K_M`, in `M⁻¹ s⁻¹`) and rate c
 ├── data/                # Curated tables, cached agent outputs, and 87 checkpoints (5.1 MiB / 5.4 MB)
 ├── tests/               # Offline pytest suite covering all four stages and CLI
 ├── docs/                # Detailed pipeline walkthrough
-├── .github/workflows/   # CI matrix on macos-latest and ubuntu-latest
+├── .github/workflows/   # CI matrix on macos-15-intel and ubuntu-latest
 ├── smoke_test.py        # Single-command end-to-end offline verification
 ├── CHANGELOG.md         # Changes from v1.0.0 to v2.0.0
 ├── CITATION.cff         # Citation metadata
