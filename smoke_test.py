@@ -43,7 +43,7 @@ def main() -> int:
     env = describe_environment(device)
 
     print("=" * 72)
-    print("SAPIENS v2.0.0 — End-to-End Smoke Test (All 4 Stages, Offline)")
+    print("SAPIENS v2.0.1 — End-to-End Smoke Test (All 4 Stages, Offline)")
     print("=" * 72)
     for k, v in env.items():
         print(f"  {k:16s}: {v}")

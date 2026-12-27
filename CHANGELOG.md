@@ -2,6 +2,12 @@
 
 All notable changes between the initial submission release (`v1.0.0`, package `peptide-pipeline`) and the revised release (`v2.0.0`, package `sapiens-peptides`) are documented here.
 
+## [2.0.1] — 2026-12-27
+
+### Fixed
+- **Deterministic CPU/MPS numerical parity probe (`sapiens.device`):** Upgraded `_probe_mps_masked_transformer()` to compare a non-zero 2-layer pre-norm masked `TransformerEncoder` forward pass on MPS against CPU (`atol=1e-3, rtol=1e-3`). This catches silent masked-attention numerical divergence observed on `macOS 26.7.3` + `torch 2.16.0` and automatically falls back to CPU with a `stderr` notice, while preserving native MPS acceleration on verified builds (`macOS 15.8.3` + `torch 2.16.0`).
+- **Expanded CI matrix (`.github/workflows/ci.yml`):** Added `macos-latest` (Apple Silicon `arm64`) alongside `macos-15-intel` (`x86_64`) and `ubuntu-latest` on Python `3.11`.
+
 ## [2.0.0] — 2026-12-26
 
 ### Major Additions

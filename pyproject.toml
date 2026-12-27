@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sapiens-peptides"
-version = "2.0.0"
+version = "2.0.1"
 description = "Cross-platform scientific pipeline for assembly-informed AI and LLM-assisted rule discovery of catalytic self-assembling peptides."
 readme = "README.md"
 license = { text = "MIT" }

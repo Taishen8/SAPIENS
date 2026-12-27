@@ -1,9 +1,10 @@
 """Cross-platform PyTorch device selection with safe Apple Silicon MPS fallback.
 
 On Apple Silicon Macs (M1–M4), `torch.backends.mps` accelerates most tensor ops,
-but older PyTorch builds occasionally raise NotImplementedError on masked
-Transformer attention (`src_key_padding_mask`). This helper probes a tiny
-masked forward pass and falls back to CPU automatically if needed.
+but some PyTorch/macOS builds raise NotImplementedError or produce numerically
+divergent outputs on masked Transformer attention (`src_key_padding_mask`). This
+helper probes a tiny deterministic 2-layer masked Transformer forward pass against
+CPU and falls back to CPU automatically if needed.
 """
 
 from __future__ import annotations
@@ -65,21 +66,54 @@ def _mps_available() -> bool:
 
 
 def _probe_mps_masked_transformer() -> tuple[bool, str | None]:
-    """Test whether TransformerEncoder + src_key_padding_mask executes cleanly on MPS."""
+    """Verify MPS executes a masked 2-layer TransformerEncoder with CPU parity."""
     try:
         dev = torch.device("mps")
-        layer = torch.nn.TransformerEncoderLayer(
-            d_model=8, nhead=2, dim_feedforward=16, batch_first=True, norm_first=True
-        ).to(dev)
-        x = torch.zeros(2, 4, 8, device=dev)
-        mask = torch.tensor(
-            [[False, False, True, True], [False, False, False, True]], device=dev
+        g = torch.Generator().manual_seed(0)
+        cpu_layer = torch.nn.TransformerEncoderLayer(
+            d_model=20,
+            nhead=2,
+            dim_feedforward=40,
+            dropout=0.0,
+            activation="gelu",
+            batch_first=True,
+            norm_first=True,
         )
+        cpu_enc = torch.nn.TransformerEncoder(
+            cpu_layer, num_layers=2, enable_nested_tensor=False
+        ).eval()
+
+        mps_layer = torch.nn.TransformerEncoderLayer(
+            d_model=20,
+            nhead=2,
+            dim_feedforward=40,
+            dropout=0.0,
+            activation="gelu",
+            batch_first=True,
+            norm_first=True,
+        )
+        mps_enc = torch.nn.TransformerEncoder(
+            mps_layer, num_layers=2, enable_nested_tensor=False
+        ).eval()
+        mps_enc.load_state_dict({k: v.clone() for k, v in cpu_enc.state_dict().items()})
+        mps_enc = mps_enc.to(dev)
+
+        x_cpu = torch.randn(4, 30, 20, generator=g)
+        valid_lens = (5, 7, 7, 10)
+        pad_cpu = torch.ones(4, 30, dtype=torch.bool)
+        for row, length in enumerate(valid_lens):
+            pad_cpu[row, :length] = False
+
         with torch.no_grad():
-            out = layer(x, src_key_padding_mask=mask)
-        if bool(torch.isfinite(out).all().item()):
-            return True, None
-        return False, "non-finite output"
+            out_cpu = cpu_enc(x_cpu, src_key_padding_mask=pad_cpu)
+            out_mps = mps_enc(x_cpu.to(dev), src_key_padding_mask=pad_cpu.to(dev)).cpu()
+
+        if not bool(torch.isfinite(out_mps).all().item()):
+            return False, "non-finite MPS output"
+        max_diff = float((out_mps - out_cpu).abs().max().item())
+        if not torch.allclose(out_mps, out_cpu, atol=1e-3, rtol=1e-3):
+            return False, f"CPU/MPS mismatch (max_diff={max_diff:.3e})"
+        return True, None
     except Exception as exc:
         return False, str(exc)
 

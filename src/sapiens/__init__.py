@@ -2,5 +2,5 @@
 
 from sapiens.paths import DATA_DIR, REPO_ROOT
 
-__version__ = "2.0.0"
+__version__ = "2.0.1"
 __all__ = ["__version__", "REPO_ROOT", "DATA_DIR"]
